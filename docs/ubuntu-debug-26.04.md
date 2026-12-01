@@ -20,7 +20,7 @@
 | bsdextrautils | 2.41.3-3ubuntu2.2 | extra utilities from 4.4BSD-Lite |
 | bsdmainutils | 12.1.8build1 | Transitional package for more utilities from FreeBSD |
 | bsdutils | 1:2.41.3-3ubuntu2.2 | basic utilities from 4.4BSD-Lite |
-| ca-certificates | 20260816ubuntu0.26.04.2 | Common CA certificates |
+| ca-certificates | 20261130ubuntu0.26.04.1 | Common CA certificates |
 | conntrack | 1:1.4.9-1 | Program to modify the conntrack tables |
 | coreutils | 9.5-1ubuntu2+0.0.0~ubuntu25 | coreutils meta package |
 | coreutils-from-uutils | 0.0.0~ubuntu25 | coreutils from the uutils project |
@@ -168,7 +168,7 @@
 | libsodium23:amd64 | 1.0.18-2 | Network communication, cryptography and signaturing library |
 | libsource-highlight-common | 3.1.9-4.3build2 | architecture-independent files for source highlighting library |
 | libsource-highlight4t64:amd64 | 3.1.9-4.3build2 | source highlighting library |
-| libsqlite3-0:amd64 | 3.46.1-9ubuntu0.4 | SQLite 3 shared library |
+| libsqlite3-0:amd64 | 3.46.1-9ubuntu0.5 | SQLite 3 shared library |
 | libss2:amd64 | 1.47.2-3ubuntu4 | command-line interface parsing library |
 | libssh2-1t64:amd64 | 1.11.1-1ubuntu0.26.04.4 | SSH2 client-side library |
 | libssl3t64:amd64 | 3.5.5-1ubuntu3.7 | Secure Sockets Layer toolkit - shared libraries |
@@ -235,14 +235,14 @@
 | python3.14-minimal | 3.14.4-1ubuntu0.2 | Minimal subset of the Python language (version 3.14) |
 | rclone | 1.60.1+dfsg-4ubuntu3.2 | rsync for commercial cloud storage |
 | readline-common | 8.3-4 | GNU readline and history libraries, common files |
-| rsync | 3.4.1+ds1-7ubuntu0.3 | fast, versatile, remote (and local) file-copying tool |
+| rsync | 3.5.2+ds1-2ubuntu0.26.04.1 | fast, versatile, remote (and local) file-copying tool |
 | rust-coreutils | 0.10.0-1ubuntu2~26.04.1 | Universal coreutils utils, written in Rust |
 | s3cmd | 2.4.0-3 | command-line Amazon S3 client |
 | sed | 4.9-2ubuntu1 | GNU stream editor for filtering/transforming text |
 | sensible-utils | 0.0.26build1 | Utilities for sensible alternative selection |
 | smartmontools | 7.5-2 | control and monitor storage systems using S.M.A.R.T. |
 | socat | 1.8.1.1-1ubuntu0.1 | multipurpose relay for bidirectional data transfer |
-| sqlite3 | 3.46.1-9ubuntu0.4 | Command line interface for SQLite 3 |
+| sqlite3 | 3.46.1-9ubuntu0.5 | Command line interface for SQLite 3 |
 | strace | 6.19+ds-0ubuntu5 | System call tracer |
 | sysstat | 12.7.7-0ubuntu2 | system performance tools for Linux |
 | systemd | 259.9-0ubuntu0.1 | system and service manager |

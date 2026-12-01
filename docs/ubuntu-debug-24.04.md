@@ -20,7 +20,7 @@
 | bsdextrautils | 2.39.3-9ubuntu6.6 | extra utilities from 4.4BSD-Lite |
 | bsdmainutils | 12.1.8 | Transitional package for more utilities from FreeBSD |
 | bsdutils | 1:2.39.3-9ubuntu6.6 | basic utilities from 4.4BSD-Lite |
-| ca-certificates | 20260816ubuntu0.24.04.2 | Common CA certificates |
+| ca-certificates | 20261130ubuntu0.24.04.1 | Common CA certificates |
 | conntrack | 1:1.4.8-1ubuntu1 | Program to modify the conntrack tables |
 | coreutils | 9.4-3ubuntu6.3 | GNU core utilities |
 | curl | 8.5.0-2ubuntu10.16 | command line tool for transferring data with URL syntax |
@@ -225,7 +225,7 @@
 | python3.12-minimal | 3.12.3-1ubuntu0.17 | Minimal subset of the Python language (version 3.12) |
 | rclone | 1.60.1+dfsg-3ubuntu0.24.04.6 | rsync for commercial cloud storage |
 | readline-common | 8.2-4build1 | GNU readline and history libraries, common files |
-| rsync | 3.2.7-1ubuntu1.5 | fast, versatile, remote (and local) file-copying tool |
+| rsync | 3.2.8-0ubuntu0.24.04.1 | fast, versatile, remote (and local) file-copying tool |
 | s3cmd | 2.4.0-2 | command-line Amazon S3 client |
 | sed | 4.9-2ubuntu0.24.04.1 | GNU stream editor for filtering/transforming text |
 | sensible-utils | 0.0.22 | Utilities for sensible alternative selection |
