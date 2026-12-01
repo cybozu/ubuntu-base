@@ -77,8 +77,8 @@
 | libpsl5t64:amd64 | 0.21.2-1.1build1 | Library for Public Suffix List (shared libraries) |
 | libreadline8t64:amd64 | 8.2-4build1 | GNU readline and history libraries, run-time libraries |
 | librtmp1:amd64 | 2.4+20151223.gitfa8646d.1-2build7 | toolkit for RTMP streams (shared library) |
-| libsasl2-2:amd64 | 2.1.28+dfsg1-5ubuntu3.1 | Cyrus SASL - authentication abstraction library |
-| libsasl2-modules-db:amd64 | 2.1.28+dfsg1-5ubuntu3.1 | Cyrus SASL - pluggable authentication modules (DB) |
+| libsasl2-2:amd64 | 2.1.28+dfsg1-5ubuntu3.2 | Cyrus SASL - authentication abstraction library |
+| libsasl2-modules-db:amd64 | 2.1.28+dfsg1-5ubuntu3.2 | Cyrus SASL - pluggable authentication modules (DB) |
 | libseccomp2:amd64 | 2.5.5-1ubuntu3.1 | high level interface to Linux seccomp filter |
 | libselinux1:amd64 | 3.5-2ubuntu2.1 | SELinux runtime shared libraries |
 | libsemanage-common | 3.5-1build5 | Common files for SELinux policy management libraries |
@@ -87,7 +87,7 @@
 | libsmartcols1:amd64 | 2.39.3-9ubuntu6.6 | smart column output alignment library |
 | libss2:amd64 | 1.47.0-2.4~exp1ubuntu4.1 | command-line interface parsing library |
 | libssh-4:amd64 | 0.10.6-2ubuntu0.6 | tiny C SSH library (OpenSSL flavor) |
-| libssl3t64:amd64 | 3.0.13-0ubuntu3.16 | Secure Sockets Layer toolkit - shared libraries |
+| libssl3t64:amd64 | 3.0.13-0ubuntu3.17 | Secure Sockets Layer toolkit - shared libraries |
 | libstdc++6:amd64 | 14.2.0-4ubuntu2~24.04.1 | GNU Standard C++ Library v3 |
 | libsystemd0:amd64 | 255.4-1ubuntu8.19 | systemd utility library |
 | libtasn1-6:amd64 | 4.19.0-3ubuntu0.24.04.2 | Manage ASN.1 structures (runtime) |
@@ -105,7 +105,7 @@
 | ncurses-base | 6.4+20240113-1ubuntu2.2 | basic terminal type definitions |
 | ncurses-bin | 6.4+20240113-1ubuntu2.2 | terminal-related programs and man pages |
 | netbase | 6.4 | Basic TCP/IP networking system |
-| openssl | 3.0.13-0ubuntu3.16 | Secure Sockets Layer toolkit - cryptographic utility |
+| openssl | 3.0.13-0ubuntu3.17 | Secure Sockets Layer toolkit - cryptographic utility |
 | passwd | 1:4.13+dfsg1-4ubuntu3.2 | change and administer password and group data |
 | perl-base | 5.38.2-3.2ubuntu0.7 | minimal Perl system |
 | procps | 2:4.0.4-4ubuntu3.3 | /proc file system utilities |

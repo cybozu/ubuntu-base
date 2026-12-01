@@ -47,7 +47,7 @@
 | iperf3 | 3.20-2 | Internet Protocol bandwidth measuring tool |
 | iproute2 | 6.19.0-1ubuntu1.1 | networking and traffic control tools |
 | iputils-ping | 3:20250605-1ubuntu1 | Tools to test the reachability of network hosts |
-| jq | 1.8.1-4ubuntu2 | lightweight and flexible command-line JSON processor |
+| jq | 1.8.1-4ubuntu2.1 | lightweight and flexible command-line JSON processor |
 | less | 668-1build1 | pager program similar to more |
 | libacl1:amd64 | 2.3.2-2 | access control list - shared library |
 | libapr1t64:amd64 | 1.7.6-3 | Apache Portable Runtime Library |
@@ -85,7 +85,7 @@
 | libdw1t64:amd64 | 0.194-4 | library that provides access to the DWARF debug information |
 | libedit2:amd64 | 3.1-20251016-1 | BSD editline and history libraries |
 | libelf1t64:amd64 | 0.194-4 | library to read and write ELF files |
-| libexpat1:amd64 | 2.7.4-1ubuntu0.3 | XML parsing C library - runtime library |
+| libexpat1:amd64 | 2.7.4-1ubuntu0.4 | XML parsing C library - runtime library |
 | libext2fs2t64:amd64 | 1.47.2-3ubuntu4 | ext2/ext3/ext4 file system libraries |
 | libffi8:amd64 | 3.5.2-4 | Foreign Function Interface library runtime |
 | libfido2-1:amd64 | 1.16.0-2build1 | library for generating and verifying FIDO 2.0 objects |
@@ -110,7 +110,7 @@
 | libipt2 | 2.1.2-3 | Intel Processor Trace Decoder Library |
 | libjansson4:amd64 | 2.14-2build4 | C library for encoding, decoding and manipulating JSON data |
 | libjemalloc2:amd64 | 5.3.0-4 | general-purpose scalable concurrent malloc(3) implementation |
-| libjq1:amd64 | 1.8.1-4ubuntu2 | lightweight and flexible command-line JSON processor - shared library |
+| libjq1:amd64 | 1.8.1-4ubuntu2.1 | lightweight and flexible command-line JSON processor - shared library |
 | libjson-c5:amd64 | 0.18+ds-3 | JSON manipulation library - shared library |
 | libk5crypto3:amd64 | 1.22.1-2ubuntu4.3 | MIT Kerberos runtime libraries - Crypto Library |
 | libkeyutils1:amd64 | 1.6.3-6ubuntu3 | Linux Key Management Utilities (library) |
@@ -153,8 +153,8 @@
 | libpython3.14-stdlib:amd64 | 3.14.4-1ubuntu0.2 | Interactive high-level object-oriented language (standard library, version 3.14) |
 | libreadline8t64:amd64 | 8.3-4 | GNU readline and history libraries, run-time libraries |
 | librtmp1:amd64 | 2.4+20151223.gitfa8646d.1-3 | toolkit for RTMP streams (shared library) |
-| libsasl2-2:amd64 | 2.1.28+dfsg1-9ubuntu3 | Cyrus SASL - authentication abstraction library |
-| libsasl2-modules-db:amd64 | 2.1.28+dfsg1-9ubuntu3 | Cyrus SASL - pluggable authentication modules (DB) |
+| libsasl2-2:amd64 | 2.1.28+dfsg1-9ubuntu3.1 | Cyrus SASL - authentication abstraction library |
+| libsasl2-modules-db:amd64 | 2.1.28+dfsg1-9ubuntu3.1 | Cyrus SASL - pluggable authentication modules (DB) |
 | libsctp1:amd64 | 1.0.21+dfsg-1build2 | user-space access to Linux kernel SCTP - shared library |
 | libseccomp2:amd64 | 2.6.0-2ubuntu5 | high level interface to Linux seccomp filter |
 | libselinux1:amd64 | 3.9-4build1 | SELinux runtime shared libraries |

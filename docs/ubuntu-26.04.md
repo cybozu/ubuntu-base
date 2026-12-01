@@ -79,8 +79,8 @@
 | libpsl5t64:amd64 | 0.21.2-1.1build2 | Library for Public Suffix List (shared libraries) |
 | libreadline8t64:amd64 | 8.3-4 | GNU readline and history libraries, run-time libraries |
 | librtmp1:amd64 | 2.4+20151223.gitfa8646d.1-3 | toolkit for RTMP streams (shared library) |
-| libsasl2-2:amd64 | 2.1.28+dfsg1-9ubuntu3 | Cyrus SASL - authentication abstraction library |
-| libsasl2-modules-db:amd64 | 2.1.28+dfsg1-9ubuntu3 | Cyrus SASL - pluggable authentication modules (DB) |
+| libsasl2-2:amd64 | 2.1.28+dfsg1-9ubuntu3.1 | Cyrus SASL - authentication abstraction library |
+| libsasl2-modules-db:amd64 | 2.1.28+dfsg1-9ubuntu3.1 | Cyrus SASL - pluggable authentication modules (DB) |
 | libseccomp2:amd64 | 2.6.0-2ubuntu5 | high level interface to Linux seccomp filter |
 | libselinux1:amd64 | 3.9-4build1 | SELinux runtime shared libraries |
 | libsemanage-common | 3.9-1build1 | Common files for SELinux policy management libraries |

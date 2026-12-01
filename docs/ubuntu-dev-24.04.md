@@ -41,14 +41,14 @@
 | gcc-14-base:amd64 | 14.2.0-4ubuntu2~24.04.1 | GCC, the GNU Compiler Collection (base package) |
 | gcc-x86-64-linux-gnu | 4:13.2.0-7ubuntu1 | GNU C compiler for the amd64 architecture |
 | gettext-base | 0.21-14ubuntu2 | GNU Internationalization utilities for the base system |
-| git | 1:2.43.0-1ubuntu7.4 | fast, scalable, distributed revision control system |
-| git-man | 1:2.43.0-1ubuntu7.4 | fast, scalable, distributed revision control system (manual pages) |
+| git | 1:2.43.0-1ubuntu7.5 | fast, scalable, distributed revision control system |
+| git-man | 1:2.43.0-1ubuntu7.5 | fast, scalable, distributed revision control system (manual pages) |
 | gpgv | 2.4.4-2ubuntu17.6 | GNU privacy guard - signature verification tool |
 | grep | 3.11-4build1 | GNU grep, egrep and fgrep |
 | gzip | 1.12-1ubuntu3.2 | GNU compression utilities |
 | hostname | 3.23+nmu2ubuntu2 | utility to set/show the host name or domain name |
 | init-system-helpers | 1.66ubuntu1 | helper tools for all init systems |
-| jq | 1.7.1-3ubuntu0.24.04.2 | lightweight and flexible command-line JSON processor |
+| jq | 1.7.1-3ubuntu0.24.04.3 | lightweight and flexible command-line JSON processor |
 | libacl1:amd64 | 2.3.2-1build1.1 | access control list - shared library |
 | libapt-pkg6.0t64:amd64 | 2.8.4ubuntu0.1 | package management runtime library |
 | libasan8:amd64 | 14.2.0-4ubuntu2~24.04.1 | AddressSanitizer -- a fast memory error detector |
@@ -82,7 +82,7 @@
 | libdpkg-perl | 1.22.6ubuntu6.6 | Dpkg perl modules |
 | libedit2:amd64 | 3.1-20230828-1build1 | BSD editline and history libraries |
 | liberror-perl | 0.17029-2 | Perl module for error/exception handling in an OO-ish way |
-| libexpat1:amd64 | 2.6.1-2ubuntu0.7 | XML parsing C library - runtime library |
+| libexpat1:amd64 | 2.6.1-2ubuntu0.8 | XML parsing C library - runtime library |
 | libext2fs2t64:amd64 | 1.47.0-2.4~exp1ubuntu4.1 | ext2/ext3/ext4 file system libraries |
 | libffi8:amd64 | 3.4.6-1build1 | Foreign Function Interface library runtime |
 | libfido2-1:amd64 | 1.14.0-1build3 | library for generating and verifying FIDO 2.0 objects |
@@ -103,7 +103,7 @@
 | libisl23:amd64 | 0.26-3build1.1 | manipulating sets and relations of integer points bounded by linear constraints |
 | libitm1:amd64 | 14.2.0-4ubuntu2~24.04.1 | GNU Transactional Memory Library |
 | libjansson4:amd64 | 2.14-2build2 | C library for encoding, decoding and manipulating JSON data |
-| libjq1:amd64 | 1.7.1-3ubuntu0.24.04.2 | lightweight and flexible command-line JSON processor - shared library |
+| libjq1:amd64 | 1.7.1-3ubuntu0.24.04.3 | lightweight and flexible command-line JSON processor - shared library |
 | libk5crypto3:amd64 | 1.20.1-6ubuntu2.12 | MIT Kerberos runtime libraries - Crypto Library |
 | libkeyutils1:amd64 | 1.6.3-3build1 | Linux Key Management Utilities (library) |
 | libkrb5-3:amd64 | 1.20.1-6ubuntu2.12 | MIT Kerberos runtime libraries |
@@ -136,8 +136,8 @@
 | libreadline-dev:amd64 | 8.2-4build1 | GNU readline and history libraries, development files |
 | libreadline8t64:amd64 | 8.2-4build1 | GNU readline and history libraries, run-time libraries |
 | librtmp1:amd64 | 2.4+20151223.gitfa8646d.1-2build7 | toolkit for RTMP streams (shared library) |
-| libsasl2-2:amd64 | 2.1.28+dfsg1-5ubuntu3.1 | Cyrus SASL - authentication abstraction library |
-| libsasl2-modules-db:amd64 | 2.1.28+dfsg1-5ubuntu3.1 | Cyrus SASL - pluggable authentication modules (DB) |
+| libsasl2-2:amd64 | 2.1.28+dfsg1-5ubuntu3.2 | Cyrus SASL - authentication abstraction library |
+| libsasl2-modules-db:amd64 | 2.1.28+dfsg1-5ubuntu3.2 | Cyrus SASL - pluggable authentication modules (DB) |
 | libseccomp2:amd64 | 2.5.5-1ubuntu3.1 | high level interface to Linux seccomp filter |
 | libselinux1:amd64 | 3.5-2ubuntu2.1 | SELinux runtime shared libraries |
 | libsemanage-common | 3.5-1build5 | Common files for SELinux policy management libraries |
@@ -147,8 +147,8 @@
 | libsmartcols1:amd64 | 2.39.3-9ubuntu6.6 | smart column output alignment library |
 | libss2:amd64 | 1.47.0-2.4~exp1ubuntu4.1 | command-line interface parsing library |
 | libssh-4:amd64 | 0.10.6-2ubuntu0.6 | tiny C SSH library (OpenSSL flavor) |
-| libssl-dev:amd64 | 3.0.13-0ubuntu3.16 | Secure Sockets Layer toolkit - development files |
-| libssl3t64:amd64 | 3.0.13-0ubuntu3.16 | Secure Sockets Layer toolkit - shared libraries |
+| libssl-dev:amd64 | 3.0.13-0ubuntu3.17 | Secure Sockets Layer toolkit - development files |
+| libssl3t64:amd64 | 3.0.13-0ubuntu3.17 | Secure Sockets Layer toolkit - shared libraries |
 | libstdc++-13-dev:amd64 | 13.3.0-6ubuntu2~24.04.1 | GNU Standard C++ Library v3 (development files) |
 | libstdc++6:amd64 | 14.2.0-4ubuntu2~24.04.1 | GNU Standard C++ Library v3 |
 | libsystemd0:amd64 | 255.4-1ubuntu8.19 | systemd utility library |
@@ -173,7 +173,7 @@
 | ncurses-bin | 6.4+20240113-1ubuntu2.2 | terminal-related programs and man pages |
 | netbase | 6.4 | Basic TCP/IP networking system |
 | openssh-client | 1:9.6p1-3ubuntu13.20 | secure shell (SSH) client, for secure access to remote machines |
-| openssl | 3.0.13-0ubuntu3.16 | Secure Sockets Layer toolkit - cryptographic utility |
+| openssl | 3.0.13-0ubuntu3.17 | Secure Sockets Layer toolkit - cryptographic utility |
 | passwd | 1:4.13+dfsg1-4ubuntu3.2 | change and administer password and group data |
 | patch | 2.7.6-7build3 | Apply a diff file to an original |
 | perl | 5.38.2-3.2ubuntu0.7 | Larry Wall's Practical Extraction and Report Language |

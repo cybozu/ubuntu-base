@@ -35,14 +35,14 @@
 | gcc-11-base:amd64 | 11.4.0-1ubuntu1~22.04.3 | GCC, the GNU Compiler Collection (base package) |
 | gcc-12-base:amd64 | 12.3.0-1ubuntu1~22.04.3 | GCC, the GNU Compiler Collection (base package) |
 | gettext-base | 0.21-4ubuntu4 | GNU Internationalization utilities for the base system |
-| git | 1:2.34.1-1ubuntu1.18 | fast, scalable, distributed revision control system |
-| git-man | 1:2.34.1-1ubuntu1.18 | fast, scalable, distributed revision control system (manual pages) |
+| git | 1:2.34.1-1ubuntu1.20 | fast, scalable, distributed revision control system |
+| git-man | 1:2.34.1-1ubuntu1.20 | fast, scalable, distributed revision control system (manual pages) |
 | gpgv | 2.2.27-3ubuntu2.5 | GNU privacy guard - signature verification tool |
 | grep | 3.7-1build1 | GNU grep, egrep and fgrep |
 | gzip | 1.10-4ubuntu4.2 | GNU compression utilities |
 | hostname | 3.23ubuntu2 | utility to set/show the host name or domain name |
 | init-system-helpers | 1.62 | helper tools for all init systems |
-| jq | 1.6-2.1ubuntu3.2 | lightweight and flexible command-line JSON processor |
+| jq | 1.6-2.1ubuntu3.3 | lightweight and flexible command-line JSON processor |
 | libacl1:amd64 | 2.3.1-1 | access control list - shared library |
 | libapt-pkg6.0:amd64 | 2.4.15ubuntu0.1 | package management runtime library |
 | libasan6:amd64 | 11.4.0-1ubuntu1~22.04.3 | AddressSanitizer -- a fast memory error detector |
@@ -75,7 +75,7 @@
 | libdpkg-perl | 1.21.1ubuntu2.6 | Dpkg perl modules |
 | libedit2:amd64 | 3.1-20210910-1build1 | BSD editline and history libraries |
 | liberror-perl | 0.17029-1 | Perl module for error/exception handling in an OO-ish way |
-| libexpat1:amd64 | 2.4.7-1ubuntu0.10 | XML parsing C library - runtime library |
+| libexpat1:amd64 | 2.4.7-1ubuntu0.11 | XML parsing C library - runtime library |
 | libext2fs2:amd64 | 1.46.5-2ubuntu1.2 | ext2/ext3/ext4 file system libraries |
 | libffi8:amd64 | 3.4.2-4 | Foreign Function Interface library runtime |
 | libfido2-1:amd64 | 1.10.0-1 | library for generating and verifying FIDO 2.0 objects |
@@ -93,7 +93,7 @@
 | libidn2-0:amd64 | 2.3.2-2build1 | Internationalized domain names (IDNA2008/TR46) library |
 | libisl23:amd64 | 0.24-2build1 | manipulating sets and relations of integer points bounded by linear constraints |
 | libitm1:amd64 | 12.3.0-1ubuntu1~22.04.3 | GNU Transactional Memory Library |
-| libjq1:amd64 | 1.6-2.1ubuntu3.2 | lightweight and flexible command-line JSON processor - shared library |
+| libjq1:amd64 | 1.6-2.1ubuntu3.3 | lightweight and flexible command-line JSON processor - shared library |
 | libk5crypto3:amd64 | 1.19.2-2ubuntu0.12 | MIT Kerberos runtime libraries - Crypto Library |
 | libkeyutils1:amd64 | 1.6.1-2ubuntu3 | Linux Key Management Utilities (library) |
 | libkrb5-3:amd64 | 1.19.2-2ubuntu0.12 | MIT Kerberos runtime libraries |
@@ -128,8 +128,8 @@
 | libreadline-dev:amd64 | 8.1.2-1 | GNU readline and history libraries, development files |
 | libreadline8:amd64 | 8.1.2-1 | GNU readline and history libraries, run-time libraries |
 | librtmp1:amd64 | 2.4+20151223.gitfa8646d.1-2build4 | toolkit for RTMP streams (shared library) |
-| libsasl2-2:amd64 | 2.1.27+dfsg2-3ubuntu1.2 | Cyrus SASL - authentication abstraction library |
-| libsasl2-modules-db:amd64 | 2.1.27+dfsg2-3ubuntu1.2 | Cyrus SASL - pluggable authentication modules (DB) |
+| libsasl2-2:amd64 | 2.1.27+dfsg2-3ubuntu1.3 | Cyrus SASL - authentication abstraction library |
+| libsasl2-modules-db:amd64 | 2.1.27+dfsg2-3ubuntu1.3 | Cyrus SASL - pluggable authentication modules (DB) |
 | libseccomp2:amd64 | 2.5.3-2ubuntu3~22.04.1 | high level interface to Linux seccomp filter |
 | libselinux1:amd64 | 3.3-1build2 | SELinux runtime shared libraries |
 | libsemanage-common | 3.3-1build2 | Common files for SELinux policy management libraries |

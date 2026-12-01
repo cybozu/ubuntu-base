@@ -45,7 +45,7 @@
 | iperf3 | 3.16-1build2 | Internet Protocol bandwidth measuring tool |
 | iproute2 | 6.1.0-1ubuntu6.4 | networking and traffic control tools |
 | iputils-ping | 3:20240117-1ubuntu0.1 | Tools to test the reachability of network hosts |
-| jq | 1.7.1-3ubuntu0.24.04.2 | lightweight and flexible command-line JSON processor |
+| jq | 1.7.1-3ubuntu0.24.04.3 | lightweight and flexible command-line JSON processor |
 | less | 590-2ubuntu2.1 | pager program similar to more |
 | libacl1:amd64 | 2.3.2-1build1.1 | access control list - shared library |
 | libapr1t64:amd64 | 1.7.2-3.1ubuntu0.1 | Apache Portable Runtime Library |
@@ -82,7 +82,7 @@
 | libdw1t64:amd64 | 0.190-1.1ubuntu0.2 | library that provides access to the DWARF debug information |
 | libedit2:amd64 | 3.1-20230828-1build1 | BSD editline and history libraries |
 | libelf1t64:amd64 | 0.190-1.1ubuntu0.2 | library to read and write ELF files |
-| libexpat1:amd64 | 2.6.1-2ubuntu0.7 | XML parsing C library - runtime library |
+| libexpat1:amd64 | 2.6.1-2ubuntu0.8 | XML parsing C library - runtime library |
 | libext2fs2t64:amd64 | 1.47.0-2.4~exp1ubuntu4.1 | ext2/ext3/ext4 file system libraries |
 | libffi8:amd64 | 3.4.6-1build1 | Foreign Function Interface library runtime |
 | libfido2-1:amd64 | 1.14.0-1build3 | library for generating and verifying FIDO 2.0 objects |
@@ -99,14 +99,14 @@
 | libgssapi-krb5-2:amd64 | 1.20.1-6ubuntu2.12 | MIT Kerberos runtime libraries - krb5 GSS-API Mechanism |
 | libhogweed6t64:amd64 | 3.9.1-2.2build1.1 | low level cryptographic library (public-key cryptos) |
 | libibverbs1:amd64 | 50.0-2ubuntu0.2 | Library for direct userspace use of RDMA (InfiniBand/iWARP) |
-| libicu74:amd64 | 74.2-1ubuntu3.1 | International Components for Unicode |
+| libicu74:amd64 | 74.2-1ubuntu3.2 | International Components for Unicode |
 | libidn2-0:amd64 | 2.3.7-2build1.1 | Internationalized domain names (IDNA2008/TR46) library |
 | libio-pty-perl | 1:1.20-1build2 | Perl module for pseudo tty IO |
 | libipc-run-perl | 20231003.0-1 | Perl module for running processes |
 | libiperf0:amd64 | 3.16-1build2 | Internet Protocol bandwidth measuring tool (runtime files) |
 | libipt2 | 2.0.6-1build1 | Intel Processor Trace Decoder Library |
 | libjansson4:amd64 | 2.14-2build2 | C library for encoding, decoding and manipulating JSON data |
-| libjq1:amd64 | 1.7.1-3ubuntu0.24.04.2 | lightweight and flexible command-line JSON processor - shared library |
+| libjq1:amd64 | 1.7.1-3ubuntu0.24.04.3 | lightweight and flexible command-line JSON processor - shared library |
 | libjson-c5:amd64 | 0.17-1build1 | JSON manipulation library - shared library |
 | libk5crypto3:amd64 | 1.20.1-6ubuntu2.12 | MIT Kerberos runtime libraries - Crypto Library |
 | libkeyutils1:amd64 | 1.6.3-3build1 | Linux Key Management Utilities (library) |
@@ -144,13 +144,13 @@
 | libproc2-0:amd64 | 2:4.0.4-4ubuntu3.3 | library for accessing process information from /proc |
 | libpsl5t64:amd64 | 0.21.2-1.1build1 | Library for Public Suffix List (shared libraries) |
 | libpython3-stdlib:amd64 | 3.12.3-0ubuntu2.1 | interactive high-level object-oriented language (default python3 version) |
-| libpython3.12-minimal:amd64 | 3.12.3-1ubuntu0.17 | Minimal subset of the Python language (version 3.12) |
-| libpython3.12-stdlib:amd64 | 3.12.3-1ubuntu0.17 | Interactive high-level object-oriented language (standard library, version 3.12) |
-| libpython3.12t64:amd64 | 3.12.3-1ubuntu0.17 | Shared Python runtime library (version 3.12) |
+| libpython3.12-minimal:amd64 | 3.12.3-1ubuntu0.18 | Minimal subset of the Python language (version 3.12) |
+| libpython3.12-stdlib:amd64 | 3.12.3-1ubuntu0.18 | Interactive high-level object-oriented language (standard library, version 3.12) |
+| libpython3.12t64:amd64 | 3.12.3-1ubuntu0.18 | Shared Python runtime library (version 3.12) |
 | libreadline8t64:amd64 | 8.2-4build1 | GNU readline and history libraries, run-time libraries |
 | librtmp1:amd64 | 2.4+20151223.gitfa8646d.1-2build7 | toolkit for RTMP streams (shared library) |
-| libsasl2-2:amd64 | 2.1.28+dfsg1-5ubuntu3.1 | Cyrus SASL - authentication abstraction library |
-| libsasl2-modules-db:amd64 | 2.1.28+dfsg1-5ubuntu3.1 | Cyrus SASL - pluggable authentication modules (DB) |
+| libsasl2-2:amd64 | 2.1.28+dfsg1-5ubuntu3.2 | Cyrus SASL - authentication abstraction library |
+| libsasl2-modules-db:amd64 | 2.1.28+dfsg1-5ubuntu3.2 | Cyrus SASL - pluggable authentication modules (DB) |
 | libsctp1:amd64 | 1.0.19+dfsg-2build1 | user-space access to Linux kernel SCTP - shared library |
 | libseccomp2:amd64 | 2.5.5-1ubuntu3.1 | high level interface to Linux seccomp filter |
 | libselinux1:amd64 | 3.5-2ubuntu2.1 | SELinux runtime shared libraries |
@@ -167,7 +167,7 @@
 | libsqlite3-0:amd64 | 3.45.1-1ubuntu2.11 | SQLite 3 shared library |
 | libss2:amd64 | 1.47.0-2.4~exp1ubuntu4.1 | command-line interface parsing library |
 | libssh-4:amd64 | 0.10.6-2ubuntu0.6 | tiny C SSH library (OpenSSL flavor) |
-| libssl3t64:amd64 | 3.0.13-0ubuntu3.16 | Secure Sockets Layer toolkit - shared libraries |
+| libssl3t64:amd64 | 3.0.13-0ubuntu3.17 | Secure Sockets Layer toolkit - shared libraries |
 | libstdc++6:amd64 | 14.2.0-4ubuntu2~24.04.1 | GNU Standard C++ Library v3 |
 | libsystemd0:amd64 | 255.4-1ubuntu8.19 | systemd utility library |
 | libtasn1-6:amd64 | 4.19.0-3ubuntu0.24.04.2 | Manage ASN.1 structures (runtime) |
@@ -204,7 +204,7 @@
 | net-tools | 2.10-0.1ubuntu4.4 | NET-3 networking toolkit |
 | netbase | 6.4 | Basic TCP/IP networking system |
 | openssh-client | 1:9.6p1-3ubuntu13.20 | secure shell (SSH) client, for secure access to remote machines |
-| openssl | 3.0.13-0ubuntu3.16 | Secure Sockets Layer toolkit - cryptographic utility |
+| openssl | 3.0.13-0ubuntu3.17 | Secure Sockets Layer toolkit - cryptographic utility |
 | passwd | 1:4.13+dfsg1-4ubuntu3.2 | change and administer password and group data |
 | perl | 5.38.2-3.2ubuntu0.7 | Larry Wall's Practical Extraction and Report Language |
 | perl-base | 5.38.2-3.2ubuntu0.7 | minimal Perl system |
@@ -221,8 +221,8 @@
 | python3-requests | 2.31.0+dfsg-1ubuntu1.2 | elegant and simple HTTP library for Python3, built for human beings |
 | python3-six | 1.16.0-4 | Python 2 and 3 compatibility library |
 | python3-urllib3 | 2.0.7-1ubuntu0.8 | HTTP library with thread-safe connection pooling for Python3 |
-| python3.12 | 3.12.3-1ubuntu0.17 | Interactive high-level object-oriented language (version 3.12) |
-| python3.12-minimal | 3.12.3-1ubuntu0.17 | Minimal subset of the Python language (version 3.12) |
+| python3.12 | 3.12.3-1ubuntu0.18 | Interactive high-level object-oriented language (version 3.12) |
+| python3.12-minimal | 3.12.3-1ubuntu0.18 | Minimal subset of the Python language (version 3.12) |
 | rclone | 1.60.1+dfsg-3ubuntu0.24.04.6 | rsync for commercial cloud storage |
 | readline-common | 8.2-4build1 | GNU readline and history libraries, common files |
 | rsync | 3.2.8-0ubuntu0.24.04.1 | fast, versatile, remote (and local) file-copying tool |
