@@ -12,7 +12,7 @@
 | binutils | 2.46-3ubuntu2.1 | GNU assembler, linker and binary utilities |
 | binutils-common:amd64 | 2.46-3ubuntu2.1 | Common files for the GNU assembler, linker and binary utilities |
 | binutils-x86-64-linux-gnu | 2.46-3ubuntu2.1 | GNU binary utilities, for x86-64-linux-gnu target |
-| bsdutils | 1:2.41.3-3ubuntu2.2 | basic utilities from 4.4BSD-Lite |
+| bsdutils | 1:2.41.3-3ubuntu2.4 | basic utilities from 4.4BSD-Lite |
 | build-essential | 12.12ubuntu2.26.04.2 | Informational list of build-essential packages |
 | bzip2 | 1.0.8-6ubuntu0.1 | high-quality block-sorting file compressor - utilities |
 | ca-certificates | 20261130ubuntu0.26.04.1 | Common CA certificates |
@@ -59,7 +59,7 @@
 | libaudit-common | 1:4.1.2-1ubuntu0.1 | Dynamic library for security auditing - common files |
 | libaudit1:amd64 | 1:4.1.2-1ubuntu0.1 | Dynamic library for security auditing |
 | libbinutils:amd64 | 2.46-3ubuntu2.1 | GNU binary utilities (private shared library) |
-| libblkid1:amd64 | 2.41.3-3ubuntu2.2 | block device ID library |
+| libblkid1:amd64 | 2.41.3-3ubuntu2.4 | block device ID library |
 | libbrotli1:amd64 | 1.2.0-3ubuntu0.1 | library implementing brotli encoder and decoder (shared libraries) |
 | libbsd0:amd64 | 0.12.2-2build2 | utility functions from BSD systems - shared library |
 | libbz2-1.0:amd64 | 1.0.8-6ubuntu0.1 | high-quality block-sorting file compressor library - runtime |
@@ -115,14 +115,14 @@
 | liblz4-1:amd64 | 1.10.0-8 | Fast LZ compression algorithm library - runtime |
 | liblzma5:amd64 | 5.8.3-1ubuntu0.1 | XZ-format compression library |
 | libmd0:amd64 | 1.1.0-2build4 | message digest functions from BSD systems - shared library |
-| libmount1:amd64 | 2.41.3-3ubuntu2.2 | device mounting library |
+| libmount1:amd64 | 2.41.3-3ubuntu2.4 | device mounting library |
 | libmpc3:amd64 | 1.3.1-3 | multiple precision complex floating-point library |
 | libmpfr6:amd64 | 4.2.2-3 | multiple precision floating-point computation |
 | libncurses-dev:amd64 | 6.6+20251231-1 | developer's libraries for ncurses |
 | libncurses6:amd64 | 6.6+20251231-1 | shared libraries for terminal handling |
 | libncursesw6:amd64 | 6.6+20251231-1 | shared libraries for terminal handling (wide character support) |
 | libnettle8t64:amd64 | 3.10.2-1 | low level cryptographic library (symmetric and one-way cryptos) |
-| libnghttp2-14:amd64 | 1.68.0-2ubuntu0.2 | library implementing HTTP/2 protocol (shared library) |
+| libnghttp2-14:amd64 | 1.68.0-2ubuntu0.3 | library implementing HTTP/2 protocol (shared library) |
 | libonig5:amd64 | 6.9.10-1build1 | regular expressions library |
 | libp11-kit0:amd64 | 0.26.2-2 | library for loading and coordinating access to PKCS#11 modules - runtime |
 | libpam-modules:amd64 | 1.7.0-5ubuntu3.2 | Pluggable Authentication Modules for PAM |
@@ -145,7 +145,7 @@
 | libsemanage2:amd64 | 3.9-1build1 | SELinux policy management library |
 | libsepol2:amd64 | 3.9-2 | SELinux library for manipulating binary security policies |
 | libsframe3:amd64 | 2.46-3ubuntu2.1 | Library to handle the SFrame format (runtime library) |
-| libsmartcols1:amd64 | 2.41.3-3ubuntu2.2 | smart column output alignment library |
+| libsmartcols1:amd64 | 2.41.3-3ubuntu2.4 | smart column output alignment library |
 | libss2:amd64 | 1.47.2-3ubuntu4 | command-line interface parsing library |
 | libssh2-1t64:amd64 | 1.11.1-1ubuntu0.26.04.4 | SSH2 client-side library |
 | libssl-dev:amd64 | 3.5.5-1ubuntu3.7 | Secure Sockets Layer toolkit - development files |
@@ -159,18 +159,18 @@
 | libubsan1:amd64 | 16-20260322-1ubuntu1 | UBSan -- undefined behaviour sanitizer (runtime) |
 | libudev1:amd64 | 259.9-0ubuntu0.1 | libudev shared library |
 | libunistring5:amd64 | 1.3-2build1 | Unicode string library for C |
-| libuuid1:amd64 | 2.41.3-3ubuntu2.2 | Universally Unique ID library |
+| libuuid1:amd64 | 2.41.3-3ubuntu2.4 | Universally Unique ID library |
 | libxxhash0:amd64 | 0.8.3-2build1 | shared library for xxhash |
 | libzstd1:amd64 | 1.5.7+dfsg-3 | fast lossless compression algorithm |
 | linux-libc-dev:amd64 | 7.0.0-44.44 | Linux Kernel Headers for development |
 | locales | 2.43-2ubuntu2.7 | GNU C Library: National Language (locale) data [support] |
-| login | 1:4.16.0-2+really2.41.3-3ubuntu2.2 | system login tools |
+| login | 1:4.16.0-2+really2.41.3-3ubuntu2.4 | system login tools |
 | login.defs | 1:4.17.4-2ubuntu3 | system user management configuration |
 | logsave | 1.47.2-3ubuntu4 | save the output of a command in a log file |
 | lto-disabled-list | 79 | list of packages not to build with LTO |
 | make | 4.4.1-3 | utility for directing compilation |
 | mawk | 1.3.4.20260129-1 | Pattern scanning and text processing language |
-| mount | 2.41.3-3ubuntu2.2 | tools for mounting and manipulating filesystems |
+| mount | 2.41.3-3ubuntu2.4 | tools for mounting and manipulating filesystems |
 | ncurses-base | 6.6+20251231-1 | basic terminal type definitions |
 | ncurses-bin | 6.6+20251231-1 | terminal-related programs and man pages |
 | netbase | 6.5build1 | Basic TCP/IP networking system |
@@ -192,7 +192,7 @@
 | tar | 1.35+dfsg-4ubuntu0.4 | GNU version of the tar archiving utility |
 | tzdata | 2026f-0ubuntu0.26.04.1 | time zone and daylight-saving time data |
 | ubuntu-keyring | 2023.11.28.1build1 | GnuPG keys of the Ubuntu archive |
-| util-linux | 2.41.3-3ubuntu2.2 | miscellaneous system utilities |
+| util-linux | 2.41.3-3ubuntu2.4 | miscellaneous system utilities |
 | xz-utils | 5.8.3-1ubuntu0.1 | XZ-format compression utilities |
 | zlib1g:amd64 | 1:1.3.dfsg+really1.3.1-1ubuntu3.2 | compression library - runtime |
 | gh | 2.98.0 | Work seamlessly with GitHub from the command line |

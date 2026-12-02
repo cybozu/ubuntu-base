@@ -131,7 +131,7 @@
 | libnetfilter-conntrack3:amd64 | 1.0.9-1 | Netfilter netlink-conntrack library |
 | libnettle8:amd64 | 3.7.3-1build2 | low level cryptographic library (symmetric and one-way cryptos) |
 | libnfnetlink0:amd64 | 1.0.1-3build3 | Netfilter netlink library |
-| libnghttp2-14:amd64 | 1.43.0-1ubuntu0.4 | library implementing HTTP/2 protocol (shared library) |
+| libnghttp2-14:amd64 | 1.43.0-1ubuntu0.5 | library implementing HTTP/2 protocol (shared library) |
 | libnsl2:amd64 | 1.3.0-2build2 | Public client interface for NIS(YP) and NIS+ |
 | libonig5:amd64 | 6.9.7.1-2build1 | regular expressions library |
 | libp11-kit0:amd64 | 0.24.0-6ubuntu0.1 | library for loading and coordinating access to PKCS#11 modules - runtime |

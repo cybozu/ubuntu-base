@@ -110,7 +110,7 @@
 | libncurses6:amd64 | 6.3-2ubuntu0.3 | shared libraries for terminal handling |
 | libncursesw6:amd64 | 6.3-2ubuntu0.3 | shared libraries for terminal handling (wide character support) |
 | libnettle8:amd64 | 3.7.3-1build2 | low level cryptographic library (symmetric and one-way cryptos) |
-| libnghttp2-14:amd64 | 1.43.0-1ubuntu0.4 | library implementing HTTP/2 protocol (shared library) |
+| libnghttp2-14:amd64 | 1.43.0-1ubuntu0.5 | library implementing HTTP/2 protocol (shared library) |
 | libnsl-dev:amd64 | 1.3.0-2build2 | libnsl development files |
 | libnsl2:amd64 | 1.3.0-2build2 | Public client interface for NIS(YP) and NIS+ |
 | libonig5:amd64 | 6.9.7.1-2build1 | regular expressions library |
