@@ -49,7 +49,7 @@
 | iperf3 | 3.9-1+deb11u1ubuntu0.1 | Internet Protocol bandwidth measuring tool |
 | iproute2 | 5.15.0-1ubuntu2.2 | networking and traffic control tools |
 | iputils-ping | 3:20211215-1ubuntu0.1 | Tools to test the reachability of network hosts |
-| jq | 1.6-2.1ubuntu3.2 | lightweight and flexible command-line JSON processor |
+| jq | 1.6-2.1ubuntu3.3 | lightweight and flexible command-line JSON processor |
 | less | 590-1ubuntu0.22.04.3 | pager program similar to more |
 | libacl1:amd64 | 2.3.1-1 | access control list - shared library |
 | libapr1:amd64 | 1.7.0-8ubuntu0.22.04.2 | Apache Portable Runtime Library |
@@ -86,7 +86,7 @@
 | libdw1:amd64 | 0.186-1ubuntu0.2 | library that provides access to the DWARF debug information |
 | libedit2:amd64 | 3.1-20210910-1build1 | BSD editline and history libraries |
 | libelf1:amd64 | 0.186-1ubuntu0.2 | library to read and write ELF files |
-| libexpat1:amd64 | 2.4.7-1ubuntu0.10 | XML parsing C library - runtime library |
+| libexpat1:amd64 | 2.4.7-1ubuntu0.11 | XML parsing C library - runtime library |
 | libext2fs2:amd64 | 1.46.5-2ubuntu1.2 | ext2/ext3/ext4 file system libraries |
 | libffi8:amd64 | 3.4.2-4 | Foreign Function Interface library runtime |
 | libfido2-1:amd64 | 1.10.0-1 | library for generating and verifying FIDO 2.0 objects |
@@ -102,13 +102,13 @@
 | libgssapi-krb5-2:amd64 | 1.19.2-2ubuntu0.12 | MIT Kerberos runtime libraries - krb5 GSS-API Mechanism |
 | libhogweed6:amd64 | 3.7.3-1build2 | low level cryptographic library (public-key cryptos) |
 | libice6:amd64 | 2:1.0.10-1build2 | X11 Inter-Client Exchange library |
-| libicu70:amd64 | 70.1-2 | International Components for Unicode |
+| libicu70:amd64 | 70.1-2ubuntu1.1 | International Components for Unicode |
 | libidn2-0:amd64 | 2.3.2-2build1 | Internationalized domain names (IDNA2008/TR46) library |
 | libio-pty-perl | 1:1.15-2build2 | Perl module for pseudo tty IO |
 | libipc-run-perl | 20200505.0-1 | Perl module for running processes |
 | libiperf0:amd64 | 3.9-1+deb11u1ubuntu0.1 | Internet Protocol bandwidth measuring tool (runtime files) |
 | libipt2 | 2.0.5-1 | Intel Processor Trace Decoder Library |
-| libjq1:amd64 | 1.6-2.1ubuntu3.2 | lightweight and flexible command-line JSON processor - shared library |
+| libjq1:amd64 | 1.6-2.1ubuntu3.3 | lightweight and flexible command-line JSON processor - shared library |
 | libjson-c5:amd64 | 0.15-3~ubuntu1.22.04.2 | JSON manipulation library - shared library |
 | libk5crypto3:amd64 | 1.19.2-2ubuntu0.12 | MIT Kerberos runtime libraries - Crypto Library |
 | libkeyutils1:amd64 | 1.6.1-2ubuntu3 | Linux Key Management Utilities (library) |
@@ -152,8 +152,8 @@
 | libpython3.10-stdlib:amd64 | 3.10.12-1~22.04.18 | Interactive high-level object-oriented language (standard library, version 3.10) |
 | libreadline8:amd64 | 8.1.2-1 | GNU readline and history libraries, run-time libraries |
 | librtmp1:amd64 | 2.4+20151223.gitfa8646d.1-2build4 | toolkit for RTMP streams (shared library) |
-| libsasl2-2:amd64 | 2.1.27+dfsg2-3ubuntu1.2 | Cyrus SASL - authentication abstraction library |
-| libsasl2-modules-db:amd64 | 2.1.27+dfsg2-3ubuntu1.2 | Cyrus SASL - pluggable authentication modules (DB) |
+| libsasl2-2:amd64 | 2.1.27+dfsg2-3ubuntu1.3 | Cyrus SASL - authentication abstraction library |
+| libsasl2-modules-db:amd64 | 2.1.27+dfsg2-3ubuntu1.3 | Cyrus SASL - pluggable authentication modules (DB) |
 | libsctp1:amd64 | 1.0.19+dfsg-1build1 | user-space access to Linux kernel SCTP - shared library |
 | libseccomp2:amd64 | 2.5.3-2ubuntu3~22.04.1 | high level interface to Linux seccomp filter |
 | libselinux1:amd64 | 3.3-1build2 | SELinux runtime shared libraries |
