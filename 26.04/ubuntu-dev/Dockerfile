@@ -12,14 +12,14 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     && rm -rf /var/lib/apt/lists/*
 
 ARG TARGETARCH
-ARG GH_VERSION=2.98.0
+ARG GH_VERSION=2.106.0
 
 RUN set -eux; \
     archive="gh_${GH_VERSION}_linux_${TARGETARCH}.tar.gz"; \
     base_url="https://github.com/cli/cli/releases/download/v${GH_VERSION}"; \
     case "${TARGETARCH}" in \
-        amd64) checksum="3b8ac6b30336802fc1a858d7c084e11cdf24ac1a761ca90b68022d7d729208de" ;; \
-        arm64) checksum="cf689084f3a3618f7eae4a2420d335d74626d65f5e594b9828d125d69f800d86" ;; \
+        amd64) checksum="a476449fa9625413c54a3734eded62e9e480e49f421ff08e7f3b3879c059a033" ;; \
+        arm64) checksum="5e8a0c51e1a8345f36bd0b8bb88604b6a5388df16f3ab3e3b9b6d794fa223a67" ;; \
         *) echo "unsupported TARGETARCH: ${TARGETARCH}"; exit 1 ;; \
     esac; \
     curl -fsSL -o /tmp/gh.tgz "${base_url}/${archive}"; \

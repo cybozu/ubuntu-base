@@ -59,11 +59,11 @@ RUN set -eux; \
     install -m 0644 /tmp/LICENSE /usr/local/grpcurl/LICENSE; \
     rm -f /tmp/grpcurl /tmp/LICENSE /tmp/grpcurl.tgz
 
-ARG CRANE_VERSION=0.21.9
+ARG CRANE_VERSION=0.22.1
 RUN set -eux; \
     case "${TARGETARCH}" in \
-        amd64) crane_arch="x86_64"; checksum="5c16d8ddb971cb1d5e6ed8b1e743da8224414eeba2c2762d8f1a61b2f095699e" ;; \
-        arm64) crane_arch="arm64"; checksum="1f4c647b7bb260ab5435661df5b526cf59950ebf95201790db7183ac189cbcbd" ;; \
+        amd64) crane_arch="x86_64"; checksum="0ab7a1d6932a213aed964ce97666c3077fe691c8606413674a8b3e0b9ec4cda0" ;; \
+        arm64) crane_arch="arm64"; checksum="898c0cff975f898a33e8c4580bdafb0e7c02c7faa33374e946762f97c4ab7110" ;; \
         *) echo "unsupported TARGETARCH: ${TARGETARCH}"; exit 1 ;; \
     esac; \
     base_url="https://github.com/google/go-containerregistry/releases/download/v${CRANE_VERSION}"; \
