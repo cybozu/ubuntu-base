@@ -17,9 +17,9 @@
 | binutils | 2.42-4ubuntu2.11 | GNU assembler, linker and binary utilities |
 | binutils-common:amd64 | 2.42-4ubuntu2.11 | Common files for the GNU assembler, linker and binary utilities |
 | binutils-x86-64-linux-gnu | 2.42-4ubuntu2.11 | GNU binary utilities, for x86-64-linux-gnu target |
-| bsdextrautils | 2.39.3-9ubuntu6.6 | extra utilities from 4.4BSD-Lite |
+| bsdextrautils | 2.39.3-9ubuntu6.7 | extra utilities from 4.4BSD-Lite |
 | bsdmainutils | 12.1.8 | Transitional package for more utilities from FreeBSD |
-| bsdutils | 1:2.39.3-9ubuntu6.6 | basic utilities from 4.4BSD-Lite |
+| bsdutils | 1:2.39.3-9ubuntu6.7 | basic utilities from 4.4BSD-Lite |
 | ca-certificates | 20261130ubuntu0.24.04.1 | Common CA certificates |
 | conntrack | 1:1.4.8-1ubuntu1 | Program to modify the conntrack tables |
 | coreutils | 9.4-3ubuntu6.3 | GNU core utilities |
@@ -57,7 +57,7 @@
 | libaudit1:amd64 | 1:3.1.2-2.1ubuntu0.1 | Dynamic library for security auditing |
 | libbabeltrace1:amd64 | 1.5.11-3build3 | Babeltrace conversion libraries |
 | libbinutils:amd64 | 2.42-4ubuntu2.11 | GNU binary utilities (private shared library) |
-| libblkid1:amd64 | 2.39.3-9ubuntu6.6 | block device ID library |
+| libblkid1:amd64 | 2.39.3-9ubuntu6.7 | block device ID library |
 | libbpf1:amd64 | 1:1.3.0-2build2 | eBPF helper library (shared library) |
 | libbrotli1:amd64 | 1.1.0-2ubuntu0.1 | library implementing brotli encoder and decoder (shared libraries) |
 | libbsd0:amd64 | 0.12.1-1build1.1 | utility functions from BSD systems - shared library |
@@ -121,13 +121,13 @@
 | libmaxminddb0:amd64 | 1.9.1-1build1 | IP geolocation database library |
 | libmd0:amd64 | 1.1.0-2build1.1 | message digest functions from BSD systems - shared library |
 | libmnl0:amd64 | 1.0.5-2build1 | minimalistic Netlink communication library |
-| libmount1:amd64 | 2.39.3-9ubuntu6.6 | device mounting library |
+| libmount1:amd64 | 2.39.3-9ubuntu6.7 | device mounting library |
 | libmpfr6:amd64 | 4.2.1-1build1.1 | multiple precision floating-point computation |
 | libncursesw6:amd64 | 6.4+20240113-1ubuntu2.2 | shared libraries for terminal handling (wide character support) |
 | libnetfilter-conntrack3:amd64 | 1.0.9-6build1 | Netfilter netlink-conntrack library |
 | libnettle8t64:amd64 | 3.9.1-2.2build1.1 | low level cryptographic library (symmetric and one-way cryptos) |
 | libnfnetlink0:amd64 | 1.0.2-2build1 | Netfilter netlink library |
-| libnghttp2-14:amd64 | 1.59.0-1ubuntu0.4 | library implementing HTTP/2 protocol (shared library) |
+| libnghttp2-14:amd64 | 1.59.0-1ubuntu0.5 | library implementing HTTP/2 protocol (shared library) |
 | libnl-3-200:amd64 | 3.7.0-0.3build1.1 | library for dealing with netlink sockets |
 | libnl-route-3-200:amd64 | 3.7.0-0.3build1.1 | library for dealing with netlink sockets - route interface |
 | libnpth0t64:amd64 | 1.6-3.1build1 | replacement for GNU Pth using system threads |
@@ -160,11 +160,11 @@
 | libsensors5:amd64 | 1:3.6.0-9build1 | library to read temperature/voltage/fan sensors |
 | libsepol2:amd64 | 3.5-2build1 | SELinux library for manipulating binary security policies |
 | libsframe1:amd64 | 2.42-4ubuntu2.11 | Library to handle the SFrame format (runtime library) |
-| libsmartcols1:amd64 | 2.39.3-9ubuntu6.6 | smart column output alignment library |
+| libsmartcols1:amd64 | 2.39.3-9ubuntu6.7 | smart column output alignment library |
 | libsodium23:amd64 | 1.0.18-1ubuntu0.24.04.1 | Network communication, cryptography and signaturing library |
 | libsource-highlight-common | 3.1.9-4.3build1 | architecture-independent files for source highlighting library |
 | libsource-highlight4t64:amd64 | 3.1.9-4.3build1 | source highlighting library |
-| libsqlite3-0:amd64 | 3.45.1-1ubuntu2.11 | SQLite 3 shared library |
+| libsqlite3-0:amd64 | 3.45.1-1ubuntu2.12 | SQLite 3 shared library |
 | libss2:amd64 | 1.47.0-2.4~exp1ubuntu4.1 | command-line interface parsing library |
 | libssh-4:amd64 | 0.10.6-2ubuntu0.6 | tiny C SSH library (OpenSSL flavor) |
 | libssl3t64:amd64 | 3.0.13-0ubuntu3.17 | Secure Sockets Layer toolkit - shared libraries |
@@ -178,7 +178,7 @@
 | libudev1:amd64 | 255.4-1ubuntu8.19 | libudev shared library |
 | libunistring5:amd64 | 1.1-2build1.1 | Unicode string library for C |
 | libunwind8:amd64 | 1.6.2-3build1.1 | library to determine the call-chain of a program - runtime |
-| libuuid1:amd64 | 2.39.3-9ubuntu6.6 | Universally Unique ID library |
+| libuuid1:amd64 | 2.39.3-9ubuntu6.7 | Universally Unique ID library |
 | libuv1t64:amd64 | 1.48.0-1.1build1 | asynchronous event notification library - runtime library |
 | libwrap0:amd64 | 7.6.q-33 | Wietse Venema's TCP wrappers library |
 | libxml2:amd64 | 2.9.14+dfsg-1.3ubuntu3.10 | GNOME XML library |
@@ -193,7 +193,7 @@
 | mawk | 1.3.4.20240123-1build1 | Pattern scanning and text processing language |
 | media-types | 10.1.0 | List of standard media types and their usual file extension |
 | moreutils | 0.69-1 | additional Unix utilities |
-| mount | 2.39.3-9ubuntu6.6 | tools for mounting and manipulating filesystems |
+| mount | 2.39.3-9ubuntu6.7 | tools for mounting and manipulating filesystems |
 | mysql-client | 8.0.46-0ubuntu0.24.04.5 | MySQL database client (metapackage depending on the latest version) |
 | mysql-client-8.0 | 8.0.46-0ubuntu0.24.04.5 | MySQL database client binaries |
 | mysql-client-core-8.0 | 8.0.46-0ubuntu0.24.04.5 | MySQL database core client binaries |
@@ -231,7 +231,7 @@
 | sensible-utils | 0.0.22 | Utilities for sensible alternative selection |
 | smartmontools | 7.4-2build1 | control and monitor storage systems using S.M.A.R.T. |
 | socat | 1.8.0.0-4ubuntu0.1 | multipurpose relay for bidirectional data transfer |
-| sqlite3 | 3.45.1-1ubuntu2.11 | Command line interface for SQLite 3 |
+| sqlite3 | 3.45.1-1ubuntu2.12 | Command line interface for SQLite 3 |
 | strace | 6.8-0ubuntu2 | System call tracer |
 | sysstat | 12.6.1-2 | system performance tools for Linux |
 | sysvinit-utils | 3.08-6ubuntu3 | System-V-like utilities |
@@ -246,7 +246,7 @@
 | ucf | 3.0043+nmu1 | Update Configuration File(s): preserve user changes to config files |
 | unminimize | 0.2.1 | Un-minimize your minimial images or setup |
 | unzip | 6.0-28ubuntu4.1 | De-archiver for .zip files |
-| util-linux | 2.39.3-9ubuntu6.6 | miscellaneous system utilities |
+| util-linux | 2.39.3-9ubuntu6.7 | miscellaneous system utilities |
 | vim | 2:9.1.0016-1ubuntu7.20 | Vi IMproved - enhanced vi editor |
 | vim-common | 2:9.1.0016-1ubuntu7.20 | Vi IMproved - Common files |
 | vim-runtime | 2:9.1.0016-1ubuntu7.20 | Vi IMproved - Runtime files |

@@ -17,9 +17,9 @@
 | binutils | 2.46-3ubuntu2.1 | GNU assembler, linker and binary utilities |
 | binutils-common:amd64 | 2.46-3ubuntu2.1 | Common files for the GNU assembler, linker and binary utilities |
 | binutils-x86-64-linux-gnu | 2.46-3ubuntu2.1 | GNU binary utilities, for x86-64-linux-gnu target |
-| bsdextrautils | 2.41.3-3ubuntu2.2 | extra utilities from 4.4BSD-Lite |
+| bsdextrautils | 2.41.3-3ubuntu2.4 | extra utilities from 4.4BSD-Lite |
 | bsdmainutils | 12.1.8build1 | Transitional package for more utilities from FreeBSD |
-| bsdutils | 1:2.41.3-3ubuntu2.2 | basic utilities from 4.4BSD-Lite |
+| bsdutils | 1:2.41.3-3ubuntu2.4 | basic utilities from 4.4BSD-Lite |
 | ca-certificates | 20261130ubuntu0.26.04.1 | Common CA certificates |
 | conntrack | 1:1.4.9-1 | Program to modify the conntrack tables |
 | coreutils | 9.5-1ubuntu2+0.0.0~ubuntu25 | coreutils meta package |
@@ -59,7 +59,7 @@
 | libaudit1:amd64 | 1:4.1.2-1ubuntu0.1 | Dynamic library for security auditing |
 | libbabeltrace1:amd64 | 1.5.11-5build1 | Babeltrace conversion libraries |
 | libbinutils:amd64 | 2.46-3ubuntu2.1 | GNU binary utilities (private shared library) |
-| libblkid1:amd64 | 2.41.3-3ubuntu2.2 | block device ID library |
+| libblkid1:amd64 | 2.41.3-3ubuntu2.4 | block device ID library |
 | libbpf1:amd64 | 1:1.6.3-1ubuntu1 | eBPF helper library (shared library) |
 | libbrotli1:amd64 | 1.2.0-3ubuntu0.1 | library implementing brotli encoder and decoder (shared libraries) |
 | libbsd0:amd64 | 0.12.2-2build2 | utility functions from BSD systems - shared library |
@@ -126,13 +126,13 @@
 | libmaxminddb0:amd64 | 1.12.2-1build2 | IP geolocation database library |
 | libmd0:amd64 | 1.1.0-2build4 | message digest functions from BSD systems - shared library |
 | libmnl0:amd64 | 1.0.5-3build1 | minimalistic Netlink communication library |
-| libmount1:amd64 | 2.41.3-3ubuntu2.2 | device mounting library |
+| libmount1:amd64 | 2.41.3-3ubuntu2.4 | device mounting library |
 | libmpfr6:amd64 | 4.2.2-3 | multiple precision floating-point computation |
 | libncursesw6:amd64 | 6.6+20251231-1 | shared libraries for terminal handling (wide character support) |
 | libnetfilter-conntrack3:amd64 | 1.1.1-1 | Netfilter netlink-conntrack library |
 | libnettle8t64:amd64 | 3.10.2-1 | low level cryptographic library (symmetric and one-way cryptos) |
 | libnfnetlink0:amd64 | 1.0.2-3build1 | Netfilter netlink library |
-| libnghttp2-14:amd64 | 1.68.0-2ubuntu0.2 | library implementing HTTP/2 protocol (shared library) |
+| libnghttp2-14:amd64 | 1.68.0-2ubuntu0.3 | library implementing HTTP/2 protocol (shared library) |
 | libnl-3-200:amd64 | 3.12.0-2 | library for dealing with netlink sockets |
 | libnl-route-3-200:amd64 | 3.12.0-2 | library for dealing with netlink sockets - route interface |
 | libonig5:amd64 | 6.9.10-1build1 | regular expressions library |
@@ -164,7 +164,7 @@
 | libsensors5:amd64 | 1:3.6.2-2build1 | library to read temperature/voltage/fan sensors |
 | libsepol2:amd64 | 3.9-2 | SELinux library for manipulating binary security policies |
 | libsframe3:amd64 | 2.46-3ubuntu2.1 | Library to handle the SFrame format (runtime library) |
-| libsmartcols1:amd64 | 2.41.3-3ubuntu2.2 | smart column output alignment library |
+| libsmartcols1:amd64 | 2.41.3-3ubuntu2.4 | smart column output alignment library |
 | libsodium23:amd64 | 1.0.18-2 | Network communication, cryptography and signaturing library |
 | libsource-highlight-common | 3.1.9-4.3build2 | architecture-independent files for source highlighting library |
 | libsource-highlight4t64:amd64 | 3.1.9-4.3build2 | source highlighting library |
@@ -189,7 +189,7 @@
 | libunistring5:amd64 | 1.3-2build1 | Unicode string library for C |
 | libunwind8:amd64 | 1.8.3-0ubuntu1 | library to determine the call-chain of a program - runtime |
 | liburcu8t64:amd64 | 0.15.6-1 | userspace RCU (read-copy-update) library |
-| libuuid1:amd64 | 2.41.3-3ubuntu2.2 | Universally Unique ID library |
+| libuuid1:amd64 | 2.41.3-3ubuntu2.4 | Universally Unique ID library |
 | libuv1t64:amd64 | 1.51.0-2ubuntu1 | asynchronous event notification library - runtime library |
 | libwrap0:amd64 | 7.6.q-36build2 | Wietse Venema's TCP wrappers library |
 | libxml2-16:amd64 | 2.15.2+dfsg-0.1ubuntu0.3 | GNOME XML library |
@@ -197,7 +197,7 @@
 | libxxhash0:amd64 | 0.8.3-2build1 | shared library for xxhash |
 | libzstd1:amd64 | 1.5.7+dfsg-3 | fast lossless compression algorithm |
 | locales | 2.43-2ubuntu2.7 | GNU C Library: National Language (locale) data [support] |
-| login | 1:4.16.0-2+really2.41.3-3ubuntu2.2 | system login tools |
+| login | 1:4.16.0-2+really2.41.3-3ubuntu2.4 | system login tools |
 | login.defs | 1:4.17.4-2ubuntu3 | system user management configuration |
 | logsave | 1.47.2-3ubuntu4 | save the output of a command in a log file |
 | lsb-release | 12.1-2build1 | Linux Standard Base version reporting utility (minimal implementation) |
@@ -205,7 +205,7 @@
 | mawk | 1.3.4.20260129-1 | Pattern scanning and text processing language |
 | media-types | 14.0.0build1 | List of standard media types and their usual file extension |
 | moreutils | 0.69-1build1 | additional Unix utilities |
-| mount | 2.41.3-3ubuntu2.2 | tools for mounting and manipulating filesystems |
+| mount | 2.41.3-3ubuntu2.4 | tools for mounting and manipulating filesystems |
 | mysql-client | 8.4.13-0ubuntu0.26.04.2 | MySQL database client |
 | mysql-client-core | 8.4.13-0ubuntu0.26.04.2 | MySQL database core client binaries |
 | mysql-common | 5.8+1.1.1ubuntu2 | MySQL database common files, e.g. /etc/mysql/my.cnf |
@@ -257,7 +257,7 @@
 | ubuntu-keyring | 2023.11.28.1build1 | GnuPG keys of the Ubuntu archive |
 | ucf | 3.0052ubuntu1 | Update Configuration File(s): preserve user changes to config files |
 | unzip | 6.0-29ubuntu1 | De-archiver for .zip files |
-| util-linux | 2.41.3-3ubuntu2.2 | miscellaneous system utilities |
+| util-linux | 2.41.3-3ubuntu2.4 | miscellaneous system utilities |
 | vim | 2:9.1.2141-1ubuntu4.10 | Vi IMproved - enhanced vi editor |
 | vim-common | 2:9.1.2141-1ubuntu4.10 | Vi IMproved - Common files |
 | vim-runtime | 2:9.1.2141-1ubuntu4.10 | Vi IMproved - Runtime files |
