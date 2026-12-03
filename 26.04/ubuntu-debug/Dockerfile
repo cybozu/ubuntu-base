@@ -41,11 +41,11 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     && rm -rf /var/lib/apt/lists/*
 
 ARG TARGETARCH
-ARG AWSCLI_VERSION=2.36.29
+ARG AWSCLI_VERSION=2.43.2
 RUN set -eux; \
     case "${TARGETARCH}" in \
-        amd64) aws_arch="x86_64"; aws_checksum="cf000f7405c94742e2b3534e5436c8189e48752ccf548477ebaa1b6b8665cdb5" ;; \
-        arm64) aws_arch="aarch64"; aws_checksum="d08073ff20ad0b4a5bdcee344b35052caf7aa51383caa66865708eca407125d0" ;; \
+        amd64) aws_arch="x86_64"; aws_checksum="2202f3325020120d15bb607616addab35844abc415ed948a325aa8d6b634b705" ;; \
+        arm64) aws_arch="aarch64"; aws_checksum="52e04e8ca1543c04096cbea59e5cad719b7f3fbefe78745ada59eab35cee1a04" ;; \
         *) echo "unsupported TARGETARCH: ${TARGETARCH}"; exit 1 ;; \
     esac; \
     curl -fsSL -o /tmp/awscliv2.zip "https://awscli.amazonaws.com/awscli-exe-linux-${aws_arch}-${AWSCLI_VERSION}.zip"; \
@@ -74,11 +74,11 @@ RUN set -eux; \
     install -m 0644 /tmp/LICENSE /usr/local/grpcurl/LICENSE; \
     rm -f /tmp/grpcurl /tmp/LICENSE /tmp/grpcurl.tgz
 
-ARG CRANE_VERSION=0.21.9
+ARG CRANE_VERSION=0.22.1
 RUN set -eux; \
     case "${TARGETARCH}" in \
-        amd64) crane_arch="x86_64"; checksum="5c16d8ddb971cb1d5e6ed8b1e743da8224414eeba2c2762d8f1a61b2f095699e" ;; \
-        arm64) crane_arch="arm64"; checksum="1f4c647b7bb260ab5435661df5b526cf59950ebf95201790db7183ac189cbcbd" ;; \
+        amd64) crane_arch="x86_64"; checksum="0ab7a1d6932a213aed964ce97666c3077fe691c8606413674a8b3e0b9ec4cda0" ;; \
+        arm64) crane_arch="arm64"; checksum="898c0cff975f898a33e8c4580bdafb0e7c02c7faa33374e946762f97c4ab7110" ;; \
         *) echo "unsupported TARGETARCH: ${TARGETARCH}"; exit 1 ;; \
     esac; \
     base_url="https://github.com/google/go-containerregistry/releases/download/v${CRANE_VERSION}"; \
