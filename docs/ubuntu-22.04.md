@@ -78,8 +78,8 @@
 | libpsl5:amd64 | 0.21.0-1.2build2 | Library for Public Suffix List (shared libraries) |
 | libreadline8:amd64 | 8.1.2-1 | GNU readline and history libraries, run-time libraries |
 | librtmp1:amd64 | 2.4+20151223.gitfa8646d.1-2build4 | toolkit for RTMP streams (shared library) |
-| libsasl2-2:amd64 | 2.1.27+dfsg2-3ubuntu1.3 | Cyrus SASL - authentication abstraction library |
-| libsasl2-modules-db:amd64 | 2.1.27+dfsg2-3ubuntu1.3 | Cyrus SASL - pluggable authentication modules (DB) |
+| libsasl2-2:amd64 | 2.1.27+dfsg2-3ubuntu1.4 | Cyrus SASL - authentication abstraction library |
+| libsasl2-modules-db:amd64 | 2.1.27+dfsg2-3ubuntu1.4 | Cyrus SASL - pluggable authentication modules (DB) |
 | libseccomp2:amd64 | 2.5.3-2ubuntu3~22.04.1 | high level interface to Linux seccomp filter |
 | libselinux1:amd64 | 3.3-1build2 | SELinux runtime shared libraries |
 | libsemanage-common | 3.3-1build2 | Common files for SELinux policy management libraries |
@@ -88,7 +88,7 @@
 | libsmartcols1:amd64 | 2.37.2-4ubuntu3.6 | smart column output alignment library |
 | libss2:amd64 | 1.46.5-2ubuntu1.2 | command-line interface parsing library |
 | libssh-4:amd64 | 0.9.6-2ubuntu0.22.04.9 | tiny C SSH library (OpenSSL flavor) |
-| libssl3:amd64 | 3.0.2-0ubuntu1.30 | Secure Sockets Layer toolkit - shared libraries |
+| libssl3:amd64 | 3.0.2-0ubuntu1.31 | Secure Sockets Layer toolkit - shared libraries |
 | libstdc++6:amd64 | 12.3.0-1ubuntu1~22.04.3 | GNU Standard C++ Library v3 |
 | libsystemd0:amd64 | 249.11-0ubuntu3.23 | systemd utility library |
 | libtasn1-6:amd64 | 4.18.0-4ubuntu0.2 | Manage ASN.1 structures (runtime) |
@@ -109,9 +109,9 @@
 | ncurses-base | 6.3-2ubuntu0.3 | basic terminal type definitions |
 | ncurses-bin | 6.3-2ubuntu0.3 | terminal-related programs and man pages |
 | netbase | 6.3 | Basic TCP/IP networking system |
-| openssl | 3.0.2-0ubuntu1.30 | Secure Sockets Layer toolkit - cryptographic utility |
+| openssl | 3.0.2-0ubuntu1.31 | Secure Sockets Layer toolkit - cryptographic utility |
 | passwd | 1:4.8.1-2ubuntu2.2 | change and administer password and group data |
-| perl-base | 5.34.0-3ubuntu1.10 | minimal Perl system |
+| perl-base | 5.34.0-3ubuntu1.11 | minimal Perl system |
 | procps | 2:3.3.17-6ubuntu2.1 | /proc file system utilities |
 | readline-common | 8.1.2-1 | GNU readline and history libraries, common files |
 | sed | 4.8-1ubuntu2.1 | GNU stream editor for filtering/transforming text |
