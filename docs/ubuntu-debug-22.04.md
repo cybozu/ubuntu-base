@@ -142,7 +142,7 @@
 | libpcap0.8:amd64 | 1.10.1-4ubuntu1.22.04.3 | system interface for user-level packet capture |
 | libpcre2-8-0:amd64 | 10.39-3ubuntu0.2 | New Perl Compatible Regular Expression Library- 8 bit runtime files |
 | libpcre3:amd64 | 2:8.39-13ubuntu0.22.04.1 | Old Perl 5 Compatible Regular Expression Library - runtime files |
-| libperl5.34:amd64 | 5.34.0-3ubuntu1.10 | shared Perl library |
+| libperl5.34:amd64 | 5.34.0-3ubuntu1.11 | shared Perl library |
 | libpopt0:amd64 | 1.18-3build1 | lib for parsing cmdline parameters |
 | libprocps8:amd64 | 2:3.3.17-6ubuntu2.1 | library for accessing process information from /proc |
 | libpsl5:amd64 | 0.21.0-1.2build2 | Library for Public Suffix List (shared libraries) |
@@ -152,8 +152,8 @@
 | libpython3.10-stdlib:amd64 | 3.10.12-1~22.04.18 | Interactive high-level object-oriented language (standard library, version 3.10) |
 | libreadline8:amd64 | 8.1.2-1 | GNU readline and history libraries, run-time libraries |
 | librtmp1:amd64 | 2.4+20151223.gitfa8646d.1-2build4 | toolkit for RTMP streams (shared library) |
-| libsasl2-2:amd64 | 2.1.27+dfsg2-3ubuntu1.3 | Cyrus SASL - authentication abstraction library |
-| libsasl2-modules-db:amd64 | 2.1.27+dfsg2-3ubuntu1.3 | Cyrus SASL - pluggable authentication modules (DB) |
+| libsasl2-2:amd64 | 2.1.27+dfsg2-3ubuntu1.4 | Cyrus SASL - authentication abstraction library |
+| libsasl2-modules-db:amd64 | 2.1.27+dfsg2-3ubuntu1.4 | Cyrus SASL - pluggable authentication modules (DB) |
 | libsctp1:amd64 | 1.0.19+dfsg-1build1 | user-space access to Linux kernel SCTP - shared library |
 | libseccomp2:amd64 | 2.5.3-2ubuntu3~22.04.1 | high level interface to Linux seccomp filter |
 | libselinux1:amd64 | 3.3-1build2 | SELinux runtime shared libraries |
@@ -167,10 +167,10 @@
 | libsodium23:amd64 | 1.0.18-1ubuntu0.22.04.1 | Network communication, cryptography and signaturing library |
 | libsource-highlight-common | 3.1.9-4.1build2 | architecture-independent files for source highlighting library |
 | libsource-highlight4v5 | 3.1.9-4.1build2 | source highlighting library |
-| libsqlite3-0:amd64 | 3.37.2-2ubuntu0.8 | SQLite 3 shared library |
+| libsqlite3-0:amd64 | 3.37.2-2ubuntu0.10 | SQLite 3 shared library |
 | libss2:amd64 | 1.46.5-2ubuntu1.2 | command-line interface parsing library |
 | libssh-4:amd64 | 0.9.6-2ubuntu0.22.04.9 | tiny C SSH library (OpenSSL flavor) |
-| libssl3:amd64 | 3.0.2-0ubuntu1.30 | Secure Sockets Layer toolkit - shared libraries |
+| libssl3:amd64 | 3.0.2-0ubuntu1.31 | Secure Sockets Layer toolkit - shared libraries |
 | libstdc++6:amd64 | 12.3.0-1ubuntu1~22.04.3 | GNU Standard C++ Library v3 |
 | libsystemd0:amd64 | 249.11-0ubuntu3.23 | systemd utility library |
 | libtasn1-6:amd64 | 4.18.0-4ubuntu0.2 | Manage ASN.1 structures (runtime) |
@@ -222,11 +222,11 @@
 | net-tools | 1.60+git20181103.0eebece-1ubuntu5.4 | NET-3 networking toolkit |
 | netbase | 6.3 | Basic TCP/IP networking system |
 | openssh-client | 1:8.9p1-3ubuntu0.18 | secure shell (SSH) client, for secure access to remote machines |
-| openssl | 3.0.2-0ubuntu1.30 | Secure Sockets Layer toolkit - cryptographic utility |
+| openssl | 3.0.2-0ubuntu1.31 | Secure Sockets Layer toolkit - cryptographic utility |
 | passwd | 1:4.8.1-2ubuntu2.2 | change and administer password and group data |
-| perl | 5.34.0-3ubuntu1.10 | Larry Wall's Practical Extraction and Report Language |
-| perl-base | 5.34.0-3ubuntu1.10 | minimal Perl system |
-| perl-modules-5.34 | 5.34.0-3ubuntu1.10 | Core Perl modules |
+| perl | 5.34.0-3ubuntu1.11 | Larry Wall's Practical Extraction and Report Language |
+| perl-base | 5.34.0-3ubuntu1.11 | minimal Perl system |
+| perl-modules-5.34 | 5.34.0-3ubuntu1.11 | Core Perl modules |
 | procps | 2:3.3.17-6ubuntu2.1 | /proc file system utilities |
 | python3 | 3.10.6-1~22.04.1 | interactive high-level object-oriented language (default python3 version) |
 | python3-botocore | 1.23.34+repack-1 | Low-level, data-driven core of boto 3 (Python 3) |
@@ -259,7 +259,7 @@
 | sgml-base | 1.30 | SGML infrastructure and SGML catalog file support |
 | smartmontools | 7.2-1ubuntu0.1 | control and monitor storage systems using S.M.A.R.T. |
 | socat | 1.7.4.1-3ubuntu4 | multipurpose relay for bidirectional data transfer |
-| sqlite3 | 3.37.2-2ubuntu0.8 | Command line interface for SQLite 3 |
+| sqlite3 | 3.37.2-2ubuntu0.10 | Command line interface for SQLite 3 |
 | strace | 5.16-0ubuntu3 | System call tracer |
 | sysstat | 12.5.2-2ubuntu0.2 | system performance tools for Linux |
 | sysvinit-utils | 3.01-1ubuntu1 | System-V-like utilities |
