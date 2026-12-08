@@ -85,7 +85,7 @@
 | libdw1t64:amd64 | 0.194-4 | library that provides access to the DWARF debug information |
 | libedit2:amd64 | 3.1-20251016-1 | BSD editline and history libraries |
 | libelf1t64:amd64 | 0.194-4 | library to read and write ELF files |
-| libexpat1:amd64 | 2.7.4-1ubuntu0.4 | XML parsing C library - runtime library |
+| libexpat1:amd64 | 2.7.4-1ubuntu0.5 | XML parsing C library - runtime library |
 | libext2fs2t64:amd64 | 1.47.2-3ubuntu4 | ext2/ext3/ext4 file system libraries |
 | libffi8:amd64 | 3.5.2-4 | Foreign Function Interface library runtime |
 | libfido2-1:amd64 | 1.16.0-2build1 | library for generating and verifying FIDO 2.0 objects |
@@ -143,7 +143,7 @@
 | libpam0g:amd64 | 1.7.0-5ubuntu3.2 | Pluggable Authentication Modules library |
 | libpcap0.8t64:amd64 | 1.10.6-1ubuntu1.2 | system interface for user-level packet capture |
 | libpcre2-8-0:amd64 | 10.46-1ubuntu0.1 | New Perl Compatible Regular Expression Library- 8 bit runtime files |
-| libperl5.40:amd64 | 5.40.1-7ubuntu0.4 | shared Perl library |
+| libperl5.40:amd64 | 5.40.1-7ubuntu0.5 | shared Perl library |
 | libpopt0:amd64 | 1.19+dfsg-2build1 | lib for parsing cmdline parameters |
 | libproc2-0:amd64 | 2:4.0.4-9ubuntu1 | library for accessing process information from /proc |
 | libpsl5t64:amd64 | 0.21.2-1.1build2 | Library for Public Suffix List (shared libraries) |
@@ -195,10 +195,10 @@
 | libxml2-16:amd64 | 2.15.2+dfsg-0.1ubuntu0.3 | GNOME XML library |
 | libxtables12:amd64 | 1.8.11-2ubuntu3 | netfilter xtables library |
 | libxxhash0:amd64 | 0.8.3-2build1 | shared library for xxhash |
-| libzstd1:amd64 | 1.5.7+dfsg-3 | fast lossless compression algorithm |
+| libzstd1:amd64 | 1.5.7+dfsg-3ubuntu0.1 | fast lossless compression algorithm |
 | locales | 2.43-2ubuntu2.7 | GNU C Library: National Language (locale) data [support] |
 | login | 1:4.16.0-2+really2.41.3-3ubuntu2.4 | system login tools |
-| login.defs | 1:4.17.4-2ubuntu3 | system user management configuration |
+| login.defs | 1:4.17.4-2ubuntu3.1 | system user management configuration |
 | logsave | 1.47.2-3ubuntu4 | save the output of a command in a log file |
 | lsb-release | 12.1-2build1 | Linux Standard Base version reporting utility (minimal implementation) |
 | lv | 4.51-10.1 | Powerful Multilingual File Viewer |
@@ -206,8 +206,8 @@
 | media-types | 14.0.0build1 | List of standard media types and their usual file extension |
 | moreutils | 0.69-1build1 | additional Unix utilities |
 | mount | 2.41.3-3ubuntu2.4 | tools for mounting and manipulating filesystems |
-| mysql-client | 8.4.13-0ubuntu0.26.04.2 | MySQL database client |
-| mysql-client-core | 8.4.13-0ubuntu0.26.04.2 | MySQL database core client binaries |
+| mysql-client | 8.4.13.1-0ubuntu0.26.04.1 | MySQL database client |
+| mysql-client-core | 8.4.13.1-0ubuntu0.26.04.1 | MySQL database core client binaries |
 | mysql-common | 5.8+1.1.1ubuntu2 | MySQL database common files, e.g. /etc/mysql/my.cnf |
 | ncal | 12.1.8build1 | display a calendar and the date of Easter |
 | ncurses-base | 6.6+20251231-1 | basic terminal type definitions |
@@ -217,10 +217,10 @@
 | openssh-client | 1:10.2p1-2ubuntu3.8 | secure shell (SSH) client, for secure access to remote machines |
 | openssl | 3.5.5-1ubuntu3.8 | Secure Sockets Layer toolkit - cryptographic utility |
 | openssl-provider-legacy | 3.5.5-1ubuntu3.8 | Secure Sockets Layer toolkit - cryptographic utility |
-| passwd | 1:4.17.4-2ubuntu3 | change and administer password and group data |
-| perl | 5.40.1-7ubuntu0.4 | Larry Wall's Practical Extraction and Report Language |
-| perl-base | 5.40.1-7ubuntu0.4 | minimal Perl system |
-| perl-modules-5.40 | 5.40.1-7ubuntu0.4 | Core Perl modules |
+| passwd | 1:4.17.4-2ubuntu3.1 | change and administer password and group data |
+| perl | 5.40.1-7ubuntu0.5 | Larry Wall's Practical Extraction and Report Language |
+| perl-base | 5.40.1-7ubuntu0.5 | minimal Perl system |
+| perl-modules-5.40 | 5.40.1-7ubuntu0.5 | Core Perl modules |
 | procps | 2:4.0.4-9ubuntu1 | /proc file system utilities |
 | python3 | 3.14.3-0ubuntu2 | interactive high-level object-oriented language (default python3 version) |
 | python3-certifi | 2026.1.4+ds-1 | root certificates for validating SSL certs and verifying TLS hosts (python3) |

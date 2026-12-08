@@ -96,7 +96,7 @@
 | libunistring5:amd64 | 1.1-2build1.1 | Unicode string library for C |
 | libuuid1:amd64 | 2.39.3-9ubuntu6.7 | Universally Unique ID library |
 | libxxhash0:amd64 | 0.8.2-2build1 | shared library for xxhash |
-| libzstd1:amd64 | 1.5.5+dfsg2-2build1.1 | fast lossless compression algorithm |
+| libzstd1:amd64 | 1.5.5+dfsg2-2ubuntu0.1 | fast lossless compression algorithm |
 | locales | 2.39-0ubuntu8.12 | GNU C Library: National Language (locale) data [support] |
 | login | 1:4.13+dfsg1-4ubuntu3.2 | system login tools |
 | logsave | 1.47.0-2.4~exp1ubuntu4.1 | save the output of a command in a log file |

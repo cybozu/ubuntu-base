@@ -83,7 +83,7 @@
 | libdpkg-perl | 1.23.7ubuntu1 | Dpkg perl modules |
 | libedit2:amd64 | 3.1-20251016-1 | BSD editline and history libraries |
 | liberror-perl | 0.17030-1 | Perl module for error/exception handling in an OO-ish way |
-| libexpat1:amd64 | 2.7.4-1ubuntu0.4 | XML parsing C library - runtime library |
+| libexpat1:amd64 | 2.7.4-1ubuntu0.5 | XML parsing C library - runtime library |
 | libext2fs2t64:amd64 | 1.47.2-3ubuntu4 | ext2/ext3/ext4 file system libraries |
 | libffi8:amd64 | 3.5.2-4 | Foreign Function Interface library runtime |
 | libfido2-1:amd64 | 1.16.0-2build1 | library for generating and verifying FIDO 2.0 objects |
@@ -130,7 +130,7 @@
 | libpam-runtime | 1.7.0-5ubuntu3.2 | Runtime support for the PAM library |
 | libpam0g:amd64 | 1.7.0-5ubuntu3.2 | Pluggable Authentication Modules library |
 | libpcre2-8-0:amd64 | 10.46-1ubuntu0.1 | New Perl Compatible Regular Expression Library- 8 bit runtime files |
-| libperl5.40:amd64 | 5.40.1-7ubuntu0.4 | shared Perl library |
+| libperl5.40:amd64 | 5.40.1-7ubuntu0.5 | shared Perl library |
 | libproc2-0:amd64 | 2:4.0.4-9ubuntu1 | library for accessing process information from /proc |
 | libpsl5t64:amd64 | 0.21.2-1.1build2 | Library for Public Suffix List (shared libraries) |
 | libquadmath0:amd64 | 16-20260322-1ubuntu1 | GCC Quad-Precision Math Library |
@@ -161,11 +161,11 @@
 | libunistring5:amd64 | 1.3-2build1 | Unicode string library for C |
 | libuuid1:amd64 | 2.41.3-3ubuntu2.4 | Universally Unique ID library |
 | libxxhash0:amd64 | 0.8.3-2build1 | shared library for xxhash |
-| libzstd1:amd64 | 1.5.7+dfsg-3 | fast lossless compression algorithm |
-| linux-libc-dev:amd64 | 7.0.0-44.44 | Linux Kernel Headers for development |
+| libzstd1:amd64 | 1.5.7+dfsg-3ubuntu0.1 | fast lossless compression algorithm |
+| linux-libc-dev:amd64 | 7.0.0-48.48 | Linux Kernel Headers for development |
 | locales | 2.43-2ubuntu2.7 | GNU C Library: National Language (locale) data [support] |
 | login | 1:4.16.0-2+really2.41.3-3ubuntu2.4 | system login tools |
-| login.defs | 1:4.17.4-2ubuntu3 | system user management configuration |
+| login.defs | 1:4.17.4-2ubuntu3.1 | system user management configuration |
 | logsave | 1.47.2-3ubuntu4 | save the output of a command in a log file |
 | lto-disabled-list | 79 | list of packages not to build with LTO |
 | make | 4.4.1-3 | utility for directing compilation |
@@ -177,11 +177,11 @@
 | openssh-client | 1:10.2p1-2ubuntu3.8 | secure shell (SSH) client, for secure access to remote machines |
 | openssl | 3.5.5-1ubuntu3.8 | Secure Sockets Layer toolkit - cryptographic utility |
 | openssl-provider-legacy | 3.5.5-1ubuntu3.8 | Secure Sockets Layer toolkit - cryptographic utility |
-| passwd | 1:4.17.4-2ubuntu3 | change and administer password and group data |
+| passwd | 1:4.17.4-2ubuntu3.1 | change and administer password and group data |
 | patch | 2.8-2build1 | Apply a diff file to an original |
-| perl | 5.40.1-7ubuntu0.4 | Larry Wall's Practical Extraction and Report Language |
-| perl-base | 5.40.1-7ubuntu0.4 | minimal Perl system |
-| perl-modules-5.40 | 5.40.1-7ubuntu0.4 | Core Perl modules |
+| perl | 5.40.1-7ubuntu0.5 | Larry Wall's Practical Extraction and Report Language |
+| perl-base | 5.40.1-7ubuntu0.5 | minimal Perl system |
+| perl-modules-5.40 | 5.40.1-7ubuntu0.5 | Core Perl modules |
 | procps | 2:4.0.4-9ubuntu1 | /proc file system utilities |
 | readline-common | 8.3-4 | GNU readline and history libraries, common files |
 | rpcsvc-proto | 1.4.3-1build1 | RPC protocol compiler and definitions |

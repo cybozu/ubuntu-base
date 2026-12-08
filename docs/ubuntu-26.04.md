@@ -98,10 +98,10 @@
 | libunistring5:amd64 | 1.3-2build1 | Unicode string library for C |
 | libuuid1:amd64 | 2.41.3-3ubuntu2.4 | Universally Unique ID library |
 | libxxhash0:amd64 | 0.8.3-2build1 | shared library for xxhash |
-| libzstd1:amd64 | 1.5.7+dfsg-3 | fast lossless compression algorithm |
+| libzstd1:amd64 | 1.5.7+dfsg-3ubuntu0.1 | fast lossless compression algorithm |
 | locales | 2.43-2ubuntu2.7 | GNU C Library: National Language (locale) data [support] |
 | login | 1:4.16.0-2+really2.41.3-3ubuntu2.4 | system login tools |
-| login.defs | 1:4.17.4-2ubuntu3 | system user management configuration |
+| login.defs | 1:4.17.4-2ubuntu3.1 | system user management configuration |
 | logsave | 1.47.2-3ubuntu4 | save the output of a command in a log file |
 | mawk | 1.3.4.20260129-1 | Pattern scanning and text processing language |
 | mount | 2.41.3-3ubuntu2.4 | tools for mounting and manipulating filesystems |
@@ -110,8 +110,8 @@
 | netbase | 6.5build1 | Basic TCP/IP networking system |
 | openssl | 3.5.5-1ubuntu3.8 | Secure Sockets Layer toolkit - cryptographic utility |
 | openssl-provider-legacy | 3.5.5-1ubuntu3.8 | Secure Sockets Layer toolkit - cryptographic utility |
-| passwd | 1:4.17.4-2ubuntu3 | change and administer password and group data |
-| perl-base | 5.40.1-7ubuntu0.4 | minimal Perl system |
+| passwd | 1:4.17.4-2ubuntu3.1 | change and administer password and group data |
+| perl-base | 5.40.1-7ubuntu0.5 | minimal Perl system |
 | procps | 2:4.0.4-9ubuntu1 | /proc file system utilities |
 | readline-common | 8.3-4 | GNU readline and history libraries, common files |
 | rust-coreutils | 0.10.0-1ubuntu2~26.04.1 | Universal coreutils utils, written in Rust |

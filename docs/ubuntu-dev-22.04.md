@@ -75,7 +75,7 @@
 | libdpkg-perl | 1.21.1ubuntu2.6 | Dpkg perl modules |
 | libedit2:amd64 | 3.1-20210910-1build1 | BSD editline and history libraries |
 | liberror-perl | 0.17029-1 | Perl module for error/exception handling in an OO-ish way |
-| libexpat1:amd64 | 2.4.7-1ubuntu0.11 | XML parsing C library - runtime library |
+| libexpat1:amd64 | 2.4.7-1ubuntu0.13 | XML parsing C library - runtime library |
 | libext2fs2:amd64 | 1.46.5-2ubuntu1.2 | ext2/ext3/ext4 file system libraries |
 | libffi8:amd64 | 3.4.2-4 | Foreign Function Interface library runtime |
 | libfido2-1:amd64 | 1.10.0-1 | library for generating and verifying FIDO 2.0 objects |
@@ -106,9 +106,9 @@
 | libmount1:amd64 | 2.37.2-4ubuntu3.6 | device mounting library |
 | libmpc3:amd64 | 1.2.1-2build1 | multiple precision complex floating-point library |
 | libmpfr6:amd64 | 4.1.0-3build3 | multiple precision floating-point computation |
-| libncurses-dev:amd64 | 6.3-2ubuntu0.3 | developer's libraries for ncurses |
-| libncurses6:amd64 | 6.3-2ubuntu0.3 | shared libraries for terminal handling |
-| libncursesw6:amd64 | 6.3-2ubuntu0.3 | shared libraries for terminal handling (wide character support) |
+| libncurses-dev:amd64 | 6.3-2ubuntu0.4 | developer's libraries for ncurses |
+| libncurses6:amd64 | 6.3-2ubuntu0.4 | shared libraries for terminal handling |
+| libncursesw6:amd64 | 6.3-2ubuntu0.4 | shared libraries for terminal handling (wide character support) |
 | libnettle8:amd64 | 3.7.3-1build2 | low level cryptographic library (symmetric and one-way cryptos) |
 | libnghttp2-14:amd64 | 1.43.0-1ubuntu0.5 | library implementing HTTP/2 protocol (shared library) |
 | libnsl-dev:amd64 | 1.3.0-2build2 | libnsl development files |
@@ -121,15 +121,15 @@
 | libpam0g:amd64 | 1.4.0-11ubuntu2.8 | Pluggable Authentication Modules library |
 | libpcre2-8-0:amd64 | 10.39-3ubuntu0.2 | New Perl Compatible Regular Expression Library- 8 bit runtime files |
 | libpcre3:amd64 | 2:8.39-13ubuntu0.22.04.1 | Old Perl 5 Compatible Regular Expression Library - runtime files |
-| libperl5.34:amd64 | 5.34.0-3ubuntu1.10 | shared Perl library |
+| libperl5.34:amd64 | 5.34.0-3ubuntu1.11 | shared Perl library |
 | libprocps8:amd64 | 2:3.3.17-6ubuntu2.1 | library for accessing process information from /proc |
 | libpsl5:amd64 | 0.21.0-1.2build2 | Library for Public Suffix List (shared libraries) |
 | libquadmath0:amd64 | 12.3.0-1ubuntu1~22.04.3 | GCC Quad-Precision Math Library |
 | libreadline-dev:amd64 | 8.1.2-1 | GNU readline and history libraries, development files |
 | libreadline8:amd64 | 8.1.2-1 | GNU readline and history libraries, run-time libraries |
 | librtmp1:amd64 | 2.4+20151223.gitfa8646d.1-2build4 | toolkit for RTMP streams (shared library) |
-| libsasl2-2:amd64 | 2.1.27+dfsg2-3ubuntu1.3 | Cyrus SASL - authentication abstraction library |
-| libsasl2-modules-db:amd64 | 2.1.27+dfsg2-3ubuntu1.3 | Cyrus SASL - pluggable authentication modules (DB) |
+| libsasl2-2:amd64 | 2.1.27+dfsg2-3ubuntu1.4 | Cyrus SASL - authentication abstraction library |
+| libsasl2-modules-db:amd64 | 2.1.27+dfsg2-3ubuntu1.4 | Cyrus SASL - pluggable authentication modules (DB) |
 | libseccomp2:amd64 | 2.5.3-2ubuntu3~22.04.1 | high level interface to Linux seccomp filter |
 | libselinux1:amd64 | 3.3-1build2 | SELinux runtime shared libraries |
 | libsemanage-common | 3.3-1build2 | Common files for SELinux policy management libraries |
@@ -138,13 +138,13 @@
 | libsmartcols1:amd64 | 2.37.2-4ubuntu3.6 | smart column output alignment library |
 | libss2:amd64 | 1.46.5-2ubuntu1.2 | command-line interface parsing library |
 | libssh-4:amd64 | 0.9.6-2ubuntu0.22.04.9 | tiny C SSH library (OpenSSL flavor) |
-| libssl-dev:amd64 | 3.0.2-0ubuntu1.30 | Secure Sockets Layer toolkit - development files |
-| libssl3:amd64 | 3.0.2-0ubuntu1.30 | Secure Sockets Layer toolkit - shared libraries |
+| libssl-dev:amd64 | 3.0.2-0ubuntu1.31 | Secure Sockets Layer toolkit - development files |
+| libssl3:amd64 | 3.0.2-0ubuntu1.31 | Secure Sockets Layer toolkit - shared libraries |
 | libstdc++-11-dev:amd64 | 11.4.0-1ubuntu1~22.04.3 | GNU Standard C++ Library v3 (development files) |
 | libstdc++6:amd64 | 12.3.0-1ubuntu1~22.04.3 | GNU Standard C++ Library v3 |
 | libsystemd0:amd64 | 249.11-0ubuntu3.23 | systemd utility library |
 | libtasn1-6:amd64 | 4.18.0-4ubuntu0.2 | Manage ASN.1 structures (runtime) |
-| libtinfo6:amd64 | 6.3-2ubuntu0.3 | shared low-level terminfo library for terminal handling |
+| libtinfo6:amd64 | 6.3-2ubuntu0.4 | shared low-level terminfo library for terminal handling |
 | libtirpc-common | 1.3.2-2ubuntu0.1 | transport-independent RPC library - common files |
 | libtirpc-dev:amd64 | 1.3.2-2ubuntu0.1 | transport-independent RPC library - development files |
 | libtirpc3:amd64 | 1.3.2-2ubuntu0.1 | transport-independent RPC library |
@@ -155,25 +155,25 @@
 | libuuid1:amd64 | 2.37.2-4ubuntu3.6 | Universally Unique ID library |
 | libxxhash0:amd64 | 0.8.1-1 | shared library for xxhash |
 | libzstd1:amd64 | 1.4.8+dfsg-3build1 | fast lossless compression algorithm |
-| linux-libc-dev:amd64 | 5.15.0-204.214 | Linux Kernel Headers for development |
+| linux-libc-dev:amd64 | 5.15.0-208.218 | Linux Kernel Headers for development |
 | locales | 2.35-0ubuntu3.18 | GNU C Library: National Language (locale) data [support] |
-| login | 1:4.8.1-2ubuntu2.2 | system login tools |
+| login | 1:4.8.1-2ubuntu2.3 | system login tools |
 | logsave | 1.46.5-2ubuntu1.2 | save the output of a command in a log file |
 | lsb-base | 11.1.0ubuntu4 | Linux Standard Base init script functionality |
 | lto-disabled-list | 24 | list of packages not to build with LTO |
 | make | 4.3-4.1build1 | utility for directing compilation |
 | mawk | 1.3.4.20200120-3 | Pattern scanning and text processing language |
 | mount | 2.37.2-4ubuntu3.6 | tools for mounting and manipulating filesystems |
-| ncurses-base | 6.3-2ubuntu0.3 | basic terminal type definitions |
-| ncurses-bin | 6.3-2ubuntu0.3 | terminal-related programs and man pages |
+| ncurses-base | 6.3-2ubuntu0.4 | basic terminal type definitions |
+| ncurses-bin | 6.3-2ubuntu0.4 | terminal-related programs and man pages |
 | netbase | 6.3 | Basic TCP/IP networking system |
 | openssh-client | 1:8.9p1-3ubuntu0.18 | secure shell (SSH) client, for secure access to remote machines |
-| openssl | 3.0.2-0ubuntu1.30 | Secure Sockets Layer toolkit - cryptographic utility |
-| passwd | 1:4.8.1-2ubuntu2.2 | change and administer password and group data |
+| openssl | 3.0.2-0ubuntu1.31 | Secure Sockets Layer toolkit - cryptographic utility |
+| passwd | 1:4.8.1-2ubuntu2.3 | change and administer password and group data |
 | patch | 2.7.6-7build2 | Apply a diff file to an original |
-| perl | 5.34.0-3ubuntu1.10 | Larry Wall's Practical Extraction and Report Language |
-| perl-base | 5.34.0-3ubuntu1.10 | minimal Perl system |
-| perl-modules-5.34 | 5.34.0-3ubuntu1.10 | Core Perl modules |
+| perl | 5.34.0-3ubuntu1.11 | Larry Wall's Practical Extraction and Report Language |
+| perl-base | 5.34.0-3ubuntu1.11 | minimal Perl system |
+| perl-modules-5.34 | 5.34.0-3ubuntu1.11 | Core Perl modules |
 | procps | 2:3.3.17-6ubuntu2.1 | /proc file system utilities |
 | readline-common | 8.1.2-1 | GNU readline and history libraries, common files |
 | rpcsvc-proto | 1.4.2-0ubuntu6 | RPC protocol compiler and definitions |

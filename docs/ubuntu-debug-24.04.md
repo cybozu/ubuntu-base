@@ -82,7 +82,7 @@
 | libdw1t64:amd64 | 0.190-1.1ubuntu0.2 | library that provides access to the DWARF debug information |
 | libedit2:amd64 | 3.1-20230828-1build1 | BSD editline and history libraries |
 | libelf1t64:amd64 | 0.190-1.1ubuntu0.2 | library to read and write ELF files |
-| libexpat1:amd64 | 2.6.1-2ubuntu0.8 | XML parsing C library - runtime library |
+| libexpat1:amd64 | 2.6.1-2ubuntu0.9 | XML parsing C library - runtime library |
 | libext2fs2t64:amd64 | 1.47.0-2.4~exp1ubuntu4.1 | ext2/ext3/ext4 file system libraries |
 | libffi8:amd64 | 3.4.6-1build1 | Foreign Function Interface library runtime |
 | libfido2-1:amd64 | 1.14.0-1build3 | library for generating and verifying FIDO 2.0 objects |
@@ -99,7 +99,7 @@
 | libgssapi-krb5-2:amd64 | 1.20.1-6ubuntu2.12 | MIT Kerberos runtime libraries - krb5 GSS-API Mechanism |
 | libhogweed6t64:amd64 | 3.9.1-2.2build1.1 | low level cryptographic library (public-key cryptos) |
 | libibverbs1:amd64 | 50.0-2ubuntu0.2 | Library for direct userspace use of RDMA (InfiniBand/iWARP) |
-| libicu74:amd64 | 74.2-1ubuntu3.2 | International Components for Unicode |
+| libicu74:amd64 | 74.2-1ubuntu3.3 | International Components for Unicode |
 | libidn2-0:amd64 | 2.3.7-2build1.1 | Internationalized domain names (IDNA2008/TR46) library |
 | libio-pty-perl | 1:1.20-1build2 | Perl module for pseudo tty IO |
 | libipc-run-perl | 20231003.0-1 | Perl module for running processes |
@@ -184,7 +184,7 @@
 | libxml2:amd64 | 2.9.14+dfsg-1.3ubuntu3.10 | GNOME XML library |
 | libxtables12:amd64 | 1.8.10-3ubuntu2 | netfilter xtables library |
 | libxxhash0:amd64 | 0.8.2-2build1 | shared library for xxhash |
-| libzstd1:amd64 | 1.5.5+dfsg2-2build1.1 | fast lossless compression algorithm |
+| libzstd1:amd64 | 1.5.5+dfsg2-2ubuntu0.1 | fast lossless compression algorithm |
 | locales | 2.39-0ubuntu8.12 | GNU C Library: National Language (locale) data [support] |
 | login | 1:4.13+dfsg1-4ubuntu3.2 | system login tools |
 | logsave | 1.47.0-2.4~exp1ubuntu4.1 | save the output of a command in a log file |
@@ -194,9 +194,9 @@
 | media-types | 10.1.0 | List of standard media types and their usual file extension |
 | moreutils | 0.69-1 | additional Unix utilities |
 | mount | 2.39.3-9ubuntu6.7 | tools for mounting and manipulating filesystems |
-| mysql-client | 8.0.46-0ubuntu0.24.04.5 | MySQL database client (metapackage depending on the latest version) |
-| mysql-client-8.0 | 8.0.46-0ubuntu0.24.04.5 | MySQL database client binaries |
-| mysql-client-core-8.0 | 8.0.46-0ubuntu0.24.04.5 | MySQL database core client binaries |
+| mysql-client | 8.0.46-0ubuntu0.24.04.6 | MySQL database client (metapackage depending on the latest version) |
+| mysql-client-8.0 | 8.0.46-0ubuntu0.24.04.6 | MySQL database client binaries |
+| mysql-client-core-8.0 | 8.0.46-0ubuntu0.24.04.6 | MySQL database core client binaries |
 | mysql-common | 5.8+1.1.0build1 | MySQL database common files, e.g. /etc/mysql/my.cnf |
 | ncal | 12.1.8 | display a calendar and the date of Easter |
 | ncurses-base | 6.4+20240113-1ubuntu2.2 | basic terminal type definitions |
