@@ -4,9 +4,9 @@
 |------|---------|-------------|
 | adduser | 3.153ubuntu1 | add and remove users and groups |
 | apache2-utils | 2.4.66-2ubuntu2.9 | Apache HTTP Server (utility programs for web servers) |
-| apt | 3.2.1ubuntu0.1 | commandline package manager |
-| apt-transport-https | 3.2.1ubuntu0.1 | transitional package for https support |
-| apt-utils | 3.2.1ubuntu0.1 | package management related utility programs |
+| apt | 3.2.2ubuntu0.1 | commandline package manager |
+| apt-transport-https | 3.2.2ubuntu0.1 | transitional package for https support |
+| apt-utils | 3.2.2ubuntu0.1 | package management related utility programs |
 | base-files | 14ubuntu6.3 | Debian base system miscellaneous files |
 | base-passwd | 3.6.8 | Debian base system master password and group files |
 | bash | 5.3-2ubuntu1 | GNU Bourne Again SHell |
@@ -52,7 +52,7 @@
 | libacl1:amd64 | 2.3.2-2 | access control list - shared library |
 | libapr1t64:amd64 | 1.7.6-3 | Apache Portable Runtime Library |
 | libaprutil1t64:amd64 | 1.6.3-3ubuntu3.1 | Apache Portable Runtime Utility Library |
-| libapt-pkg7.0:amd64 | 3.2.1ubuntu0.1 | package management runtime library |
+| libapt-pkg7.0:amd64 | 3.2.2ubuntu0.1 | package management runtime library |
 | libatomic1:amd64 | 16-20260322-1ubuntu1 | support library providing __atomic built-in functions |
 | libattr1:amd64 | 1:2.5.2-4ubuntu0.1 | extended attribute handling - shared library |
 | libaudit-common | 1:4.1.2-1ubuntu0.1 | Dynamic library for security auditing - common files |
@@ -144,7 +144,7 @@
 | libpcap0.8t64:amd64 | 1.10.6-1ubuntu1.2 | system interface for user-level packet capture |
 | libpcre2-8-0:amd64 | 10.46-1ubuntu0.1 | New Perl Compatible Regular Expression Library- 8 bit runtime files |
 | libperl5.40:amd64 | 5.40.1-7ubuntu0.5 | shared Perl library |
-| libpopt0:amd64 | 1.19+dfsg-2build1 | lib for parsing cmdline parameters |
+| libpopt0:amd64 | 1.19+dfsg-2ubuntu0.26.04.1 | lib for parsing cmdline parameters |
 | libproc2-0:amd64 | 2:4.0.4-9ubuntu1 | library for accessing process information from /proc |
 | libpsl5t64:amd64 | 0.21.2-1.1build2 | Library for Public Suffix List (shared libraries) |
 | libpython3-stdlib:amd64 | 3.14.3-0ubuntu2 | interactive high-level object-oriented language (default python3 version) |
@@ -247,7 +247,7 @@
 | sysstat | 12.7.7-0ubuntu2 | system performance tools for Linux |
 | systemd | 259.9-0ubuntu0.1 | system and service manager |
 | sysvinit-utils | 3.15-5ubuntu1 | System-V-like utilities |
-| tar | 1.35+dfsg-4ubuntu0.4 | GNU version of the tar archiving utility |
+| tar | 1.35+dfsg-4ubuntu0.5 | GNU version of the tar archiving utility |
 | tcl-expect:amd64 | 5.45.4-4build1 | Automates interactive applications (Tcl package) |
 | tcl8.6 | 8.6.17+dfsg-1build1 | Tcl (the Tool Command Language) v8.6 - shell |
 | tcpdump | 4.99.6-1 | command-line network traffic analyzer |

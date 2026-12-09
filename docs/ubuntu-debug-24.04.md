@@ -140,7 +140,7 @@
 | libpcap0.8t64:amd64 | 1.10.4-4.1ubuntu3.2 | system interface for user-level packet capture |
 | libpcre2-8-0:amd64 | 10.42-4ubuntu2.2 | New Perl Compatible Regular Expression Library- 8 bit runtime files |
 | libperl5.38t64:amd64 | 5.38.2-3.2ubuntu0.7 | shared Perl library |
-| libpopt0:amd64 | 1.19+dfsg-1build1 | lib for parsing cmdline parameters |
+| libpopt0:amd64 | 1.19+dfsg-1ubuntu0.1 | lib for parsing cmdline parameters |
 | libproc2-0:amd64 | 2:4.0.4-4ubuntu3.3 | library for accessing process information from /proc |
 | libpsl5t64:amd64 | 0.21.2-1.1build1 | Library for Public Suffix List (shared libraries) |
 | libpython3-stdlib:amd64 | 3.12.3-0ubuntu2.1 | interactive high-level object-oriented language (default python3 version) |
@@ -235,7 +235,7 @@
 | strace | 6.8-0ubuntu2 | System call tracer |
 | sysstat | 12.6.1-2 | system performance tools for Linux |
 | sysvinit-utils | 3.08-6ubuntu3 | System-V-like utilities |
-| tar | 1.35+dfsg-3ubuntu0.4 | GNU version of the tar archiving utility |
+| tar | 1.35+dfsg-3ubuntu0.5 | GNU version of the tar archiving utility |
 | tcl-expect:amd64 | 5.45.4-3 | Automates interactive applications (Tcl package) |
 | tcl8.6 | 8.6.14+dfsg-1build1 | Tcl (the Tool Command Language) v8.6 - shell |
 | tcpdump | 4.99.4-3ubuntu4.24.04.1 | command-line network traffic analyzer |

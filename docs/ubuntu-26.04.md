@@ -2,9 +2,9 @@
 
 | Name | Version | Description |
 |------|---------|-------------|
-| apt | 3.2.1ubuntu0.1 | commandline package manager |
-| apt-transport-https | 3.2.1ubuntu0.1 | transitional package for https support |
-| apt-utils | 3.2.1ubuntu0.1 | package management related utility programs |
+| apt | 3.2.2ubuntu0.1 | commandline package manager |
+| apt-transport-https | 3.2.2ubuntu0.1 | transitional package for https support |
+| apt-utils | 3.2.2ubuntu0.1 | package management related utility programs |
 | base-files | 14ubuntu6.3 | Debian base system miscellaneous files |
 | base-passwd | 3.6.8 | Debian base system master password and group files |
 | bash | 5.3-2ubuntu1 | GNU Bourne Again SHell |
@@ -29,7 +29,7 @@
 | hostname | 3.25build1 | utility to set/show the host name or domain name |
 | init-system-helpers | 1.69 | helper tools for all init systems |
 | libacl1:amd64 | 2.3.2-2 | access control list - shared library |
-| libapt-pkg7.0:amd64 | 3.2.1ubuntu0.1 | package management runtime library |
+| libapt-pkg7.0:amd64 | 3.2.2ubuntu0.1 | package management runtime library |
 | libattr1:amd64 | 1:2.5.2-4ubuntu0.1 | extended attribute handling - shared library |
 | libaudit-common | 1:4.1.2-1ubuntu0.1 | Dynamic library for security auditing - common files |
 | libaudit1:amd64 | 1:4.1.2-1ubuntu0.1 | Dynamic library for security auditing |
@@ -118,7 +118,7 @@
 | sed | 4.9-2ubuntu1 | GNU stream editor for filtering/transforming text |
 | sensible-utils | 0.0.26build1 | Utilities for sensible alternative selection |
 | sysvinit-utils | 3.15-5ubuntu1 | System-V-like utilities |
-| tar | 1.35+dfsg-4ubuntu0.4 | GNU version of the tar archiving utility |
+| tar | 1.35+dfsg-4ubuntu0.5 | GNU version of the tar archiving utility |
 | tzdata | 2026f-0ubuntu0.26.04.1 | time zone and daylight-saving time data |
 | ubuntu-keyring | 2023.11.28.1build1 | GnuPG keys of the Ubuntu archive |
 | util-linux | 2.41.3-3ubuntu2.4 | miscellaneous system utilities |
