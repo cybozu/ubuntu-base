@@ -62,8 +62,8 @@
 | libbrotli1:amd64 | 1.1.0-2ubuntu0.1 | library implementing brotli encoder and decoder (shared libraries) |
 | libbsd0:amd64 | 0.12.1-1build1.1 | utility functions from BSD systems - shared library |
 | libbz2-1.0:amd64 | 1.0.8-5.1ubuntu0.1 | high-quality block-sorting file compressor library - runtime |
-| libc-bin | 2.39-0ubuntu8.12 | GNU C Library: Binaries |
-| libc6:amd64 | 2.39-0ubuntu8.12 | GNU C Library: Shared libraries |
+| libc-bin | 2.39-0ubuntu8.13 | GNU C Library: Binaries |
+| libc6:amd64 | 2.39-0ubuntu8.13 | GNU C Library: Shared libraries |
 | libcap-ng0:amd64 | 0.8.4-2build2 | alternate POSIX capabilities library |
 | libcap2:amd64 | 1:2.66-5ubuntu2.4 | POSIX 1003.1e capabilities (library) |
 | libcap2-bin | 1:2.66-5ubuntu2.4 | POSIX 1003.1e capabilities (utilities) |
@@ -75,7 +75,7 @@
 | libcurl3t64-gnutls:amd64 | 8.5.0-2ubuntu10.16 | easy-to-use client-side URL transfer library (GnuTLS flavour) |
 | libcurl4t64:amd64 | 8.5.0-2ubuntu10.16 | easy-to-use client-side URL transfer library (OpenSSL flavour) |
 | libdb5.3t64:amd64 | 5.3.28+dfsg2-7 | Berkeley v5.3 Database Libraries [runtime] |
-| libdbus-1-3:amd64 | 1.14.10-4ubuntu4.1 | simple interprocess messaging system (library) |
+| libdbus-1-3:amd64 | 1.14.10-4ubuntu4.2 | simple interprocess messaging system (library) |
 | libdebconfclient0:amd64 | 0.271ubuntu3 | Debian Configuration Management System (C-implementation library) |
 | libdebuginfod-common | 0.190-1.1ubuntu0.2 | configuration to enable the Debian debug info server |
 | libdebuginfod1t64:amd64 | 0.190-1.1ubuntu0.2 | library to interact with debuginfod (development files) |
@@ -185,7 +185,7 @@
 | libxtables12:amd64 | 1.8.10-3ubuntu2 | netfilter xtables library |
 | libxxhash0:amd64 | 0.8.2-2build1 | shared library for xxhash |
 | libzstd1:amd64 | 1.5.5+dfsg2-2ubuntu0.1 | fast lossless compression algorithm |
-| locales | 2.39-0ubuntu8.12 | GNU C Library: National Language (locale) data [support] |
+| locales | 2.39-0ubuntu8.13 | GNU C Library: National Language (locale) data [support] |
 | login | 1:4.13+dfsg1-4ubuntu3.2 | system login tools |
 | logsave | 1.47.0-2.4~exp1ubuntu4.1 | save the output of a command in a log file |
 | lsb-release | 12.0-2 | Linux Standard Base version reporting utility (minimal implementation) |
