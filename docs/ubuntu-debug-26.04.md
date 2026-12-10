@@ -3,7 +3,7 @@
 | Name | Version | Description |
 |------|---------|-------------|
 | adduser | 3.153ubuntu1 | add and remove users and groups |
-| apache2-utils | 2.4.66-2ubuntu2.9 | Apache HTTP Server (utility programs for web servers) |
+| apache2-utils | 2.4.66-2ubuntu2.10 | Apache HTTP Server (utility programs for web servers) |
 | apt | 3.2.2ubuntu0.1 | commandline package manager |
 | apt-transport-https | 3.2.2ubuntu0.1 | transitional package for https support |
 | apt-utils | 3.2.2ubuntu0.1 | package management related utility programs |
@@ -38,7 +38,7 @@
 | gdb | 17.1-2ubuntu1 | GNU Debugger |
 | gettext-base | 0.23.2-1 | GNU Internationalization utilities for the base system |
 | gnu-coreutils | 9.7-3ubuntu2.1 | GNU core utilities |
-| gpgv | 2.4.8-4ubuntu3.1 | GNU privacy guard - signature verification tool |
+| gpgv | 2.4.8-4ubuntu3.2 | GNU privacy guard - signature verification tool |
 | grep | 3.12-1 | GNU grep, egrep and fgrep |
 | gzip | 1.14-1~exp2ubuntu1.1 | GNU compression utilities |
 | hostname | 3.25build1 | utility to set/show the host name or domain name |
@@ -47,7 +47,7 @@
 | iperf3 | 3.20-2 | Internet Protocol bandwidth measuring tool |
 | iproute2 | 6.19.0-1ubuntu1.1 | networking and traffic control tools |
 | iputils-ping | 3:20250605-1ubuntu1 | Tools to test the reachability of network hosts |
-| jq | 1.8.1-4ubuntu2.1 | lightweight and flexible command-line JSON processor |
+| jq | 1.8.1-4ubuntu2.2 | lightweight and flexible command-line JSON processor |
 | less | 668-1build1 | pager program similar to more |
 | libacl1:amd64 | 2.3.2-2 | access control list - shared library |
 | libapr1t64:amd64 | 1.7.6-3 | Apache Portable Runtime Library |
@@ -110,14 +110,14 @@
 | libipt2 | 2.1.2-3 | Intel Processor Trace Decoder Library |
 | libjansson4:amd64 | 2.14-2build4 | C library for encoding, decoding and manipulating JSON data |
 | libjemalloc2:amd64 | 5.3.0-4 | general-purpose scalable concurrent malloc(3) implementation |
-| libjq1:amd64 | 1.8.1-4ubuntu2.1 | lightweight and flexible command-line JSON processor - shared library |
+| libjq1:amd64 | 1.8.1-4ubuntu2.2 | lightweight and flexible command-line JSON processor - shared library |
 | libjson-c5:amd64 | 0.18+ds-3 | JSON manipulation library - shared library |
 | libk5crypto3:amd64 | 1.22.1-2ubuntu4.3 | MIT Kerberos runtime libraries - Crypto Library |
 | libkeyutils1:amd64 | 1.6.3-6ubuntu3 | Linux Key Management Utilities (library) |
 | libkrb5-3:amd64 | 1.22.1-2ubuntu4.3 | MIT Kerberos runtime libraries |
 | libkrb5support0:amd64 | 1.22.1-2ubuntu4.3 | MIT Kerberos runtime libraries - Support library |
-| libldap-common | 2.6.10+dfsg-1ubuntu5 | OpenLDAP common files for libraries |
-| libldap2:amd64 | 2.6.10+dfsg-1ubuntu5 | OpenLDAP libraries |
+| libldap-common | 2.6.13+dfsg-0ubuntu0.26.04.1 | OpenLDAP common files for libraries |
+| libldap2:amd64 | 2.6.13+dfsg-0ubuntu0.26.04.1 | OpenLDAP libraries |
 | liblmdb0:amd64 | 0.9.31-1build2 | Lightning Memory-Mapped Database shared library |
 | liblz4-1:amd64 | 1.10.0-8 | Fast LZ compression algorithm library - runtime |
 | liblzma5:amd64 | 5.8.3-1ubuntu0.1 | XZ-format compression library |

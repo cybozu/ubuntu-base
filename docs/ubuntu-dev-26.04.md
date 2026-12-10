@@ -45,12 +45,12 @@
 | git | 1:2.53.0-1ubuntu1.2 | fast, scalable, distributed revision control system |
 | git-man | 1:2.53.0-1ubuntu1.2 | fast, scalable, distributed revision control system (manual pages) |
 | gnu-coreutils | 9.7-3ubuntu2.1 | GNU core utilities |
-| gpgv | 2.4.8-4ubuntu3.1 | GNU privacy guard - signature verification tool |
+| gpgv | 2.4.8-4ubuntu3.2 | GNU privacy guard - signature verification tool |
 | grep | 3.12-1 | GNU grep, egrep and fgrep |
 | gzip | 1.14-1~exp2ubuntu1.1 | GNU compression utilities |
 | hostname | 3.25build1 | utility to set/show the host name or domain name |
 | init-system-helpers | 1.69 | helper tools for all init systems |
-| jq | 1.8.1-4ubuntu2.1 | lightweight and flexible command-line JSON processor |
+| jq | 1.8.1-4ubuntu2.2 | lightweight and flexible command-line JSON processor |
 | libacl1:amd64 | 2.3.2-2 | access control list - shared library |
 | libapt-pkg7.0:amd64 | 3.2.2ubuntu0.1 | package management runtime library |
 | libasan8:amd64 | 16-20260322-1ubuntu1 | AddressSanitizer -- a fast memory error detector |
@@ -104,13 +104,13 @@
 | libisl23:amd64 | 0.27-1build1 | manipulating sets and relations of integer points bounded by linear constraints |
 | libitm1:amd64 | 16-20260322-1ubuntu1 | GNU Transactional Memory Library |
 | libjansson4:amd64 | 2.14-2build4 | C library for encoding, decoding and manipulating JSON data |
-| libjq1:amd64 | 1.8.1-4ubuntu2.1 | lightweight and flexible command-line JSON processor - shared library |
+| libjq1:amd64 | 1.8.1-4ubuntu2.2 | lightweight and flexible command-line JSON processor - shared library |
 | libk5crypto3:amd64 | 1.22.1-2ubuntu4.3 | MIT Kerberos runtime libraries - Crypto Library |
 | libkeyutils1:amd64 | 1.6.3-6ubuntu3 | Linux Key Management Utilities (library) |
 | libkrb5-3:amd64 | 1.22.1-2ubuntu4.3 | MIT Kerberos runtime libraries |
 | libkrb5support0:amd64 | 1.22.1-2ubuntu4.3 | MIT Kerberos runtime libraries - Support library |
-| libldap-common | 2.6.10+dfsg-1ubuntu5 | OpenLDAP common files for libraries |
-| libldap2:amd64 | 2.6.10+dfsg-1ubuntu5 | OpenLDAP libraries |
+| libldap-common | 2.6.13+dfsg-0ubuntu0.26.04.1 | OpenLDAP common files for libraries |
+| libldap2:amd64 | 2.6.13+dfsg-0ubuntu0.26.04.1 | OpenLDAP libraries |
 | liblsan0:amd64 | 16-20260322-1ubuntu1 | LeakSanitizer -- a memory leak detector (runtime) |
 | liblz4-1:amd64 | 1.10.0-8 | Fast LZ compression algorithm library - runtime |
 | liblzma5:amd64 | 5.8.3-1ubuntu0.1 | XZ-format compression library |
@@ -178,7 +178,7 @@
 | openssl | 3.5.5-1ubuntu3.8 | Secure Sockets Layer toolkit - cryptographic utility |
 | openssl-provider-legacy | 3.5.5-1ubuntu3.8 | Secure Sockets Layer toolkit - cryptographic utility |
 | passwd | 1:4.17.4-2ubuntu3.1 | change and administer password and group data |
-| patch | 2.8-2build1 | Apply a diff file to an original |
+| patch | 2.8-2ubuntu0.26.04.1 | Apply a diff file to an original |
 | perl | 5.40.1-7ubuntu0.5 | Larry Wall's Practical Extraction and Report Language |
 | perl-base | 5.40.1-7ubuntu0.5 | minimal Perl system |
 | perl-modules-5.40 | 5.40.1-7ubuntu0.5 | Core Perl modules |

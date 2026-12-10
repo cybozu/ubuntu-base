@@ -23,7 +23,7 @@
 | gcc-16-base:amd64 | 16-20260322-1ubuntu1 | GCC, the GNU Compiler Collection (base package) |
 | gettext-base | 0.23.2-1 | GNU Internationalization utilities for the base system |
 | gnu-coreutils | 9.7-3ubuntu2.1 | GNU core utilities |
-| gpgv | 2.4.8-4ubuntu3.1 | GNU privacy guard - signature verification tool |
+| gpgv | 2.4.8-4ubuntu3.2 | GNU privacy guard - signature verification tool |
 | grep | 3.12-1 | GNU grep, egrep and fgrep |
 | gzip | 1.14-1~exp2ubuntu1.1 | GNU compression utilities |
 | hostname | 3.25build1 | utility to set/show the host name or domain name |
@@ -60,8 +60,8 @@
 | libkeyutils1:amd64 | 1.6.3-6ubuntu3 | Linux Key Management Utilities (library) |
 | libkrb5-3:amd64 | 1.22.1-2ubuntu4.3 | MIT Kerberos runtime libraries |
 | libkrb5support0:amd64 | 1.22.1-2ubuntu4.3 | MIT Kerberos runtime libraries - Support library |
-| libldap-common | 2.6.10+dfsg-1ubuntu5 | OpenLDAP common files for libraries |
-| libldap2:amd64 | 2.6.10+dfsg-1ubuntu5 | OpenLDAP libraries |
+| libldap-common | 2.6.13+dfsg-0ubuntu0.26.04.1 | OpenLDAP common files for libraries |
+| libldap2:amd64 | 2.6.13+dfsg-0ubuntu0.26.04.1 | OpenLDAP libraries |
 | liblz4-1:amd64 | 1.10.0-8 | Fast LZ compression algorithm library - runtime |
 | liblzma5:amd64 | 5.8.3-1ubuntu0.1 | XZ-format compression library |
 | libmd0:amd64 | 1.1.0-2build4 | message digest functions from BSD systems - shared library |

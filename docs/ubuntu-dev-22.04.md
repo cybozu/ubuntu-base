@@ -42,7 +42,7 @@
 | gzip | 1.10-4ubuntu4.2 | GNU compression utilities |
 | hostname | 3.23ubuntu2 | utility to set/show the host name or domain name |
 | init-system-helpers | 1.62 | helper tools for all init systems |
-| jq | 1.6-2.1ubuntu3.3 | lightweight and flexible command-line JSON processor |
+| jq | 1.6-2.1ubuntu3.4 | lightweight and flexible command-line JSON processor |
 | libacl1:amd64 | 2.3.1-1 | access control list - shared library |
 | libapt-pkg6.0:amd64 | 2.4.15ubuntu0.1 | package management runtime library |
 | libasan6:amd64 | 11.4.0-1ubuntu1~22.04.3 | AddressSanitizer -- a fast memory error detector |
@@ -93,7 +93,7 @@
 | libidn2-0:amd64 | 2.3.2-2build1 | Internationalized domain names (IDNA2008/TR46) library |
 | libisl23:amd64 | 0.24-2build1 | manipulating sets and relations of integer points bounded by linear constraints |
 | libitm1:amd64 | 12.3.0-1ubuntu1~22.04.3 | GNU Transactional Memory Library |
-| libjq1:amd64 | 1.6-2.1ubuntu3.3 | lightweight and flexible command-line JSON processor - shared library |
+| libjq1:amd64 | 1.6-2.1ubuntu3.4 | lightweight and flexible command-line JSON processor - shared library |
 | libk5crypto3:amd64 | 1.19.2-2ubuntu0.12 | MIT Kerberos runtime libraries - Crypto Library |
 | libkeyutils1:amd64 | 1.6.1-2ubuntu3 | Linux Key Management Utilities (library) |
 | libkrb5-3:amd64 | 1.19.2-2ubuntu0.12 | MIT Kerberos runtime libraries |
@@ -170,7 +170,7 @@
 | openssh-client | 1:8.9p1-3ubuntu0.18 | secure shell (SSH) client, for secure access to remote machines |
 | openssl | 3.0.2-0ubuntu1.31 | Secure Sockets Layer toolkit - cryptographic utility |
 | passwd | 1:4.8.1-2ubuntu2.3 | change and administer password and group data |
-| patch | 2.7.6-7build2 | Apply a diff file to an original |
+| patch | 2.7.6-7ubuntu0.22.04.1 | Apply a diff file to an original |
 | perl | 5.34.0-3ubuntu1.11 | Larry Wall's Practical Extraction and Report Language |
 | perl-base | 5.34.0-3ubuntu1.11 | minimal Perl system |
 | perl-modules-5.34 | 5.34.0-3ubuntu1.11 | Core Perl modules |

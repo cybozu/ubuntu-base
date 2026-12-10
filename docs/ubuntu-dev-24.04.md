@@ -43,7 +43,7 @@
 | gettext-base | 0.21-14ubuntu2 | GNU Internationalization utilities for the base system |
 | git | 1:2.43.0-1ubuntu7.5 | fast, scalable, distributed revision control system |
 | git-man | 1:2.43.0-1ubuntu7.5 | fast, scalable, distributed revision control system (manual pages) |
-| gpgv | 2.4.4-2ubuntu17.6 | GNU privacy guard - signature verification tool |
+| gpgv | 2.4.4-2ubuntu17.7 | GNU privacy guard - signature verification tool |
 | grep | 3.11-4build1 | GNU grep, egrep and fgrep |
 | gzip | 1.12-1ubuntu3.2 | GNU compression utilities |
 | hostname | 3.23+nmu2ubuntu2 | utility to set/show the host name or domain name |
@@ -175,7 +175,7 @@
 | openssh-client | 1:9.6p1-3ubuntu13.20 | secure shell (SSH) client, for secure access to remote machines |
 | openssl | 3.0.13-0ubuntu3.18 | Secure Sockets Layer toolkit - cryptographic utility |
 | passwd | 1:4.13+dfsg1-4ubuntu3.2 | change and administer password and group data |
-| patch | 2.7.6-7build3 | Apply a diff file to an original |
+| patch | 2.7.6-7ubuntu0.24.04.1 | Apply a diff file to an original |
 | perl | 5.38.2-3.2ubuntu0.7 | Larry Wall's Practical Extraction and Report Language |
 | perl-base | 5.38.2-3.2ubuntu0.7 | minimal Perl system |
 | perl-modules-5.38 | 5.38.2-3.2ubuntu0.7 | Core Perl modules |

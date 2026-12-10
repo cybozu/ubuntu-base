@@ -3,7 +3,7 @@
 | Name | Version | Description |
 |------|---------|-------------|
 | adduser | 3.118ubuntu5 | add and remove users and groups |
-| apache2-utils | 2.4.52-1ubuntu4.28 | Apache HTTP Server (utility programs for web servers) |
+| apache2-utils | 2.4.52-1ubuntu4.29 | Apache HTTP Server (utility programs for web servers) |
 | apt | 2.4.15ubuntu0.1 | commandline package manager |
 | apt-transport-https | 2.4.15ubuntu0.1 | transitional package for https support |
 | apt-utils | 2.4.15ubuntu0.1 | package management related utility programs |
@@ -49,7 +49,7 @@
 | iperf3 | 3.9-1+deb11u1ubuntu0.1 | Internet Protocol bandwidth measuring tool |
 | iproute2 | 5.15.0-1ubuntu2.2 | networking and traffic control tools |
 | iputils-ping | 3:20211215-1ubuntu0.1 | Tools to test the reachability of network hosts |
-| jq | 1.6-2.1ubuntu3.3 | lightweight and flexible command-line JSON processor |
+| jq | 1.6-2.1ubuntu3.4 | lightweight and flexible command-line JSON processor |
 | less | 590-1ubuntu0.22.04.3 | pager program similar to more |
 | libacl1:amd64 | 2.3.1-1 | access control list - shared library |
 | libapr1:amd64 | 1.7.0-8ubuntu0.22.04.2 | Apache Portable Runtime Library |
@@ -108,7 +108,7 @@
 | libipc-run-perl | 20200505.0-1 | Perl module for running processes |
 | libiperf0:amd64 | 3.9-1+deb11u1ubuntu0.1 | Internet Protocol bandwidth measuring tool (runtime files) |
 | libipt2 | 2.0.5-1 | Intel Processor Trace Decoder Library |
-| libjq1:amd64 | 1.6-2.1ubuntu3.3 | lightweight and flexible command-line JSON processor - shared library |
+| libjq1:amd64 | 1.6-2.1ubuntu3.4 | lightweight and flexible command-line JSON processor - shared library |
 | libjson-c5:amd64 | 0.15-3~ubuntu1.22.04.2 | JSON manipulation library - shared library |
 | libk5crypto3:amd64 | 1.19.2-2ubuntu0.12 | MIT Kerberos runtime libraries - Crypto Library |
 | libkeyutils1:amd64 | 1.6.1-2ubuntu3 | Linux Key Management Utilities (library) |
