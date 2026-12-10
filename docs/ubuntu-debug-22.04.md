@@ -79,7 +79,7 @@
 | libcurl3-gnutls:amd64 | 7.81.0-1ubuntu1.30 | easy-to-use client-side URL transfer library (GnuTLS flavour) |
 | libcurl4:amd64 | 7.81.0-1ubuntu1.30 | easy-to-use client-side URL transfer library (OpenSSL flavour) |
 | libdb5.3:amd64 | 5.3.28+dfsg1-0.8ubuntu3 | Berkeley v5.3 Database Libraries [runtime] |
-| libdbus-1-3:amd64 | 1.12.20-2ubuntu4.2 | simple interprocess messaging system (library) |
+| libdbus-1-3:amd64 | 1.12.20-2ubuntu4.3 | simple interprocess messaging system (library) |
 | libdebconfclient0:amd64 | 0.261ubuntu1 | Debian Configuration Management System (C-implementation library) |
 | libdebuginfod-common | 0.186-1ubuntu0.2 | configuration to enable the Debian debug info server |
 | libdebuginfod1:amd64 | 0.186-1ubuntu0.2 | library to interact with debuginfod (development files) |
@@ -143,7 +143,7 @@
 | libpcre2-8-0:amd64 | 10.39-3ubuntu0.2 | New Perl Compatible Regular Expression Library- 8 bit runtime files |
 | libpcre3:amd64 | 2:8.39-13ubuntu0.22.04.1 | Old Perl 5 Compatible Regular Expression Library - runtime files |
 | libperl5.34:amd64 | 5.34.0-3ubuntu1.11 | shared Perl library |
-| libpopt0:amd64 | 1.18-3build1 | lib for parsing cmdline parameters |
+| libpopt0:amd64 | 1.18-3ubuntu0.22.04.1 | lib for parsing cmdline parameters |
 | libprocps8:amd64 | 2:3.3.17-6ubuntu2.1 | library for accessing process information from /proc |
 | libpsl5:amd64 | 0.21.0-1.2build2 | Library for Public Suffix List (shared libraries) |
 | libpython3-stdlib:amd64 | 3.10.6-1~22.04.1 | interactive high-level object-oriented language (default python3 version) |
@@ -263,7 +263,7 @@
 | strace | 5.16-0ubuntu3 | System call tracer |
 | sysstat | 12.5.2-2ubuntu0.2 | system performance tools for Linux |
 | sysvinit-utils | 3.01-1ubuntu1 | System-V-like utilities |
-| tar | 1.34+dfsg-1ubuntu0.1.22.04.6 | GNU version of the tar archiving utility |
+| tar | 1.34+dfsg-1ubuntu0.1.22.04.7 | GNU version of the tar archiving utility |
 | tcl-expect:amd64 | 5.45.4-2build1 | Automates interactive applications (Tcl package) |
 | tcl8.6 | 8.6.12+dfsg-1build1 | Tcl (the Tool Command Language) v8.6 - shell |
 | tcpdump | 4.99.1-3ubuntu0.2 | command-line network traffic analyzer |
