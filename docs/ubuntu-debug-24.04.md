@@ -3,7 +3,7 @@
 | Name | Version | Description |
 |------|---------|-------------|
 | adduser | 3.137ubuntu1 | add and remove users and groups |
-| apache2-utils | 2.4.58-1ubuntu8.20 | Apache HTTP Server (utility programs for web servers) |
+| apache2-utils | 2.4.58-1ubuntu8.21 | Apache HTTP Server (utility programs for web servers) |
 | apt | 2.8.4ubuntu0.1 | commandline package manager |
 | apt-transport-https | 2.8.4ubuntu0.1 | transitional package for https support |
 | apt-utils | 2.8.4ubuntu0.1 | package management related utility programs |
@@ -36,7 +36,7 @@
 | gcc-14-base:amd64 | 14.2.0-4ubuntu2~24.04.1 | GCC, the GNU Compiler Collection (base package) |
 | gdb | 15.1-1ubuntu1~24.04.1 | GNU Debugger |
 | gettext-base | 0.21-14ubuntu2 | GNU Internationalization utilities for the base system |
-| gpgv | 2.4.4-2ubuntu17.6 | GNU privacy guard - signature verification tool |
+| gpgv | 2.4.4-2ubuntu17.7 | GNU privacy guard - signature verification tool |
 | grep | 3.11-4build1 | GNU grep, egrep and fgrep |
 | gzip | 1.12-1ubuntu3.2 | GNU compression utilities |
 | hostname | 3.23+nmu2ubuntu2 | utility to set/show the host name or domain name |
