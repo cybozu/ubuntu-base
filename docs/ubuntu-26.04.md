@@ -20,7 +20,7 @@
 | dpkg | 1.23.7ubuntu1 | Debian package management system |
 | e2fsprogs | 1.47.2-3ubuntu4 | ext2/ext3/ext4 file system utilities |
 | findutils | 4.10.0-3build2 | utilities for finding files--find, xargs |
-| gcc-16-base:amd64 | 16-20260322-1ubuntu1 | GCC, the GNU Compiler Collection (base package) |
+| gcc-16-base:amd64 | 16-20260322-1ubuntu1.1 | GCC, the GNU Compiler Collection (base package) |
 | gettext-base | 0.23.2-1 | GNU Internationalization utilities for the base system |
 | gnu-coreutils | 9.7-3ubuntu2.1 | GNU core utilities |
 | gpgv | 2.4.8-4ubuntu3.2 | GNU privacy guard - signature verification tool |
@@ -48,7 +48,7 @@
 | libdebconfclient0:amd64 | 0.280ubuntu1 | Debian Configuration Management System (C-implementation library) |
 | libext2fs2t64:amd64 | 1.47.2-3ubuntu4 | ext2/ext3/ext4 file system libraries |
 | libffi8:amd64 | 3.5.2-4 | Foreign Function Interface library runtime |
-| libgcc-s1:amd64 | 16-20260322-1ubuntu1 | GCC support library |
+| libgcc-s1:amd64 | 16-20260322-1ubuntu1.1 | GCC support library |
 | libgcrypt20:amd64 | 1.12.0-2ubuntu1.1 | LGPL Crypto library - runtime library |
 | libgmp10:amd64 | 2:6.3.0+dfsg-5ubuntu2 | Multiprecision arithmetic library |
 | libgnutls30t64:amd64 | 3.8.12-2ubuntu1.1 | GNU TLS library - main runtime library |
@@ -90,7 +90,7 @@
 | libss2:amd64 | 1.47.2-3ubuntu4 | command-line interface parsing library |
 | libssh2-1t64:amd64 | 1.11.1-1ubuntu0.26.04.4 | SSH2 client-side library |
 | libssl3t64:amd64 | 3.5.5-1ubuntu3.8 | Secure Sockets Layer toolkit - shared libraries |
-| libstdc++6:amd64 | 16-20260322-1ubuntu1 | GNU Standard C++ Library v3 |
+| libstdc++6:amd64 | 16-20260322-1ubuntu1.1 | GNU Standard C++ Library v3 |
 | libsystemd0:amd64 | 259.9-0ubuntu0.1 | systemd utility library |
 | libtasn1-6:amd64 | 4.21.0-2 | Manage ASN.1 structures (runtime) |
 | libtinfo6:amd64 | 6.6+20251231-1 | shared low-level terminfo library for terminal handling |

@@ -34,7 +34,7 @@
 | expect | 5.45.4-4build1 | Automates interactive applications |
 | file | 1:5.46-5build2 | Recognize the type of data in a file using "magic" numbers |
 | findutils | 4.10.0-3build2 | utilities for finding files--find, xargs |
-| gcc-16-base:amd64 | 16-20260322-1ubuntu1 | GCC, the GNU Compiler Collection (base package) |
+| gcc-16-base:amd64 | 16-20260322-1ubuntu1.1 | GCC, the GNU Compiler Collection (base package) |
 | gdb | 17.1-2ubuntu1 | GNU Debugger |
 | gettext-base | 0.23.2-1 | GNU Internationalization utilities for the base system |
 | gnu-coreutils | 9.7-3ubuntu2.1 | GNU core utilities |
@@ -53,7 +53,7 @@
 | libapr1t64:amd64 | 1.7.6-3 | Apache Portable Runtime Library |
 | libaprutil1t64:amd64 | 1.6.3-3ubuntu3.1 | Apache Portable Runtime Utility Library |
 | libapt-pkg7.0:amd64 | 3.2.2ubuntu0.1 | package management runtime library |
-| libatomic1:amd64 | 16-20260322-1ubuntu1 | support library providing __atomic built-in functions |
+| libatomic1:amd64 | 16-20260322-1ubuntu1.1 | support library providing __atomic built-in functions |
 | libattr1:amd64 | 1:2.5.2-4ubuntu0.1 | extended attribute handling - shared library |
 | libaudit-common | 1:4.1.2-1ubuntu0.1 | Dynamic library for security auditing - common files |
 | libaudit1:amd64 | 1:4.1.2-1ubuntu0.1 | Dynamic library for security auditing |
@@ -89,7 +89,7 @@
 | libext2fs2t64:amd64 | 1.47.2-3ubuntu4 | ext2/ext3/ext4 file system libraries |
 | libffi8:amd64 | 3.5.2-4 | Foreign Function Interface library runtime |
 | libfido2-1:amd64 | 1.16.0-2build1 | library for generating and verifying FIDO 2.0 objects |
-| libgcc-s1:amd64 | 16-20260322-1ubuntu1 | GCC support library |
+| libgcc-s1:amd64 | 16-20260322-1ubuntu1.1 | GCC support library |
 | libgcrypt20:amd64 | 1.12.0-2ubuntu1.1 | LGPL Crypto library - runtime library |
 | libgdbm-compat4t64:amd64 | 1.26-1build1 | GNU dbm database routines (legacy support runtime version)  |
 | libgdbm6t64:amd64 | 1.26-1build1 | GNU dbm database routines (runtime version)  |
@@ -172,7 +172,7 @@
 | libss2:amd64 | 1.47.2-3ubuntu4 | command-line interface parsing library |
 | libssh2-1t64:amd64 | 1.11.1-1ubuntu0.26.04.4 | SSH2 client-side library |
 | libssl3t64:amd64 | 3.5.5-1ubuntu3.8 | Secure Sockets Layer toolkit - shared libraries |
-| libstdc++6:amd64 | 16-20260322-1ubuntu1 | GNU Standard C++ Library v3 |
+| libstdc++6:amd64 | 16-20260322-1ubuntu1.1 | GNU Standard C++ Library v3 |
 | libsystemd-shared:amd64 | 259.9-0ubuntu0.1 | systemd shared private library |
 | libsystemd0:amd64 | 259.9-0ubuntu0.1 | systemd utility library |
 | libtasn1-6:amd64 | 4.21.0-2 | Manage ASN.1 structures (runtime) |

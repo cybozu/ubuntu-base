@@ -39,7 +39,7 @@
 | gcc-15 | 15.2.0-16ubuntu1 | GNU C compiler |
 | gcc-15-base:amd64 | 15.2.0-16ubuntu1 | GCC, the GNU Compiler Collection (base package) |
 | gcc-15-x86-64-linux-gnu | 15.2.0-16ubuntu1 | GNU C compiler for the x86_64-linux-gnu architecture |
-| gcc-16-base:amd64 | 16-20260322-1ubuntu1 | GCC, the GNU Compiler Collection (base package) |
+| gcc-16-base:amd64 | 16-20260322-1ubuntu1.1 | GCC, the GNU Compiler Collection (base package) |
 | gcc-x86-64-linux-gnu | 4:15.2.0-5ubuntu1 | GNU C compiler for the amd64 architecture |
 | gettext-base | 0.23.2-1 | GNU Internationalization utilities for the base system |
 | git | 1:2.53.0-1ubuntu1.2 | fast, scalable, distributed revision control system |
@@ -53,8 +53,8 @@
 | jq | 1.8.1-4ubuntu2.2 | lightweight and flexible command-line JSON processor |
 | libacl1:amd64 | 2.3.2-2 | access control list - shared library |
 | libapt-pkg7.0:amd64 | 3.2.2ubuntu0.1 | package management runtime library |
-| libasan8:amd64 | 16-20260322-1ubuntu1 | AddressSanitizer -- a fast memory error detector |
-| libatomic1:amd64 | 16-20260322-1ubuntu1 | support library providing __atomic built-in functions |
+| libasan8:amd64 | 16-20260322-1ubuntu1.1 | AddressSanitizer -- a fast memory error detector |
+| libatomic1:amd64 | 16-20260322-1ubuntu1.1 | support library providing __atomic built-in functions |
 | libattr1:amd64 | 1:2.5.2-4ubuntu0.1 | extended attribute handling - shared library |
 | libaudit-common | 1:4.1.2-1ubuntu0.1 | Dynamic library for security auditing - common files |
 | libaudit1:amd64 | 1:4.1.2-1ubuntu0.1 | Dynamic library for security auditing |
@@ -70,7 +70,7 @@
 | libc6-dev:amd64 | 2.43-2ubuntu2.8 | GNU C Library: Development Libraries and Header Files |
 | libcap-ng0:amd64 | 0.8.5-4build5 | alternate POSIX capabilities library |
 | libcbor0.10:amd64 | 0.10.2-2ubuntu3 | library for parsing and generating CBOR (RFC 7049) |
-| libcc1-0:amd64 | 16-20260322-1ubuntu1 | GCC cc1 plugin for GDB |
+| libcc1-0:amd64 | 16-20260322-1ubuntu1.1 | GCC cc1 plugin for GDB |
 | libcom-err2:amd64 | 1.47.2-3ubuntu4 | common error description library |
 | libcrypt-dev:amd64 | 1:4.5.1-1 | libcrypt development files |
 | libcrypt1:amd64 | 1:4.5.1-1 | libcrypt shared library |
@@ -88,21 +88,21 @@
 | libffi8:amd64 | 3.5.2-4 | Foreign Function Interface library runtime |
 | libfido2-1:amd64 | 1.16.0-2build1 | library for generating and verifying FIDO 2.0 objects |
 | libgcc-15-dev:amd64 | 15.2.0-16ubuntu1 | GCC support library (development files) |
-| libgcc-s1:amd64 | 16-20260322-1ubuntu1 | GCC support library |
+| libgcc-s1:amd64 | 16-20260322-1ubuntu1.1 | GCC support library |
 | libgcrypt20:amd64 | 1.12.0-2ubuntu1.1 | LGPL Crypto library - runtime library |
 | libgdbm-compat4t64:amd64 | 1.26-1build1 | GNU dbm database routines (legacy support runtime version)  |
 | libgdbm6t64:amd64 | 1.26-1build1 | GNU dbm database routines (runtime version)  |
 | libgmp10:amd64 | 2:6.3.0+dfsg-5ubuntu2 | Multiprecision arithmetic library |
 | libgnutls30t64:amd64 | 3.8.12-2ubuntu1.1 | GNU TLS library - main runtime library |
-| libgomp1:amd64 | 16-20260322-1ubuntu1 | GCC OpenMP (GOMP) support library |
+| libgomp1:amd64 | 16-20260322-1ubuntu1.1 | GCC OpenMP (GOMP) support library |
 | libgpg-error0:amd64 | 1.58-2 | GnuPG development runtime library |
 | libgprofng0:amd64 | 2.46-3ubuntu2.1 | GNU Next Generation profiler (runtime library) |
 | libgssapi-krb5-2:amd64 | 1.22.1-2ubuntu4.3 | MIT Kerberos runtime libraries - krb5 GSS-API Mechanism |
 | libhogweed6t64:amd64 | 3.10.2-1 | low level cryptographic library (public-key cryptos) |
-| libhwasan0:amd64 | 16-20260322-1ubuntu1 | AddressSanitizer -- a fast memory error detector |
+| libhwasan0:amd64 | 16-20260322-1ubuntu1.1 | AddressSanitizer -- a fast memory error detector |
 | libidn2-0:amd64 | 2.3.8-4build1 | Internationalized domain names (IDNA2008/TR46) library |
 | libisl23:amd64 | 0.27-1build1 | manipulating sets and relations of integer points bounded by linear constraints |
-| libitm1:amd64 | 16-20260322-1ubuntu1 | GNU Transactional Memory Library |
+| libitm1:amd64 | 16-20260322-1ubuntu1.1 | GNU Transactional Memory Library |
 | libjansson4:amd64 | 2.14-2build4 | C library for encoding, decoding and manipulating JSON data |
 | libjq1:amd64 | 1.8.1-4ubuntu2.2 | lightweight and flexible command-line JSON processor - shared library |
 | libk5crypto3:amd64 | 1.22.1-2ubuntu4.3 | MIT Kerberos runtime libraries - Crypto Library |
@@ -111,7 +111,7 @@
 | libkrb5support0:amd64 | 1.22.1-2ubuntu4.3 | MIT Kerberos runtime libraries - Support library |
 | libldap-common | 2.6.13+dfsg-0ubuntu0.26.04.1 | OpenLDAP common files for libraries |
 | libldap2:amd64 | 2.6.13+dfsg-0ubuntu0.26.04.1 | OpenLDAP libraries |
-| liblsan0:amd64 | 16-20260322-1ubuntu1 | LeakSanitizer -- a memory leak detector (runtime) |
+| liblsan0:amd64 | 16-20260322-1ubuntu1.1 | LeakSanitizer -- a memory leak detector (runtime) |
 | liblz4-1:amd64 | 1.10.0-8 | Fast LZ compression algorithm library - runtime |
 | liblzma5:amd64 | 5.8.3-1ubuntu0.1 | XZ-format compression library |
 | libmd0:amd64 | 1.1.0-2build4 | message digest functions from BSD systems - shared library |
@@ -133,7 +133,7 @@
 | libperl5.40:amd64 | 5.40.1-7ubuntu0.5 | shared Perl library |
 | libproc2-0:amd64 | 2:4.0.4-9ubuntu1 | library for accessing process information from /proc |
 | libpsl5t64:amd64 | 0.21.2-1.1build2 | Library for Public Suffix List (shared libraries) |
-| libquadmath0:amd64 | 16-20260322-1ubuntu1 | GCC Quad-Precision Math Library |
+| libquadmath0:amd64 | 16-20260322-1ubuntu1.1 | GCC Quad-Precision Math Library |
 | libreadline-dev:amd64 | 8.3-4 | GNU readline and history libraries, development files |
 | libreadline8t64:amd64 | 8.3-4 | GNU readline and history libraries, run-time libraries |
 | librtmp1:amd64 | 2.4+20151223.gitfa8646d.1-3 | toolkit for RTMP streams (shared library) |
@@ -151,12 +151,12 @@
 | libssl-dev:amd64 | 3.5.5-1ubuntu3.8 | Secure Sockets Layer toolkit - development files |
 | libssl3t64:amd64 | 3.5.5-1ubuntu3.8 | Secure Sockets Layer toolkit - shared libraries |
 | libstdc++-15-dev:amd64 | 15.2.0-16ubuntu1 | GNU Standard C++ Library v3 (development files) |
-| libstdc++6:amd64 | 16-20260322-1ubuntu1 | GNU Standard C++ Library v3 |
+| libstdc++6:amd64 | 16-20260322-1ubuntu1.1 | GNU Standard C++ Library v3 |
 | libsystemd0:amd64 | 259.9-0ubuntu0.1 | systemd utility library |
 | libtasn1-6:amd64 | 4.21.0-2 | Manage ASN.1 structures (runtime) |
 | libtinfo6:amd64 | 6.6+20251231-1 | shared low-level terminfo library for terminal handling |
-| libtsan2:amd64 | 16-20260322-1ubuntu1 | ThreadSanitizer -- a Valgrind-based detector of data races (runtime) |
-| libubsan1:amd64 | 16-20260322-1ubuntu1 | UBSan -- undefined behaviour sanitizer (runtime) |
+| libtsan2:amd64 | 16-20260322-1ubuntu1.1 | ThreadSanitizer -- a Valgrind-based detector of data races (runtime) |
+| libubsan1:amd64 | 16-20260322-1ubuntu1.1 | UBSan -- undefined behaviour sanitizer (runtime) |
 | libudev1:amd64 | 259.9-0ubuntu0.1 | libudev shared library |
 | libunistring5:amd64 | 1.3-2build1 | Unicode string library for C |
 | libuuid1:amd64 | 2.41.3-3ubuntu2.4 | Universally Unique ID library |
