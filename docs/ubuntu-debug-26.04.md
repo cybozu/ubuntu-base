@@ -29,7 +29,7 @@
 | debconf | 1.5.92 | Debian configuration management system |
 | debianutils | 5.23.2build1 | Miscellaneous utilities specific to Debian |
 | diffutils | 1:3.12-1ubuntu0.1 | File comparison utilities |
-| dpkg | 1.23.7ubuntu1 | Debian package management system |
+| dpkg | 1.23.7ubuntu1.1 | Debian package management system |
 | e2fsprogs | 1.47.2-3ubuntu4 | ext2/ext3/ext4 file system utilities |
 | expect | 5.45.4-4build1 | Automates interactive applications |
 | file | 1:5.46-5build2 | Recognize the type of data in a file using "magic" numbers |

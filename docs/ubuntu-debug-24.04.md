@@ -28,7 +28,7 @@
 | debconf | 1.5.86ubuntu1 | Debian configuration management system |
 | debianutils | 5.17build1 | Miscellaneous utilities specific to Debian |
 | diffutils | 1:3.10-1ubuntu0.1 | File comparison utilities |
-| dpkg | 1.22.6ubuntu6.6 | Debian package management system |
+| dpkg | 1.22.6ubuntu6.7 | Debian package management system |
 | e2fsprogs | 1.47.0-2.4~exp1ubuntu4.1 | ext2/ext3/ext4 file system utilities |
 | expect | 5.45.4-3 | Automates interactive applications |
 | file | 1:5.45-3build1 | Recognize the type of data in a file using "magic" numbers |
@@ -58,7 +58,7 @@
 | libbabeltrace1:amd64 | 1.5.11-3build3 | Babeltrace conversion libraries |
 | libbinutils:amd64 | 2.42-4ubuntu2.12 | GNU binary utilities (private shared library) |
 | libblkid1:amd64 | 2.39.3-9ubuntu6.7 | block device ID library |
-| libbpf1:amd64 | 1:1.3.0-2build2 | eBPF helper library (shared library) |
+| libbpf1:amd64 | 1:1.3.0-2ubuntu0.1 | eBPF helper library (shared library) |
 | libbrotli1:amd64 | 1.1.0-2ubuntu0.1 | library implementing brotli encoder and decoder (shared libraries) |
 | libbsd0:amd64 | 0.12.1-1build1.1 | utility functions from BSD systems - shared library |
 | libbz2-1.0:amd64 | 1.0.8-5.1ubuntu0.1 | high-quality block-sorting file compressor library - runtime |

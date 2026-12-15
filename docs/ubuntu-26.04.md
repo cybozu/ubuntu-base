@@ -17,7 +17,7 @@
 | debconf | 1.5.92 | Debian configuration management system |
 | debianutils | 5.23.2build1 | Miscellaneous utilities specific to Debian |
 | diffutils | 1:3.12-1ubuntu0.1 | File comparison utilities |
-| dpkg | 1.23.7ubuntu1 | Debian package management system |
+| dpkg | 1.23.7ubuntu1.1 | Debian package management system |
 | e2fsprogs | 1.47.2-3ubuntu4 | ext2/ext3/ext4 file system utilities |
 | findutils | 4.10.0-3build2 | utilities for finding files--find, xargs |
 | gcc-16-base:amd64 | 16-20260322-1ubuntu1.1 | GCC, the GNU Compiler Collection (base package) |
