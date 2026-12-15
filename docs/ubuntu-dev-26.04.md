@@ -9,9 +9,9 @@
 | base-files | 14ubuntu6.3 | Debian base system miscellaneous files |
 | base-passwd | 3.6.8 | Debian base system master password and group files |
 | bash | 5.3-2ubuntu1 | GNU Bourne Again SHell |
-| binutils | 2.46-3ubuntu2.1 | GNU assembler, linker and binary utilities |
-| binutils-common:amd64 | 2.46-3ubuntu2.1 | Common files for the GNU assembler, linker and binary utilities |
-| binutils-x86-64-linux-gnu | 2.46-3ubuntu2.1 | GNU binary utilities, for x86-64-linux-gnu target |
+| binutils | 2.46-3ubuntu2.2 | GNU assembler, linker and binary utilities |
+| binutils-common:amd64 | 2.46-3ubuntu2.2 | Common files for the GNU assembler, linker and binary utilities |
+| binutils-x86-64-linux-gnu | 2.46-3ubuntu2.2 | GNU binary utilities, for x86-64-linux-gnu target |
 | bsdutils | 1:2.41.3-3ubuntu2.4 | basic utilities from 4.4BSD-Lite |
 | build-essential | 12.12ubuntu2.26.04.2 | Informational list of build-essential packages |
 | bzip2 | 1.0.8-6ubuntu0.1 | high-quality block-sorting file compressor - utilities |
@@ -58,7 +58,7 @@
 | libattr1:amd64 | 1:2.5.2-4ubuntu0.1 | extended attribute handling - shared library |
 | libaudit-common | 1:4.1.2-1ubuntu0.1 | Dynamic library for security auditing - common files |
 | libaudit1:amd64 | 1:4.1.2-1ubuntu0.1 | Dynamic library for security auditing |
-| libbinutils:amd64 | 2.46-3ubuntu2.1 | GNU binary utilities (private shared library) |
+| libbinutils:amd64 | 2.46-3ubuntu2.2 | GNU binary utilities (private shared library) |
 | libblkid1:amd64 | 2.41.3-3ubuntu2.4 | block device ID library |
 | libbrotli1:amd64 | 1.2.0-3ubuntu0.1 | library implementing brotli encoder and decoder (shared libraries) |
 | libbsd0:amd64 | 0.12.2-2build2 | utility functions from BSD systems - shared library |
@@ -74,8 +74,8 @@
 | libcom-err2:amd64 | 1.47.2-3ubuntu4 | common error description library |
 | libcrypt-dev:amd64 | 1:4.5.1-1 | libcrypt development files |
 | libcrypt1:amd64 | 1:4.5.1-1 | libcrypt shared library |
-| libctf-nobfd0:amd64 | 2.46-3ubuntu2.1 | Compact C Type Format library (runtime, no BFD dependency) |
-| libctf0:amd64 | 2.46-3ubuntu2.1 | Compact C Type Format library (runtime, BFD dependency) |
+| libctf-nobfd0:amd64 | 2.46-3ubuntu2.2 | Compact C Type Format library (runtime, no BFD dependency) |
+| libctf0:amd64 | 2.46-3ubuntu2.2 | Compact C Type Format library (runtime, BFD dependency) |
 | libcurl3t64-gnutls:amd64 | 8.18.0-1ubuntu2.8 | easy-to-use client-side URL transfer library (GnuTLS flavour) |
 | libcurl4t64:amd64 | 8.18.0-1ubuntu2.8 | easy-to-use client-side URL transfer library (OpenSSL flavour) |
 | libdb5.3t64:amd64 | 5.3.28+dfsg2-10ubuntu1 | Berkeley v5.3 Database Libraries [runtime] |
@@ -96,7 +96,7 @@
 | libgnutls30t64:amd64 | 3.8.12-2ubuntu1.1 | GNU TLS library - main runtime library |
 | libgomp1:amd64 | 16-20260322-1ubuntu1.1 | GCC OpenMP (GOMP) support library |
 | libgpg-error0:amd64 | 1.58-2 | GnuPG development runtime library |
-| libgprofng0:amd64 | 2.46-3ubuntu2.1 | GNU Next Generation profiler (runtime library) |
+| libgprofng0:amd64 | 2.46-3ubuntu2.2 | GNU Next Generation profiler (runtime library) |
 | libgssapi-krb5-2:amd64 | 1.22.1-2ubuntu4.3 | MIT Kerberos runtime libraries - krb5 GSS-API Mechanism |
 | libhogweed6t64:amd64 | 3.10.2-1 | low level cryptographic library (public-key cryptos) |
 | libhwasan0:amd64 | 16-20260322-1ubuntu1.1 | AddressSanitizer -- a fast memory error detector |
@@ -144,7 +144,7 @@
 | libsemanage-common | 3.9-1build1 | Common files for SELinux policy management libraries |
 | libsemanage2:amd64 | 3.9-1build1 | SELinux policy management library |
 | libsepol2:amd64 | 3.9-2 | SELinux library for manipulating binary security policies |
-| libsframe3:amd64 | 2.46-3ubuntu2.1 | Library to handle the SFrame format (runtime library) |
+| libsframe3:amd64 | 2.46-3ubuntu2.2 | Library to handle the SFrame format (runtime library) |
 | libsmartcols1:amd64 | 2.41.3-3ubuntu2.4 | smart column output alignment library |
 | libss2:amd64 | 1.47.2-3ubuntu4 | command-line interface parsing library |
 | libssh2-1t64:amd64 | 1.11.1-1ubuntu0.26.04.4 | SSH2 client-side library |
@@ -185,7 +185,7 @@
 | procps | 2:4.0.4-9ubuntu1 | /proc file system utilities |
 | readline-common | 8.3-4 | GNU readline and history libraries, common files |
 | rpcsvc-proto | 1.4.3-1build1 | RPC protocol compiler and definitions |
-| rust-coreutils | 0.10.0-1ubuntu2~26.04.1 | Universal coreutils utils, written in Rust |
+| rust-coreutils | 0.10.0-1ubuntu2~26.04.2 | Universal coreutils utils, written in Rust |
 | sed | 4.9-2ubuntu1 | GNU stream editor for filtering/transforming text |
 | sensible-utils | 0.0.26build1 | Utilities for sensible alternative selection |
 | sysvinit-utils | 3.15-5ubuntu1 | System-V-like utilities |
