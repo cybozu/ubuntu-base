@@ -27,8 +27,8 @@
 | debconf | 1.5.92 | Debian configuration management system |
 | debianutils | 5.23.2build1 | Miscellaneous utilities specific to Debian |
 | diffutils | 1:3.12-1ubuntu0.1 | File comparison utilities |
-| dpkg | 1.23.7ubuntu1 | Debian package management system |
-| dpkg-dev | 1.23.7ubuntu1 | Debian package development tools |
+| dpkg | 1.23.7ubuntu1.1 | Debian package management system |
+| dpkg-dev | 1.23.7ubuntu1.1 | Debian package development tools |
 | e2fsprogs | 1.47.2-3ubuntu4 | ext2/ext3/ext4 file system utilities |
 | findutils | 4.10.0-3build2 | utilities for finding files--find, xargs |
 | g++ | 4:15.2.0-5ubuntu1 | GNU C++ compiler |
@@ -80,7 +80,7 @@
 | libcurl4t64:amd64 | 8.18.0-1ubuntu2.8 | easy-to-use client-side URL transfer library (OpenSSL flavour) |
 | libdb5.3t64:amd64 | 5.3.28+dfsg2-10ubuntu1 | Berkeley v5.3 Database Libraries [runtime] |
 | libdebconfclient0:amd64 | 0.280ubuntu1 | Debian Configuration Management System (C-implementation library) |
-| libdpkg-perl | 1.23.7ubuntu1 | Dpkg perl modules |
+| libdpkg-perl | 1.23.7ubuntu1.1 | Dpkg perl modules |
 | libedit2:amd64 | 3.1-20251016-1 | BSD editline and history libraries |
 | liberror-perl | 0.17030-1 | Perl module for error/exception handling in an OO-ish way |
 | libexpat1:amd64 | 2.7.4-1ubuntu0.5 | XML parsing C library - runtime library |
@@ -178,7 +178,7 @@
 | openssl | 3.5.5-1ubuntu3.8 | Secure Sockets Layer toolkit - cryptographic utility |
 | openssl-provider-legacy | 3.5.5-1ubuntu3.8 | Secure Sockets Layer toolkit - cryptographic utility |
 | passwd | 1:4.17.4-2ubuntu3.1 | change and administer password and group data |
-| patch | 2.8-2ubuntu0.26.04.1 | Apply a diff file to an original |
+| patch | 2.8-2ubuntu0.26.04.2 | Apply a diff file to an original |
 | perl | 5.40.1-7ubuntu0.5 | Larry Wall's Practical Extraction and Report Language |
 | perl-base | 5.40.1-7ubuntu0.5 | minimal Perl system |
 | perl-modules-5.40 | 5.40.1-7ubuntu0.5 | Core Perl modules |
