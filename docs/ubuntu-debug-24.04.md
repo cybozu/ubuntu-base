@@ -139,14 +139,14 @@
 | libpam0g:amd64 | 1.5.3-5ubuntu5.7 | Pluggable Authentication Modules library |
 | libpcap0.8t64:amd64 | 1.10.4-4.1ubuntu3.2 | system interface for user-level packet capture |
 | libpcre2-8-0:amd64 | 10.42-4ubuntu2.2 | New Perl Compatible Regular Expression Library- 8 bit runtime files |
-| libperl5.38t64:amd64 | 5.38.2-3.2ubuntu0.7 | shared Perl library |
+| libperl5.38t64:amd64 | 5.38.2-3.2ubuntu0.8 | shared Perl library |
 | libpopt0:amd64 | 1.19+dfsg-1ubuntu0.1 | lib for parsing cmdline parameters |
 | libproc2-0:amd64 | 2:4.0.4-4ubuntu3.3 | library for accessing process information from /proc |
 | libpsl5t64:amd64 | 0.21.2-1.1build1 | Library for Public Suffix List (shared libraries) |
 | libpython3-stdlib:amd64 | 3.12.3-0ubuntu2.1 | interactive high-level object-oriented language (default python3 version) |
-| libpython3.12-minimal:amd64 | 3.12.3-1ubuntu0.18 | Minimal subset of the Python language (version 3.12) |
-| libpython3.12-stdlib:amd64 | 3.12.3-1ubuntu0.18 | Interactive high-level object-oriented language (standard library, version 3.12) |
-| libpython3.12t64:amd64 | 3.12.3-1ubuntu0.18 | Shared Python runtime library (version 3.12) |
+| libpython3.12-minimal:amd64 | 3.12.3-1ubuntu0.19 | Minimal subset of the Python language (version 3.12) |
+| libpython3.12-stdlib:amd64 | 3.12.3-1ubuntu0.19 | Interactive high-level object-oriented language (standard library, version 3.12) |
+| libpython3.12t64:amd64 | 3.12.3-1ubuntu0.19 | Shared Python runtime library (version 3.12) |
 | libreadline8t64:amd64 | 8.2-4build1 | GNU readline and history libraries, run-time libraries |
 | librtmp1:amd64 | 2.4+20151223.gitfa8646d.1-2build7 | toolkit for RTMP streams (shared library) |
 | libsasl2-2:amd64 | 2.1.28+dfsg1-5ubuntu3.2 | Cyrus SASL - authentication abstraction library |
@@ -206,9 +206,9 @@
 | openssh-client | 1:9.6p1-3ubuntu13.20 | secure shell (SSH) client, for secure access to remote machines |
 | openssl | 3.0.13-0ubuntu3.18 | Secure Sockets Layer toolkit - cryptographic utility |
 | passwd | 1:4.13+dfsg1-4ubuntu3.2 | change and administer password and group data |
-| perl | 5.38.2-3.2ubuntu0.7 | Larry Wall's Practical Extraction and Report Language |
-| perl-base | 5.38.2-3.2ubuntu0.7 | minimal Perl system |
-| perl-modules-5.38 | 5.38.2-3.2ubuntu0.7 | Core Perl modules |
+| perl | 5.38.2-3.2ubuntu0.8 | Larry Wall's Practical Extraction and Report Language |
+| perl-base | 5.38.2-3.2ubuntu0.8 | minimal Perl system |
+| perl-modules-5.38 | 5.38.2-3.2ubuntu0.8 | Core Perl modules |
 | procps | 2:4.0.4-4ubuntu3.3 | /proc file system utilities |
 | python3 | 3.12.3-0ubuntu2.1 | interactive high-level object-oriented language (default python3 version) |
 | python3-certifi | 2023.11.17-1 | root certificates for validating SSL certs and verifying TLS hosts (python3) |
@@ -217,15 +217,15 @@
 | python3-idna | 3.6-2ubuntu0.2 | Python IDNA2008 (RFC 5891) handling (Python 3) |
 | python3-magic | 2:0.4.27-3 | python3 interface to the libmagic file type identification library |
 | python3-minimal | 3.12.3-0ubuntu2.1 | minimal subset of the Python language (default python3 version) |
-| python3-pkg-resources | 68.1.2-2ubuntu1.2 | Package Discovery and Resource Access using pkg_resources |
+| python3-pkg-resources | 68.1.2-2ubuntu1.3 | Package Discovery and Resource Access using pkg_resources |
 | python3-requests | 2.31.0+dfsg-1ubuntu1.2 | elegant and simple HTTP library for Python3, built for human beings |
 | python3-six | 1.16.0-4 | Python 2 and 3 compatibility library |
 | python3-urllib3 | 2.0.7-1ubuntu0.8 | HTTP library with thread-safe connection pooling for Python3 |
-| python3.12 | 3.12.3-1ubuntu0.18 | Interactive high-level object-oriented language (version 3.12) |
-| python3.12-minimal | 3.12.3-1ubuntu0.18 | Minimal subset of the Python language (version 3.12) |
+| python3.12 | 3.12.3-1ubuntu0.19 | Interactive high-level object-oriented language (version 3.12) |
+| python3.12-minimal | 3.12.3-1ubuntu0.19 | Minimal subset of the Python language (version 3.12) |
 | rclone | 1.60.1+dfsg-3ubuntu0.24.04.6 | rsync for commercial cloud storage |
 | readline-common | 8.2-4build1 | GNU readline and history libraries, common files |
-| rsync | 3.2.8-0ubuntu0.24.04.1 | fast, versatile, remote (and local) file-copying tool |
+| rsync | 3.2.8-0ubuntu0.24.04.2 | fast, versatile, remote (and local) file-copying tool |
 | s3cmd | 2.4.0-2 | command-line Amazon S3 client |
 | sed | 4.9-2ubuntu0.24.04.1 | GNU stream editor for filtering/transforming text |
 | sensible-utils | 0.0.22 | Utilities for sensible alternative selection |
@@ -247,9 +247,9 @@
 | unminimize | 0.2.1 | Un-minimize your minimial images or setup |
 | unzip | 6.0-28ubuntu4.1 | De-archiver for .zip files |
 | util-linux | 2.39.3-9ubuntu6.7 | miscellaneous system utilities |
-| vim | 2:9.1.0016-1ubuntu7.20 | Vi IMproved - enhanced vi editor |
-| vim-common | 2:9.1.0016-1ubuntu7.20 | Vi IMproved - Common files |
-| vim-runtime | 2:9.1.0016-1ubuntu7.20 | Vi IMproved - Runtime files |
+| vim | 2:9.1.0016-1ubuntu7.22 | Vi IMproved - enhanced vi editor |
+| vim-common | 2:9.1.0016-1ubuntu7.22 | Vi IMproved - Common files |
+| vim-runtime | 2:9.1.0016-1ubuntu7.22 | Vi IMproved - Runtime files |
 | xz-utils | 5.6.1+really5.4.5-1ubuntu0.4 | XZ-format compression utilities |
 | zlib1g:amd64 | 1:1.3.dfsg-3.1ubuntu2.3 | compression library - runtime |
 | grpcurl | 1.9.3 | gRPC reflection and command-line tool |
