@@ -24,7 +24,7 @@
 | conntrack | 1:1.4.9-1 | Program to modify the conntrack tables |
 | coreutils | 9.5-1ubuntu2+0.0.0~ubuntu25 | coreutils meta package |
 | coreutils-from-uutils | 0.0.0~ubuntu25 | coreutils from the uutils project |
-| curl | 8.18.0-1ubuntu2.8 | command line tool for transferring data with URL syntax |
+| curl | 8.18.0-1ubuntu2.9 | command line tool for transferring data with URL syntax |
 | dash | 0.5.12-12ubuntu3 | POSIX-compliant shell |
 | debconf | 1.5.92 | Debian configuration management system |
 | debianutils | 5.23.2build1 | Miscellaneous utilities specific to Debian |
@@ -75,8 +75,8 @@
 | libcrypt1:amd64 | 1:4.5.1-1 | libcrypt shared library |
 | libctf-nobfd0:amd64 | 2.46-3ubuntu2.2 | Compact C Type Format library (runtime, no BFD dependency) |
 | libctf0:amd64 | 2.46-3ubuntu2.2 | Compact C Type Format library (runtime, BFD dependency) |
-| libcurl3t64-gnutls:amd64 | 8.18.0-1ubuntu2.8 | easy-to-use client-side URL transfer library (GnuTLS flavour) |
-| libcurl4t64:amd64 | 8.18.0-1ubuntu2.8 | easy-to-use client-side URL transfer library (OpenSSL flavour) |
+| libcurl3t64-gnutls:amd64 | 8.18.0-1ubuntu2.9 | easy-to-use client-side URL transfer library (GnuTLS flavour) |
+| libcurl4t64:amd64 | 8.18.0-1ubuntu2.9 | easy-to-use client-side URL transfer library (OpenSSL flavour) |
 | libdb5.3t64:amd64 | 5.3.28+dfsg2-10ubuntu1 | Berkeley v5.3 Database Libraries [runtime] |
 | libdbus-1-3:amd64 | 1.16.2-2ubuntu4.1 | simple interprocess messaging system (library) |
 | libdebconfclient0:amd64 | 0.280ubuntu1 | Debian Configuration Management System (C-implementation library) |
@@ -143,7 +143,7 @@
 | libpam0g:amd64 | 1.7.0-5ubuntu3.2 | Pluggable Authentication Modules library |
 | libpcap0.8t64:amd64 | 1.10.6-1ubuntu1.2 | system interface for user-level packet capture |
 | libpcre2-8-0:amd64 | 10.46-1ubuntu0.1 | New Perl Compatible Regular Expression Library- 8 bit runtime files |
-| libperl5.40:amd64 | 5.40.1-7ubuntu0.6 | shared Perl library |
+| libperl5.40:amd64 | 5.40.1-7ubuntu0.7 | shared Perl library |
 | libpopt0:amd64 | 1.19+dfsg-2ubuntu0.26.04.1 | lib for parsing cmdline parameters |
 | libproc2-0:amd64 | 2:4.0.4-9ubuntu1 | library for accessing process information from /proc |
 | libpsl5t64:amd64 | 0.21.2-1.1build2 | Library for Public Suffix List (shared libraries) |
@@ -198,7 +198,7 @@
 | libzstd1:amd64 | 1.5.7+dfsg-3ubuntu0.1 | fast lossless compression algorithm |
 | locales | 2.43-2ubuntu2.8 | GNU C Library: National Language (locale) data [support] |
 | login | 1:4.16.0-2+really2.41.3-3ubuntu2.4 | system login tools |
-| login.defs | 1:4.17.4-2ubuntu3.1 | system user management configuration |
+| login.defs | 1:4.17.4-2ubuntu3.2 | system user management configuration |
 | logsave | 1.47.2-3ubuntu4 | save the output of a command in a log file |
 | lsb-release | 12.1-2build1 | Linux Standard Base version reporting utility (minimal implementation) |
 | lv | 4.51-10.1 | Powerful Multilingual File Viewer |
@@ -217,10 +217,10 @@
 | openssh-client | 1:10.2p1-2ubuntu3.8 | secure shell (SSH) client, for secure access to remote machines |
 | openssl | 3.5.5-1ubuntu3.8 | Secure Sockets Layer toolkit - cryptographic utility |
 | openssl-provider-legacy | 3.5.5-1ubuntu3.8 | Secure Sockets Layer toolkit - cryptographic utility |
-| passwd | 1:4.17.4-2ubuntu3.1 | change and administer password and group data |
-| perl | 5.40.1-7ubuntu0.6 | Larry Wall's Practical Extraction and Report Language |
-| perl-base | 5.40.1-7ubuntu0.6 | minimal Perl system |
-| perl-modules-5.40 | 5.40.1-7ubuntu0.6 | Core Perl modules |
+| passwd | 1:4.17.4-2ubuntu3.2 | change and administer password and group data |
+| perl | 5.40.1-7ubuntu0.7 | Larry Wall's Practical Extraction and Report Language |
+| perl-base | 5.40.1-7ubuntu0.7 | minimal Perl system |
+| perl-modules-5.40 | 5.40.1-7ubuntu0.7 | Core Perl modules |
 | procps | 2:4.0.4-9ubuntu1 | /proc file system utilities |
 | python3 | 3.14.3-0ubuntu2 | interactive high-level object-oriented language (default python3 version) |
 | python3-certifi | 2026.1.4+ds-1 | root certificates for validating SSL certs and verifying TLS hosts (python3) |

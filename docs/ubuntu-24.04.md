@@ -11,7 +11,7 @@
 | bsdutils | 1:2.39.3-9ubuntu6.7 | basic utilities from 4.4BSD-Lite |
 | ca-certificates | 20261130ubuntu0.24.04.1 | Common CA certificates |
 | coreutils | 9.4-3ubuntu6.3 | GNU core utilities |
-| curl | 8.5.0-2ubuntu10.16 | command line tool for transferring data with URL syntax |
+| curl | 8.5.0-2ubuntu10.17 | command line tool for transferring data with URL syntax |
 | dash | 0.5.12-6ubuntu5 | POSIX-compliant shell |
 | debconf | 1.5.86ubuntu1 | Debian configuration management system |
 | debianutils | 5.17build1 | Miscellaneous utilities specific to Debian |
@@ -41,7 +41,7 @@
 | libcap2:amd64 | 1:2.66-5ubuntu2.4 | POSIX 1003.1e capabilities (library) |
 | libcom-err2:amd64 | 1.47.0-2.4~exp1ubuntu4.1 | common error description library |
 | libcrypt1:amd64 | 1:4.4.36-4build1 | libcrypt shared library |
-| libcurl4t64:amd64 | 8.5.0-2ubuntu10.16 | easy-to-use client-side URL transfer library (OpenSSL flavour) |
+| libcurl4t64:amd64 | 8.5.0-2ubuntu10.17 | easy-to-use client-side URL transfer library (OpenSSL flavour) |
 | libdb5.3t64:amd64 | 5.3.28+dfsg2-7 | Berkeley v5.3 Database Libraries [runtime] |
 | libdebconfclient0:amd64 | 0.271ubuntu3 | Debian Configuration Management System (C-implementation library) |
 | libext2fs2t64:amd64 | 1.47.0-2.4~exp1ubuntu4.1 | ext2/ext3/ext4 file system libraries |
@@ -98,7 +98,7 @@
 | libxxhash0:amd64 | 0.8.2-2build1 | shared library for xxhash |
 | libzstd1:amd64 | 1.5.5+dfsg2-2ubuntu0.1 | fast lossless compression algorithm |
 | locales | 2.39-0ubuntu8.13 | GNU C Library: National Language (locale) data [support] |
-| login | 1:4.13+dfsg1-4ubuntu3.2 | system login tools |
+| login | 1:4.13+dfsg1-4ubuntu3.4 | system login tools |
 | logsave | 1.47.0-2.4~exp1ubuntu4.1 | save the output of a command in a log file |
 | mawk | 1.3.4.20240123-1build1 | Pattern scanning and text processing language |
 | mount | 2.39.3-9ubuntu6.7 | tools for mounting and manipulating filesystems |
@@ -106,8 +106,8 @@
 | ncurses-bin | 6.4+20240113-1ubuntu2.2 | terminal-related programs and man pages |
 | netbase | 6.4 | Basic TCP/IP networking system |
 | openssl | 3.0.13-0ubuntu3.18 | Secure Sockets Layer toolkit - cryptographic utility |
-| passwd | 1:4.13+dfsg1-4ubuntu3.2 | change and administer password and group data |
-| perl-base | 5.38.2-3.2ubuntu0.8 | minimal Perl system |
+| passwd | 1:4.13+dfsg1-4ubuntu3.4 | change and administer password and group data |
+| perl-base | 5.38.2-3.2ubuntu0.9 | minimal Perl system |
 | procps | 2:4.0.4-4ubuntu3.3 | /proc file system utilities |
 | readline-common | 8.2-4build1 | GNU readline and history libraries, common files |
 | sed | 4.9-2ubuntu0.24.04.1 | GNU stream editor for filtering/transforming text |

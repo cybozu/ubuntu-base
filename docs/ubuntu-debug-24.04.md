@@ -23,7 +23,7 @@
 | ca-certificates | 20261130ubuntu0.24.04.1 | Common CA certificates |
 | conntrack | 1:1.4.8-1ubuntu1 | Program to modify the conntrack tables |
 | coreutils | 9.4-3ubuntu6.3 | GNU core utilities |
-| curl | 8.5.0-2ubuntu10.16 | command line tool for transferring data with URL syntax |
+| curl | 8.5.0-2ubuntu10.17 | command line tool for transferring data with URL syntax |
 | dash | 0.5.12-6ubuntu5 | POSIX-compliant shell |
 | debconf | 1.5.86ubuntu1 | Debian configuration management system |
 | debianutils | 5.17build1 | Miscellaneous utilities specific to Debian |
@@ -72,8 +72,8 @@
 | libcrypt1:amd64 | 1:4.4.36-4build1 | libcrypt shared library |
 | libctf-nobfd0:amd64 | 2.42-4ubuntu2.12 | Compact C Type Format library (runtime, no BFD dependency) |
 | libctf0:amd64 | 2.42-4ubuntu2.12 | Compact C Type Format library (runtime, BFD dependency) |
-| libcurl3t64-gnutls:amd64 | 8.5.0-2ubuntu10.16 | easy-to-use client-side URL transfer library (GnuTLS flavour) |
-| libcurl4t64:amd64 | 8.5.0-2ubuntu10.16 | easy-to-use client-side URL transfer library (OpenSSL flavour) |
+| libcurl3t64-gnutls:amd64 | 8.5.0-2ubuntu10.17 | easy-to-use client-side URL transfer library (GnuTLS flavour) |
+| libcurl4t64:amd64 | 8.5.0-2ubuntu10.17 | easy-to-use client-side URL transfer library (OpenSSL flavour) |
 | libdb5.3t64:amd64 | 5.3.28+dfsg2-7 | Berkeley v5.3 Database Libraries [runtime] |
 | libdbus-1-3:amd64 | 1.14.10-4ubuntu4.2 | simple interprocess messaging system (library) |
 | libdebconfclient0:amd64 | 0.271ubuntu3 | Debian Configuration Management System (C-implementation library) |
@@ -139,7 +139,7 @@
 | libpam0g:amd64 | 1.5.3-5ubuntu5.7 | Pluggable Authentication Modules library |
 | libpcap0.8t64:amd64 | 1.10.4-4.1ubuntu3.2 | system interface for user-level packet capture |
 | libpcre2-8-0:amd64 | 10.42-4ubuntu2.2 | New Perl Compatible Regular Expression Library- 8 bit runtime files |
-| libperl5.38t64:amd64 | 5.38.2-3.2ubuntu0.8 | shared Perl library |
+| libperl5.38t64:amd64 | 5.38.2-3.2ubuntu0.9 | shared Perl library |
 | libpopt0:amd64 | 1.19+dfsg-1ubuntu0.1 | lib for parsing cmdline parameters |
 | libproc2-0:amd64 | 2:4.0.4-4ubuntu3.3 | library for accessing process information from /proc |
 | libpsl5t64:amd64 | 0.21.2-1.1build1 | Library for Public Suffix List (shared libraries) |
@@ -186,7 +186,7 @@
 | libxxhash0:amd64 | 0.8.2-2build1 | shared library for xxhash |
 | libzstd1:amd64 | 1.5.5+dfsg2-2ubuntu0.1 | fast lossless compression algorithm |
 | locales | 2.39-0ubuntu8.13 | GNU C Library: National Language (locale) data [support] |
-| login | 1:4.13+dfsg1-4ubuntu3.2 | system login tools |
+| login | 1:4.13+dfsg1-4ubuntu3.4 | system login tools |
 | logsave | 1.47.0-2.4~exp1ubuntu4.1 | save the output of a command in a log file |
 | lsb-release | 12.0-2 | Linux Standard Base version reporting utility (minimal implementation) |
 | lv | 4.51-9 | Powerful Multilingual File Viewer |
@@ -205,10 +205,10 @@
 | netbase | 6.4 | Basic TCP/IP networking system |
 | openssh-client | 1:9.6p1-3ubuntu13.20 | secure shell (SSH) client, for secure access to remote machines |
 | openssl | 3.0.13-0ubuntu3.18 | Secure Sockets Layer toolkit - cryptographic utility |
-| passwd | 1:4.13+dfsg1-4ubuntu3.2 | change and administer password and group data |
-| perl | 5.38.2-3.2ubuntu0.8 | Larry Wall's Practical Extraction and Report Language |
-| perl-base | 5.38.2-3.2ubuntu0.8 | minimal Perl system |
-| perl-modules-5.38 | 5.38.2-3.2ubuntu0.8 | Core Perl modules |
+| passwd | 1:4.13+dfsg1-4ubuntu3.4 | change and administer password and group data |
+| perl | 5.38.2-3.2ubuntu0.9 | Larry Wall's Practical Extraction and Report Language |
+| perl-base | 5.38.2-3.2ubuntu0.9 | minimal Perl system |
+| perl-modules-5.38 | 5.38.2-3.2ubuntu0.9 | Core Perl modules |
 | procps | 2:4.0.4-4ubuntu3.3 | /proc file system utilities |
 | python3 | 3.12.3-0ubuntu2.1 | interactive high-level object-oriented language (default python3 version) |
 | python3-certifi | 2023.11.17-1 | root certificates for validating SSL certs and verifying TLS hosts (python3) |

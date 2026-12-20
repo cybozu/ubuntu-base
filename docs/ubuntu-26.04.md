@@ -12,7 +12,7 @@
 | ca-certificates | 20261130ubuntu0.26.04.1 | Common CA certificates |
 | coreutils | 9.5-1ubuntu2+0.0.0~ubuntu25 | coreutils meta package |
 | coreutils-from-uutils | 0.0.0~ubuntu25 | coreutils from the uutils project |
-| curl | 8.18.0-1ubuntu2.8 | command line tool for transferring data with URL syntax |
+| curl | 8.18.0-1ubuntu2.9 | command line tool for transferring data with URL syntax |
 | dash | 0.5.12-12ubuntu3 | POSIX-compliant shell |
 | debconf | 1.5.92 | Debian configuration management system |
 | debianutils | 5.23.2build1 | Miscellaneous utilities specific to Debian |
@@ -43,7 +43,7 @@
 | libcap-ng0:amd64 | 0.8.5-4build5 | alternate POSIX capabilities library |
 | libcom-err2:amd64 | 1.47.2-3ubuntu4 | common error description library |
 | libcrypt1:amd64 | 1:4.5.1-1 | libcrypt shared library |
-| libcurl4t64:amd64 | 8.18.0-1ubuntu2.8 | easy-to-use client-side URL transfer library (OpenSSL flavour) |
+| libcurl4t64:amd64 | 8.18.0-1ubuntu2.9 | easy-to-use client-side URL transfer library (OpenSSL flavour) |
 | libdb5.3t64:amd64 | 5.3.28+dfsg2-10ubuntu1 | Berkeley v5.3 Database Libraries [runtime] |
 | libdebconfclient0:amd64 | 0.280ubuntu1 | Debian Configuration Management System (C-implementation library) |
 | libext2fs2t64:amd64 | 1.47.2-3ubuntu4 | ext2/ext3/ext4 file system libraries |
@@ -101,7 +101,7 @@
 | libzstd1:amd64 | 1.5.7+dfsg-3ubuntu0.1 | fast lossless compression algorithm |
 | locales | 2.43-2ubuntu2.8 | GNU C Library: National Language (locale) data [support] |
 | login | 1:4.16.0-2+really2.41.3-3ubuntu2.4 | system login tools |
-| login.defs | 1:4.17.4-2ubuntu3.1 | system user management configuration |
+| login.defs | 1:4.17.4-2ubuntu3.2 | system user management configuration |
 | logsave | 1.47.2-3ubuntu4 | save the output of a command in a log file |
 | mawk | 1.3.4.20260129-1 | Pattern scanning and text processing language |
 | mount | 2.41.3-3ubuntu2.4 | tools for mounting and manipulating filesystems |
@@ -110,8 +110,8 @@
 | netbase | 6.5build1 | Basic TCP/IP networking system |
 | openssl | 3.5.5-1ubuntu3.8 | Secure Sockets Layer toolkit - cryptographic utility |
 | openssl-provider-legacy | 3.5.5-1ubuntu3.8 | Secure Sockets Layer toolkit - cryptographic utility |
-| passwd | 1:4.17.4-2ubuntu3.1 | change and administer password and group data |
-| perl-base | 5.40.1-7ubuntu0.6 | minimal Perl system |
+| passwd | 1:4.17.4-2ubuntu3.2 | change and administer password and group data |
+| perl-base | 5.40.1-7ubuntu0.7 | minimal Perl system |
 | procps | 2:4.0.4-9ubuntu1 | /proc file system utilities |
 | readline-common | 8.3-4 | GNU readline and history libraries, common files |
 | rust-coreutils | 0.10.0-1ubuntu2~26.04.2 | Universal coreutils utils, written in Rust |
