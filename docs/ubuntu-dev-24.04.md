@@ -21,7 +21,7 @@
 | cpp-13 | 13.3.0-6ubuntu2~24.04.2 | GNU C preprocessor |
 | cpp-13-x86-64-linux-gnu | 13.3.0-6ubuntu2~24.04.2 | GNU C preprocessor for x86_64-linux-gnu |
 | cpp-x86-64-linux-gnu | 4:13.2.0-7ubuntu1 | GNU C preprocessor (cpp) for the amd64 architecture |
-| curl | 8.5.0-2ubuntu10.16 | command line tool for transferring data with URL syntax |
+| curl | 8.5.0-2ubuntu10.17 | command line tool for transferring data with URL syntax |
 | dash | 0.5.12-6ubuntu5 | POSIX-compliant shell |
 | debconf | 1.5.86ubuntu1 | Debian configuration management system |
 | debianutils | 5.17build1 | Miscellaneous utilities specific to Debian |
@@ -75,8 +75,8 @@
 | libcrypt1:amd64 | 1:4.4.36-4build1 | libcrypt shared library |
 | libctf-nobfd0:amd64 | 2.42-4ubuntu2.12 | Compact C Type Format library (runtime, no BFD dependency) |
 | libctf0:amd64 | 2.42-4ubuntu2.12 | Compact C Type Format library (runtime, BFD dependency) |
-| libcurl3t64-gnutls:amd64 | 8.5.0-2ubuntu10.16 | easy-to-use client-side URL transfer library (GnuTLS flavour) |
-| libcurl4t64:amd64 | 8.5.0-2ubuntu10.16 | easy-to-use client-side URL transfer library (OpenSSL flavour) |
+| libcurl3t64-gnutls:amd64 | 8.5.0-2ubuntu10.17 | easy-to-use client-side URL transfer library (GnuTLS flavour) |
+| libcurl4t64:amd64 | 8.5.0-2ubuntu10.17 | easy-to-use client-side URL transfer library (OpenSSL flavour) |
 | libdb5.3t64:amd64 | 5.3.28+dfsg2-7 | Berkeley v5.3 Database Libraries [runtime] |
 | libdebconfclient0:amd64 | 0.271ubuntu3 | Debian Configuration Management System (C-implementation library) |
 | libdpkg-perl | 1.22.6ubuntu6.7 | Dpkg perl modules |
@@ -129,7 +129,7 @@
 | libpam-runtime | 1.5.3-5ubuntu5.7 | Runtime support for the PAM library |
 | libpam0g:amd64 | 1.5.3-5ubuntu5.7 | Pluggable Authentication Modules library |
 | libpcre2-8-0:amd64 | 10.42-4ubuntu2.2 | New Perl Compatible Regular Expression Library- 8 bit runtime files |
-| libperl5.38t64:amd64 | 5.38.2-3.2ubuntu0.8 | shared Perl library |
+| libperl5.38t64:amd64 | 5.38.2-3.2ubuntu0.9 | shared Perl library |
 | libproc2-0:amd64 | 2:4.0.4-4ubuntu3.3 | library for accessing process information from /proc |
 | libpsl5t64:amd64 | 0.21.2-1.1build1 | Library for Public Suffix List (shared libraries) |
 | libquadmath0:amd64 | 14.2.0-4ubuntu2~24.04.2 | GCC Quad-Precision Math Library |
@@ -163,7 +163,7 @@
 | libzstd1:amd64 | 1.5.5+dfsg2-2ubuntu0.1 | fast lossless compression algorithm |
 | linux-libc-dev:amd64 | 6.8.0-155.155 | Linux Kernel Headers for development |
 | locales | 2.39-0ubuntu8.13 | GNU C Library: National Language (locale) data [support] |
-| login | 1:4.13+dfsg1-4ubuntu3.2 | system login tools |
+| login | 1:4.13+dfsg1-4ubuntu3.4 | system login tools |
 | logsave | 1.47.0-2.4~exp1ubuntu4.1 | save the output of a command in a log file |
 | lto-disabled-list | 47 | list of packages not to build with LTO |
 | make | 4.3-4.1build2 | utility for directing compilation |
@@ -174,11 +174,11 @@
 | netbase | 6.4 | Basic TCP/IP networking system |
 | openssh-client | 1:9.6p1-3ubuntu13.20 | secure shell (SSH) client, for secure access to remote machines |
 | openssl | 3.0.13-0ubuntu3.18 | Secure Sockets Layer toolkit - cryptographic utility |
-| passwd | 1:4.13+dfsg1-4ubuntu3.2 | change and administer password and group data |
+| passwd | 1:4.13+dfsg1-4ubuntu3.4 | change and administer password and group data |
 | patch | 2.7.6-7ubuntu0.24.04.2 | Apply a diff file to an original |
-| perl | 5.38.2-3.2ubuntu0.8 | Larry Wall's Practical Extraction and Report Language |
-| perl-base | 5.38.2-3.2ubuntu0.8 | minimal Perl system |
-| perl-modules-5.38 | 5.38.2-3.2ubuntu0.8 | Core Perl modules |
+| perl | 5.38.2-3.2ubuntu0.9 | Larry Wall's Practical Extraction and Report Language |
+| perl-base | 5.38.2-3.2ubuntu0.9 | minimal Perl system |
+| perl-modules-5.38 | 5.38.2-3.2ubuntu0.9 | Core Perl modules |
 | procps | 2:4.0.4-4ubuntu3.3 | /proc file system utilities |
 | readline-common | 8.2-4build1 | GNU readline and history libraries, common files |
 | rpcsvc-proto | 1.4.2-0ubuntu7 | RPC protocol compiler and definitions |

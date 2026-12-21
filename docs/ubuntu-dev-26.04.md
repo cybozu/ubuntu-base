@@ -22,7 +22,7 @@
 | cpp-15 | 15.2.0-16ubuntu1 | GNU C preprocessor |
 | cpp-15-x86-64-linux-gnu | 15.2.0-16ubuntu1 | GNU C preprocessor for x86_64-linux-gnu |
 | cpp-x86-64-linux-gnu | 4:15.2.0-5ubuntu1 | GNU C preprocessor (cpp) for the amd64 architecture |
-| curl | 8.18.0-1ubuntu2.8 | command line tool for transferring data with URL syntax |
+| curl | 8.18.0-1ubuntu2.9 | command line tool for transferring data with URL syntax |
 | dash | 0.5.12-12ubuntu3 | POSIX-compliant shell |
 | debconf | 1.5.92 | Debian configuration management system |
 | debianutils | 5.23.2build1 | Miscellaneous utilities specific to Debian |
@@ -76,8 +76,8 @@
 | libcrypt1:amd64 | 1:4.5.1-1 | libcrypt shared library |
 | libctf-nobfd0:amd64 | 2.46-3ubuntu2.2 | Compact C Type Format library (runtime, no BFD dependency) |
 | libctf0:amd64 | 2.46-3ubuntu2.2 | Compact C Type Format library (runtime, BFD dependency) |
-| libcurl3t64-gnutls:amd64 | 8.18.0-1ubuntu2.8 | easy-to-use client-side URL transfer library (GnuTLS flavour) |
-| libcurl4t64:amd64 | 8.18.0-1ubuntu2.8 | easy-to-use client-side URL transfer library (OpenSSL flavour) |
+| libcurl3t64-gnutls:amd64 | 8.18.0-1ubuntu2.9 | easy-to-use client-side URL transfer library (GnuTLS flavour) |
+| libcurl4t64:amd64 | 8.18.0-1ubuntu2.9 | easy-to-use client-side URL transfer library (OpenSSL flavour) |
 | libdb5.3t64:amd64 | 5.3.28+dfsg2-10ubuntu1 | Berkeley v5.3 Database Libraries [runtime] |
 | libdebconfclient0:amd64 | 0.280ubuntu1 | Debian Configuration Management System (C-implementation library) |
 | libdpkg-perl | 1.23.7ubuntu1.1 | Dpkg perl modules |
@@ -130,7 +130,7 @@
 | libpam-runtime | 1.7.0-5ubuntu3.2 | Runtime support for the PAM library |
 | libpam0g:amd64 | 1.7.0-5ubuntu3.2 | Pluggable Authentication Modules library |
 | libpcre2-8-0:amd64 | 10.46-1ubuntu0.1 | New Perl Compatible Regular Expression Library- 8 bit runtime files |
-| libperl5.40:amd64 | 5.40.1-7ubuntu0.6 | shared Perl library |
+| libperl5.40:amd64 | 5.40.1-7ubuntu0.7 | shared Perl library |
 | libproc2-0:amd64 | 2:4.0.4-9ubuntu1 | library for accessing process information from /proc |
 | libpsl5t64:amd64 | 0.21.2-1.1build2 | Library for Public Suffix List (shared libraries) |
 | libquadmath0:amd64 | 16-20260322-1ubuntu1.1 | GCC Quad-Precision Math Library |
@@ -165,7 +165,7 @@
 | linux-libc-dev:amd64 | 7.0.0-48.48 | Linux Kernel Headers for development |
 | locales | 2.43-2ubuntu2.8 | GNU C Library: National Language (locale) data [support] |
 | login | 1:4.16.0-2+really2.41.3-3ubuntu2.4 | system login tools |
-| login.defs | 1:4.17.4-2ubuntu3.1 | system user management configuration |
+| login.defs | 1:4.17.4-2ubuntu3.2 | system user management configuration |
 | logsave | 1.47.2-3ubuntu4 | save the output of a command in a log file |
 | lto-disabled-list | 79 | list of packages not to build with LTO |
 | make | 4.4.1-3 | utility for directing compilation |
@@ -177,11 +177,11 @@
 | openssh-client | 1:10.2p1-2ubuntu3.8 | secure shell (SSH) client, for secure access to remote machines |
 | openssl | 3.5.5-1ubuntu3.8 | Secure Sockets Layer toolkit - cryptographic utility |
 | openssl-provider-legacy | 3.5.5-1ubuntu3.8 | Secure Sockets Layer toolkit - cryptographic utility |
-| passwd | 1:4.17.4-2ubuntu3.1 | change and administer password and group data |
+| passwd | 1:4.17.4-2ubuntu3.2 | change and administer password and group data |
 | patch | 2.8-2ubuntu0.26.04.2 | Apply a diff file to an original |
-| perl | 5.40.1-7ubuntu0.6 | Larry Wall's Practical Extraction and Report Language |
-| perl-base | 5.40.1-7ubuntu0.6 | minimal Perl system |
-| perl-modules-5.40 | 5.40.1-7ubuntu0.6 | Core Perl modules |
+| perl | 5.40.1-7ubuntu0.7 | Larry Wall's Practical Extraction and Report Language |
+| perl-base | 5.40.1-7ubuntu0.7 | minimal Perl system |
+| perl-modules-5.40 | 5.40.1-7ubuntu0.7 | Core Perl modules |
 | procps | 2:4.0.4-9ubuntu1 | /proc file system utilities |
 | readline-common | 8.3-4 | GNU readline and history libraries, common files |
 | rpcsvc-proto | 1.4.3-1build1 | RPC protocol compiler and definitions |
