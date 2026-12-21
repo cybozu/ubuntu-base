@@ -100,7 +100,7 @@
 | libgpg-error0:amd64 | 1.58-2 | GnuPG development runtime library |
 | libgpm2:amd64 | 1.20.7-12build1 | General Purpose Mouse - shared library |
 | libgprofng0:amd64 | 2.46-3ubuntu2.2 | GNU Next Generation profiler (runtime library) |
-| libgssapi-krb5-2:amd64 | 1.22.1-2ubuntu4.3 | MIT Kerberos runtime libraries - krb5 GSS-API Mechanism |
+| libgssapi-krb5-2:amd64 | 1.22.1-2ubuntu4.4 | MIT Kerberos runtime libraries - krb5 GSS-API Mechanism |
 | libhogweed6t64:amd64 | 3.10.2-1 | low level cryptographic library (public-key cryptos) |
 | libibverbs1:amd64 | 61.0-2ubuntu3 | Library for direct userspace use of RDMA (InfiniBand/iWARP) |
 | libidn2-0:amd64 | 2.3.8-4build1 | Internationalized domain names (IDNA2008/TR46) library |
@@ -112,10 +112,10 @@
 | libjemalloc2:amd64 | 5.3.0-4 | general-purpose scalable concurrent malloc(3) implementation |
 | libjq1:amd64 | 1.8.1-4ubuntu2.2 | lightweight and flexible command-line JSON processor - shared library |
 | libjson-c5:amd64 | 0.18+ds-3 | JSON manipulation library - shared library |
-| libk5crypto3:amd64 | 1.22.1-2ubuntu4.3 | MIT Kerberos runtime libraries - Crypto Library |
+| libk5crypto3:amd64 | 1.22.1-2ubuntu4.4 | MIT Kerberos runtime libraries - Crypto Library |
 | libkeyutils1:amd64 | 1.6.3-6ubuntu3 | Linux Key Management Utilities (library) |
-| libkrb5-3:amd64 | 1.22.1-2ubuntu4.3 | MIT Kerberos runtime libraries |
-| libkrb5support0:amd64 | 1.22.1-2ubuntu4.3 | MIT Kerberos runtime libraries - Support library |
+| libkrb5-3:amd64 | 1.22.1-2ubuntu4.4 | MIT Kerberos runtime libraries |
+| libkrb5support0:amd64 | 1.22.1-2ubuntu4.4 | MIT Kerberos runtime libraries - Support library |
 | libldap-common | 2.6.13+dfsg-0ubuntu0.26.04.1 | OpenLDAP common files for libraries |
 | libldap2:amd64 | 2.6.13+dfsg-0ubuntu0.26.04.1 | OpenLDAP libraries |
 | liblmdb0:amd64 | 0.9.31-1build2 | Lightning Memory-Mapped Database shared library |
