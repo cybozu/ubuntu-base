@@ -45,7 +45,7 @@
 | iperf3 | 3.16-1build2 | Internet Protocol bandwidth measuring tool |
 | iproute2 | 6.1.0-1ubuntu6.4 | networking and traffic control tools |
 | iputils-ping | 3:20240117-1ubuntu0.1 | Tools to test the reachability of network hosts |
-| jq | 1.7.1-3ubuntu0.24.04.3 | lightweight and flexible command-line JSON processor |
+| jq | 1.7.1-3ubuntu0.24.04.4 | lightweight and flexible command-line JSON processor |
 | less | 590-2ubuntu2.1 | pager program similar to more |
 | libacl1:amd64 | 2.3.2-1build1.1 | access control list - shared library |
 | libapr1t64:amd64 | 1.7.2-3.1ubuntu0.1 | Apache Portable Runtime Library |
@@ -96,7 +96,7 @@
 | libgpg-error0:amd64 | 1.47-3build2.1 | GnuPG development runtime library |
 | libgpm2:amd64 | 1.20.7-11 | General Purpose Mouse - shared library |
 | libgprofng0:amd64 | 2.42-4ubuntu2.12 | GNU Next Generation profiler (runtime library) |
-| libgssapi-krb5-2:amd64 | 1.20.1-6ubuntu2.12 | MIT Kerberos runtime libraries - krb5 GSS-API Mechanism |
+| libgssapi-krb5-2:amd64 | 1.20.1-6ubuntu2.13 | MIT Kerberos runtime libraries - krb5 GSS-API Mechanism |
 | libhogweed6t64:amd64 | 3.9.1-2.2build1.1 | low level cryptographic library (public-key cryptos) |
 | libibverbs1:amd64 | 50.0-2ubuntu0.2 | Library for direct userspace use of RDMA (InfiniBand/iWARP) |
 | libicu74:amd64 | 74.2-1ubuntu3.3 | International Components for Unicode |
@@ -106,12 +106,12 @@
 | libiperf0:amd64 | 3.16-1build2 | Internet Protocol bandwidth measuring tool (runtime files) |
 | libipt2 | 2.0.6-1build1 | Intel Processor Trace Decoder Library |
 | libjansson4:amd64 | 2.14-2build2 | C library for encoding, decoding and manipulating JSON data |
-| libjq1:amd64 | 1.7.1-3ubuntu0.24.04.3 | lightweight and flexible command-line JSON processor - shared library |
+| libjq1:amd64 | 1.7.1-3ubuntu0.24.04.4 | lightweight and flexible command-line JSON processor - shared library |
 | libjson-c5:amd64 | 0.17-1build1 | JSON manipulation library - shared library |
-| libk5crypto3:amd64 | 1.20.1-6ubuntu2.12 | MIT Kerberos runtime libraries - Crypto Library |
+| libk5crypto3:amd64 | 1.20.1-6ubuntu2.13 | MIT Kerberos runtime libraries - Crypto Library |
 | libkeyutils1:amd64 | 1.6.3-3build1 | Linux Key Management Utilities (library) |
-| libkrb5-3:amd64 | 1.20.1-6ubuntu2.12 | MIT Kerberos runtime libraries |
-| libkrb5support0:amd64 | 1.20.1-6ubuntu2.12 | MIT Kerberos runtime libraries - Support library |
+| libkrb5-3:amd64 | 1.20.1-6ubuntu2.13 | MIT Kerberos runtime libraries |
+| libkrb5support0:amd64 | 1.20.1-6ubuntu2.13 | MIT Kerberos runtime libraries - Support library |
 | libldap2:amd64 | 2.6.10+dfsg-0ubuntu0.24.04.1 | OpenLDAP libraries |
 | liblmdb0:amd64 | 0.9.31-1build1 | Lightning Memory-Mapped Database shared library |
 | liblz4-1:amd64 | 1.9.4-1build1.1 | Fast LZ compression algorithm library - runtime |

@@ -97,7 +97,7 @@
 | libgomp1:amd64 | 16-20260322-1ubuntu1.1 | GCC OpenMP (GOMP) support library |
 | libgpg-error0:amd64 | 1.58-2 | GnuPG development runtime library |
 | libgprofng0:amd64 | 2.46-3ubuntu2.2 | GNU Next Generation profiler (runtime library) |
-| libgssapi-krb5-2:amd64 | 1.22.1-2ubuntu4.3 | MIT Kerberos runtime libraries - krb5 GSS-API Mechanism |
+| libgssapi-krb5-2:amd64 | 1.22.1-2ubuntu4.4 | MIT Kerberos runtime libraries - krb5 GSS-API Mechanism |
 | libhogweed6t64:amd64 | 3.10.2-1 | low level cryptographic library (public-key cryptos) |
 | libhwasan0:amd64 | 16-20260322-1ubuntu1.1 | AddressSanitizer -- a fast memory error detector |
 | libidn2-0:amd64 | 2.3.8-4build1 | Internationalized domain names (IDNA2008/TR46) library |
@@ -105,10 +105,10 @@
 | libitm1:amd64 | 16-20260322-1ubuntu1.1 | GNU Transactional Memory Library |
 | libjansson4:amd64 | 2.14-2build4 | C library for encoding, decoding and manipulating JSON data |
 | libjq1:amd64 | 1.8.1-4ubuntu2.2 | lightweight and flexible command-line JSON processor - shared library |
-| libk5crypto3:amd64 | 1.22.1-2ubuntu4.3 | MIT Kerberos runtime libraries - Crypto Library |
+| libk5crypto3:amd64 | 1.22.1-2ubuntu4.4 | MIT Kerberos runtime libraries - Crypto Library |
 | libkeyutils1:amd64 | 1.6.3-6ubuntu3 | Linux Key Management Utilities (library) |
-| libkrb5-3:amd64 | 1.22.1-2ubuntu4.3 | MIT Kerberos runtime libraries |
-| libkrb5support0:amd64 | 1.22.1-2ubuntu4.3 | MIT Kerberos runtime libraries - Support library |
+| libkrb5-3:amd64 | 1.22.1-2ubuntu4.4 | MIT Kerberos runtime libraries |
+| libkrb5support0:amd64 | 1.22.1-2ubuntu4.4 | MIT Kerberos runtime libraries - Support library |
 | libldap-common | 2.6.13+dfsg-0ubuntu0.26.04.1 | OpenLDAP common files for libraries |
 | libldap2:amd64 | 2.6.13+dfsg-0ubuntu0.26.04.1 | OpenLDAP libraries |
 | liblsan0:amd64 | 16-20260322-1ubuntu1.1 | LeakSanitizer -- a memory leak detector (runtime) |
