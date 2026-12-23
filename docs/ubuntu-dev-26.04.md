@@ -82,7 +82,7 @@
 | libdebconfclient0:amd64 | 0.280ubuntu1 | Debian Configuration Management System (C-implementation library) |
 | libdpkg-perl | 1.23.7ubuntu1.1 | Dpkg perl modules |
 | libedit2:amd64 | 3.1-20251016-1 | BSD editline and history libraries |
-| liberror-perl | 0.17030-1 | Perl module for error/exception handling in an OO-ish way |
+| liberror-perl | 0.17030-1ubuntu0.26.04.1 | Perl module for error/exception handling in an OO-ish way |
 | libexpat1:amd64 | 2.7.4-1ubuntu0.5 | XML parsing C library - runtime library |
 | libext2fs2t64:amd64 | 1.47.2-3ubuntu4 | ext2/ext3/ext4 file system libraries |
 | libffi8:amd64 | 3.5.2-4 | Foreign Function Interface library runtime |
@@ -162,7 +162,7 @@
 | libuuid1:amd64 | 2.41.3-3ubuntu2.4 | Universally Unique ID library |
 | libxxhash0:amd64 | 0.8.3-2build1 | shared library for xxhash |
 | libzstd1:amd64 | 1.5.7+dfsg-3ubuntu0.1 | fast lossless compression algorithm |
-| linux-libc-dev:amd64 | 7.0.0-48.48 | Linux Kernel Headers for development |
+| linux-libc-dev:amd64 | 7.0.0-56.56 | Linux Kernel Headers for development |
 | locales | 2.43-2ubuntu2.8 | GNU C Library: National Language (locale) data [support] |
 | login | 1:4.16.0-2+really2.41.3-3ubuntu2.4 | system login tools |
 | login.defs | 1:4.17.4-2ubuntu3.2 | system user management configuration |
