@@ -55,10 +55,10 @@
 | libbrotli1:amd64 | 1.0.9-2ubuntu0.1 | library implementing brotli encoder and decoder (shared libraries) |
 | libbsd0:amd64 | 0.11.5-1 | utility functions from BSD systems - shared library |
 | libbz2-1.0:amd64 | 1.0.8-5ubuntu0.1 | high-quality block-sorting file compressor library - runtime |
-| libc-bin | 2.35-0ubuntu3.19 | GNU C Library: Binaries |
-| libc-dev-bin | 2.35-0ubuntu3.19 | GNU C Library: Development binaries |
-| libc6:amd64 | 2.35-0ubuntu3.19 | GNU C Library: Shared libraries |
-| libc6-dev:amd64 | 2.35-0ubuntu3.19 | GNU C Library: Development Libraries and Header Files |
+| libc-bin | 2.35-0ubuntu3.20 | GNU C Library: Binaries |
+| libc-dev-bin | 2.35-0ubuntu3.20 | GNU C Library: Development binaries |
+| libc6:amd64 | 2.35-0ubuntu3.20 | GNU C Library: Shared libraries |
+| libc6-dev:amd64 | 2.35-0ubuntu3.20 | GNU C Library: Development Libraries and Header Files |
 | libcap-ng0:amd64 | 0.7.9-2.2build3 | An alternate POSIX capabilities library |
 | libcap2:amd64 | 1:2.44-1ubuntu0.22.04.3 | POSIX 1003.1e capabilities (library) |
 | libcbor0.8:amd64 | 0.8.0-2ubuntu1 | library for parsing and generating CBOR (RFC 7049) |
@@ -75,7 +75,7 @@
 | libdpkg-perl | 1.21.1ubuntu2.7 | Dpkg perl modules |
 | libedit2:amd64 | 3.1-20210910-1build1 | BSD editline and history libraries |
 | liberror-perl | 0.17029-1ubuntu0.22.04.1 | Perl module for error/exception handling in an OO-ish way |
-| libexpat1:amd64 | 2.4.7-1ubuntu0.13 | XML parsing C library - runtime library |
+| libexpat1:amd64 | 2.4.7-1ubuntu0.14 | XML parsing C library - runtime library |
 | libext2fs2:amd64 | 1.46.5-2ubuntu1.2 | ext2/ext3/ext4 file system libraries |
 | libffi8:amd64 | 3.4.2-4 | Foreign Function Interface library runtime |
 | libfido2-1:amd64 | 1.10.0-1 | library for generating and verifying FIDO 2.0 objects |
@@ -156,7 +156,7 @@
 | libxxhash0:amd64 | 0.8.1-1 | shared library for xxhash |
 | libzstd1:amd64 | 1.4.8+dfsg-3build1 | fast lossless compression algorithm |
 | linux-libc-dev:amd64 | 5.15.0-217.227 | Linux Kernel Headers for development |
-| locales | 2.35-0ubuntu3.19 | GNU C Library: National Language (locale) data [support] |
+| locales | 2.35-0ubuntu3.20 | GNU C Library: National Language (locale) data [support] |
 | login | 1:4.8.1-2ubuntu2.3 | system login tools |
 | logsave | 1.46.5-2ubuntu1.2 | save the output of a command in a log file |
 | lsb-base | 11.1.0ubuntu4 | Linux Standard Base init script functionality |
