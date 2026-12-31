@@ -24,7 +24,7 @@
 | ca-certificates | 20261130ubuntu0.22.04.1 | Common CA certificates |
 | conntrack | 1:1.4.6-2build2 | Program to modify the conntrack tables |
 | coreutils | 8.32-4.1ubuntu1.4 | GNU core utilities |
-| curl | 7.81.0-1ubuntu1.32 | command line tool for transferring data with URL syntax |
+| curl | 7.81.0-1ubuntu1.33 | command line tool for transferring data with URL syntax |
 | dash | 0.5.11+git20210903+057cd650a4ed-3build1 | POSIX-compliant shell |
 | debconf | 1.5.79ubuntu1 | Debian configuration management system |
 | debianutils | 5.5-1ubuntu2 | Miscellaneous utilities specific to Debian |
@@ -76,8 +76,8 @@
 | libcrypt1:amd64 | 1:4.4.27-1 | libcrypt shared library |
 | libctf-nobfd0:amd64 | 2.38-4ubuntu2.14 | Compact C Type Format library (runtime, no BFD dependency) |
 | libctf0:amd64 | 2.38-4ubuntu2.14 | Compact C Type Format library (runtime, BFD dependency) |
-| libcurl3-gnutls:amd64 | 7.81.0-1ubuntu1.32 | easy-to-use client-side URL transfer library (GnuTLS flavour) |
-| libcurl4:amd64 | 7.81.0-1ubuntu1.32 | easy-to-use client-side URL transfer library (OpenSSL flavour) |
+| libcurl3-gnutls:amd64 | 7.81.0-1ubuntu1.33 | easy-to-use client-side URL transfer library (GnuTLS flavour) |
+| libcurl4:amd64 | 7.81.0-1ubuntu1.33 | easy-to-use client-side URL transfer library (OpenSSL flavour) |
 | libdb5.3:amd64 | 5.3.28+dfsg1-0.8ubuntu3 | Berkeley v5.3 Database Libraries [runtime] |
 | libdbus-1-3:amd64 | 1.12.20-2ubuntu4.3 | simple interprocess messaging system (library) |
 | libdebconfclient0:amd64 | 0.261ubuntu1 | Debian Configuration Management System (C-implementation library) |
@@ -167,7 +167,7 @@
 | libsodium23:amd64 | 1.0.18-1ubuntu0.22.04.1 | Network communication, cryptography and signaturing library |
 | libsource-highlight-common | 3.1.9-4.1build2 | architecture-independent files for source highlighting library |
 | libsource-highlight4v5 | 3.1.9-4.1build2 | source highlighting library |
-| libsqlite3-0:amd64 | 3.37.2-2ubuntu0.10 | SQLite 3 shared library |
+| libsqlite3-0:amd64 | 3.37.2-2ubuntu0.13 | SQLite 3 shared library |
 | libss2:amd64 | 1.46.5-2ubuntu1.2 | command-line interface parsing library |
 | libssh-4:amd64 | 0.9.6-2ubuntu0.22.04.9 | tiny C SSH library (OpenSSL flavor) |
 | libssl3:amd64 | 3.0.2-0ubuntu1.31 | Secure Sockets Layer toolkit - shared libraries |
@@ -178,8 +178,8 @@
 | libtime-duration-perl | 1.21-1 | module for rounded or exact English expression of durations |
 | libtimedate-perl | 2.3300-2 | collection of modules to manipulate date/time information |
 | libtinfo6:amd64 | 6.3-2ubuntu0.4 | shared low-level terminfo library for terminal handling |
-| libtirpc-common | 1.3.2-2ubuntu0.1 | transport-independent RPC library - common files |
-| libtirpc3:amd64 | 1.3.2-2ubuntu0.1 | transport-independent RPC library |
+| libtirpc-common | 1.3.2-2ubuntu0.2 | transport-independent RPC library - common files |
+| libtirpc3:amd64 | 1.3.2-2ubuntu0.2 | transport-independent RPC library |
 | libuchardet0:amd64 | 0.0.7-1build2 | universal charset detection library - shared library |
 | libudev1:amd64 | 249.11-0ubuntu3.23 | libudev shared library |
 | libunistring2:amd64 | 1.0-1 | Unicode string library for C |
@@ -259,7 +259,7 @@
 | sgml-base | 1.30 | SGML infrastructure and SGML catalog file support |
 | smartmontools | 7.2-1ubuntu0.1 | control and monitor storage systems using S.M.A.R.T. |
 | socat | 1.7.4.1-3ubuntu4 | multipurpose relay for bidirectional data transfer |
-| sqlite3 | 3.37.2-2ubuntu0.10 | Command line interface for SQLite 3 |
+| sqlite3 | 3.37.2-2ubuntu0.13 | Command line interface for SQLite 3 |
 | strace | 5.16-0ubuntu3 | System call tracer |
 | sysstat | 12.5.2-2ubuntu0.2 | system performance tools for Linux |
 | sysvinit-utils | 3.01-1ubuntu1 | System-V-like utilities |
@@ -274,12 +274,12 @@
 | ucf | 3.0043 | Update Configuration File(s): preserve user changes to config files |
 | usrmerge | 25ubuntu2 | Convert the system to the merged /usr directories scheme |
 | util-linux | 2.37.2-4ubuntu3.6 | miscellaneous system utilities |
-| vim | 2:8.2.3995-1ubuntu2.37 | Vi IMproved - enhanced vi editor |
-| vim-common | 2:8.2.3995-1ubuntu2.37 | Vi IMproved - Common files |
-| vim-runtime | 2:8.2.3995-1ubuntu2.37 | Vi IMproved - Runtime files |
+| vim | 2:8.2.3995-1ubuntu2.38 | Vi IMproved - enhanced vi editor |
+| vim-common | 2:8.2.3995-1ubuntu2.38 | Vi IMproved - Common files |
+| vim-runtime | 2:8.2.3995-1ubuntu2.38 | Vi IMproved - Runtime files |
 | x11-common | 1:7.7+23ubuntu2 | X Window System (X.Org) infrastructure |
 | xml-core | 0.18+nmu1 | XML infrastructure and XML catalog file support |
-| xxd | 2:8.2.3995-1ubuntu2.37 | tool to make (or reverse) a hex dump |
+| xxd | 2:8.2.3995-1ubuntu2.38 | tool to make (or reverse) a hex dump |
 | xz-utils | 5.2.5-2ubuntu1.2 | XZ-format compression utilities |
 | zlib1g:amd64 | 1:1.2.11.dfsg-2ubuntu9.2 | compression library - runtime |
 | grpcurl | 1.9.3 | gRPC reflection and command-line tool |

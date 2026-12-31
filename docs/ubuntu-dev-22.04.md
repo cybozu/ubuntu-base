@@ -19,7 +19,7 @@
 | coreutils | 8.32-4.1ubuntu1.4 | GNU core utilities |
 | cpp | 4:11.2.0-1ubuntu1 | GNU C preprocessor (cpp) |
 | cpp-11 | 11.4.0-1ubuntu1~22.04.5 | GNU C preprocessor |
-| curl | 7.81.0-1ubuntu1.32 | command line tool for transferring data with URL syntax |
+| curl | 7.81.0-1ubuntu1.33 | command line tool for transferring data with URL syntax |
 | dash | 0.5.11+git20210903+057cd650a4ed-3build1 | POSIX-compliant shell |
 | debconf | 1.5.79ubuntu1 | Debian configuration management system |
 | debianutils | 5.5-1ubuntu2 | Miscellaneous utilities specific to Debian |
@@ -68,8 +68,8 @@
 | libcrypt1:amd64 | 1:4.4.27-1 | libcrypt shared library |
 | libctf-nobfd0:amd64 | 2.38-4ubuntu2.14 | Compact C Type Format library (runtime, no BFD dependency) |
 | libctf0:amd64 | 2.38-4ubuntu2.14 | Compact C Type Format library (runtime, BFD dependency) |
-| libcurl3-gnutls:amd64 | 7.81.0-1ubuntu1.32 | easy-to-use client-side URL transfer library (GnuTLS flavour) |
-| libcurl4:amd64 | 7.81.0-1ubuntu1.32 | easy-to-use client-side URL transfer library (OpenSSL flavour) |
+| libcurl3-gnutls:amd64 | 7.81.0-1ubuntu1.33 | easy-to-use client-side URL transfer library (GnuTLS flavour) |
+| libcurl4:amd64 | 7.81.0-1ubuntu1.33 | easy-to-use client-side URL transfer library (OpenSSL flavour) |
 | libdb5.3:amd64 | 5.3.28+dfsg1-0.8ubuntu3 | Berkeley v5.3 Database Libraries [runtime] |
 | libdebconfclient0:amd64 | 0.261ubuntu1 | Debian Configuration Management System (C-implementation library) |
 | libdpkg-perl | 1.21.1ubuntu2.7 | Dpkg perl modules |
@@ -145,9 +145,9 @@
 | libsystemd0:amd64 | 249.11-0ubuntu3.23 | systemd utility library |
 | libtasn1-6:amd64 | 4.18.0-4ubuntu0.2 | Manage ASN.1 structures (runtime) |
 | libtinfo6:amd64 | 6.3-2ubuntu0.4 | shared low-level terminfo library for terminal handling |
-| libtirpc-common | 1.3.2-2ubuntu0.1 | transport-independent RPC library - common files |
-| libtirpc-dev:amd64 | 1.3.2-2ubuntu0.1 | transport-independent RPC library - development files |
-| libtirpc3:amd64 | 1.3.2-2ubuntu0.1 | transport-independent RPC library |
+| libtirpc-common | 1.3.2-2ubuntu0.2 | transport-independent RPC library - common files |
+| libtirpc-dev:amd64 | 1.3.2-2ubuntu0.2 | transport-independent RPC library - development files |
+| libtirpc3:amd64 | 1.3.2-2ubuntu0.2 | transport-independent RPC library |
 | libtsan0:amd64 | 11.4.0-1ubuntu1~22.04.5 | ThreadSanitizer -- a Valgrind-based detector of data races (runtime) |
 | libubsan1:amd64 | 12.3.0-1ubuntu1~22.04.5 | UBSan -- undefined behaviour sanitizer (runtime) |
 | libudev1:amd64 | 249.11-0ubuntu3.23 | libudev shared library |

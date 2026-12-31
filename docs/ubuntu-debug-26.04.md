@@ -168,7 +168,7 @@
 | libsodium23:amd64 | 1.0.18-2 | Network communication, cryptography and signaturing library |
 | libsource-highlight-common | 3.1.9-4.3build2 | architecture-independent files for source highlighting library |
 | libsource-highlight4t64:amd64 | 3.1.9-4.3build2 | source highlighting library |
-| libsqlite3-0:amd64 | 3.46.1-9ubuntu0.5 | SQLite 3 shared library |
+| libsqlite3-0:amd64 | 3.46.1-9ubuntu0.7 | SQLite 3 shared library |
 | libss2:amd64 | 1.47.2-3ubuntu4 | command-line interface parsing library |
 | libssh2-1t64:amd64 | 1.11.1-1ubuntu0.26.04.4 | SSH2 client-side library |
 | libssl3t64:amd64 | 3.5.5-1ubuntu3.8 | Secure Sockets Layer toolkit - shared libraries |
@@ -183,8 +183,8 @@
 | libtime-duration-perl | 1.21-2 | module for rounded or exact English expression of durations |
 | libtimedate-perl | 2.3300-2 | collection of modules to manipulate date/time information |
 | libtinfo6:amd64 | 6.6+20251231-1 | shared low-level terminfo library for terminal handling |
-| libtirpc-common | 1.3.7-0.1 | transport-independent RPC library - common files |
-| libtirpc3t64:amd64 | 1.3.7-0.1 | transport-independent RPC library |
+| libtirpc-common | 1.3.7-0.1ubuntu0.1 | transport-independent RPC library - common files |
+| libtirpc3t64:amd64 | 1.3.7-0.1ubuntu0.1 | transport-independent RPC library |
 | libudev1:amd64 | 259.9-0ubuntu0.1 | libudev shared library |
 | libunistring5:amd64 | 1.3-2build1 | Unicode string library for C |
 | libunwind8:amd64 | 1.8.3-0ubuntu1 | library to determine the call-chain of a program - runtime |
@@ -242,7 +242,7 @@
 | sensible-utils | 0.0.26build1 | Utilities for sensible alternative selection |
 | smartmontools | 7.5-2 | control and monitor storage systems using S.M.A.R.T. |
 | socat | 1.8.1.1-1ubuntu0.1 | multipurpose relay for bidirectional data transfer |
-| sqlite3 | 3.46.1-9ubuntu0.5 | Command line interface for SQLite 3 |
+| sqlite3 | 3.46.1-9ubuntu0.7 | Command line interface for SQLite 3 |
 | strace | 6.19+ds-0ubuntu5 | System call tracer |
 | sysstat | 12.7.7-0ubuntu2 | system performance tools for Linux |
 | systemd | 259.9-0ubuntu0.1 | system and service manager |
